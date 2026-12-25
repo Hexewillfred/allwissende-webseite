@@ -2071,3 +2071,319 @@ body.theme-griechenland .chapter-pager a:hover {
   transform: translateY(-3px);
   border-color: rgba(222, 126, 79, 0.82);
 }
+
+/* === Mittelalter in Europa: Pergament, Burgund, Schiefer & Blattgold === */
+body.theme-mittelalter {
+  background:
+    linear-gradient(180deg, rgba(24, 18, 22, 0.84) 0%, rgba(30, 22, 24, 0.90) 42%, rgba(20, 16, 19, 0.95) 100%),
+    url("../images/mittelalter/bg-mittelalter.jpg") center / cover fixed no-repeat;
+  color: #f4ece0;
+}
+
+body.theme-mittelalter .site-header {
+  background: rgba(24, 16, 20, 0.92);
+  border-bottom: 1px solid rgba(198, 156, 78, 0.38);
+}
+
+body.theme-mittelalter .site-brand {
+  color: #f0d79c;
+}
+
+body.theme-mittelalter .site-nav a {
+  color: #e6dac8;
+}
+
+body.theme-mittelalter .site-nav a.active,
+body.theme-mittelalter .site-nav a:hover {
+  color: #f2cf82;
+}
+
+.card.card-mittelalter {
+  background:
+    linear-gradient(180deg, rgba(36, 18, 24, 0.42) 0%, rgba(22, 14, 18, 0.90) 100%),
+    url("../images/mittelalter/card-mittelalter.jpg") center / cover no-repeat;
+  border: 1px solid rgba(198, 156, 78, 0.45);
+  color: #f6efe2;
+}
+
+.card.card-mittelalter h3 {
+  color: #f5d896;
+}
+
+.card.card-mittelalter p {
+  color: #ebe0cf;
+}
+
+.medieval-codex-header {
+  background: linear-gradient(135deg, rgba(58, 22, 31, 0.92) 0%, rgba(33, 24, 29, 0.95) 55%, rgba(44, 34, 26, 0.92) 100%);
+  border: 1px solid rgba(208, 166, 86, 0.55);
+  box-shadow: inset 0 0 0 4px rgba(24, 16, 20, 0.72), inset 0 0 0 5px rgba(208, 166, 86, 0.28), 0 18px 42px rgba(0, 0, 0, 0.42);
+  border-radius: 14px;
+  padding: 2.1rem 2.2rem;
+  margin-bottom: 1.8rem;
+}
+
+.medieval-rubric {
+  display: inline-block;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f2cf82;
+  background: rgba(138, 36, 52, 0.45);
+  border: 1px solid rgba(208, 166, 86, 0.45);
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.85rem;
+}
+
+.medieval-codex-header h1 {
+  color: #fbf3e4;
+  margin: 0 0 0.75rem 0;
+  font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+  line-height: 1.18;
+}
+
+.medieval-codex-header .lead {
+  color: #e7dbc9;
+  font-size: 1.08rem;
+  line-height: 1.65;
+  margin: 0;
+  max-width: 78ch;
+}
+
+.medieval-timeline-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+  margin: 0 0 2rem 0;
+}
+
+.medieval-epoch-pill {
+  background: rgba(34, 24, 29, 0.88);
+  border: 1px solid rgba(198, 156, 78, 0.35);
+  border-top: 3px solid #9f2d3e;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+}
+
+.medieval-epoch-pill strong {
+  display: block;
+  color: #f3d289;
+  font-size: 0.96rem;
+  margin-bottom: 0.2rem;
+}
+
+.medieval-epoch-pill span {
+  display: block;
+  color: #d6c8b6;
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+.codex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.4rem;
+}
+
+.codex-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  background: rgba(33, 24, 28, 0.90);
+  border: 1px solid rgba(198, 156, 78, 0.34);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  color: #f4ece0;
+}
+
+.codex-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(236, 193, 106, 0.75);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+}
+
+.codex-card-thumb {
+  height: 175px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-bottom: 2px solid rgba(159, 45, 62, 0.65);
+}
+
+.codex-card-body {
+  padding: 1.15rem 1.25rem 1.3rem;
+  flex: 1;
+}
+
+.codex-numeral {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #8e2435, #5e1824);
+  border: 1px solid rgba(236, 193, 106, 0.6);
+  color: #f7dfa6;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 0.65rem;
+}
+
+.codex-card-body h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.14rem;
+  color: #f8e5bc;
+  line-height: 1.3;
+}
+
+.codex-card-body p {
+  margin: 0;
+  color: #dfd2c0;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.medieval-article-shell {
+  background: rgba(28, 21, 25, 0.92);
+  border: 1px solid rgba(198, 156, 78, 0.34);
+  border-radius: 14px;
+  padding: 2rem clamp(1.2rem, 3vw, 2.5rem);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.42);
+}
+
+.codex-marginalia {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.85rem;
+  background: linear-gradient(135deg, rgba(64, 24, 34, 0.55), rgba(38, 29, 26, 0.72));
+  border-left: 4px solid #c9973e;
+  border-top: 1px solid rgba(201, 151, 62, 0.3);
+  border-right: 1px solid rgba(201, 151, 62, 0.2);
+  border-bottom: 1px solid rgba(201, 151, 62, 0.2);
+  border-radius: 0 10px 10px 0;
+  padding: 1rem 1.2rem;
+  margin: 1.4rem 0 1.8rem 0;
+}
+
+.codex-marginalia-item strong {
+  display: block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #f0cb7a;
+  margin-bottom: 0.2rem;
+}
+
+.codex-marginalia-item span {
+  font-size: 0.92rem;
+  color: #f3eadc;
+  line-height: 1.4;
+}
+
+body.theme-mittelalter .article-body h2 {
+  color: #f4d692;
+  border-bottom: 1px solid rgba(198, 156, 78, 0.32);
+  padding-bottom: 0.35rem;
+  margin-top: 2.1rem;
+}
+
+body.theme-mittelalter .article-body h3 {
+  color: #e8b896;
+  margin-top: 1.5rem;
+}
+
+body.theme-mittelalter .article-body p,
+body.theme-mittelalter .article-body li {
+  color: #eee4d4;
+  line-height: 1.72;
+}
+
+body.theme-mittelalter .article-body strong {
+  color: #fbf3e4;
+}
+
+body.theme-mittelalter .article-body a {
+  color: #f0c975;
+}
+
+body.theme-mittelalter .article-body blockquote {
+  border-left: 3px solid #a83244;
+  background: rgba(159, 45, 62, 0.14);
+  padding: 0.8rem 1.1rem;
+  border-radius: 0 8px 8px 0;
+  color: #f2e6d5;
+}
+
+.medieval-table-wrap {
+  overflow-x: auto;
+  margin: 1.4rem 0;
+  border-radius: 10px;
+  border: 1px solid rgba(198, 156, 78, 0.35);
+}
+
+.medieval-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(24, 18, 22, 0.86);
+  font-size: 0.94rem;
+}
+
+.medieval-table th {
+  background: rgba(120, 32, 46, 0.72);
+  color: #fae3b0;
+  text-align: left;
+  padding: 0.75rem 0.9rem;
+  border-bottom: 1px solid rgba(208, 166, 86, 0.45);
+}
+
+.medieval-table td {
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid rgba(198, 156, 78, 0.18);
+  color: #ede2d2;
+  vertical-align: top;
+}
+
+.medieval-table tr:last-child td {
+  border-bottom: none;
+}
+
+body.theme-mittelalter .figure {
+  background: rgba(22, 16, 20, 0.78);
+  border: 1px solid rgba(198, 156, 78, 0.32);
+  border-radius: 10px;
+  padding: 0.75rem;
+  margin: 1.6rem 0;
+}
+
+body.theme-mittelalter .figure figcaption {
+  color: #d8c9b4;
+  font-size: 0.88rem;
+  margin-top: 0.55rem;
+  line-height: 1.45;
+}
+
+body.theme-mittelalter .breadcrumb a {
+  color: #ecc676;
+}
+
+body.theme-mittelalter .chapter-pager a {
+  background: rgba(45, 24, 31, 0.88);
+  border-color: rgba(198, 156, 78, 0.4);
+  color: #f6e7c7;
+}
+
+body.theme-mittelalter .chapter-pager a:hover {
+  border-color: #f0c975;
+  background: rgba(108, 28, 42, 0.82);
+}
+
+@media (max-width: 760px) {
+  .medieval-timeline-bar {
+    grid-template-columns: 1fr;
+  }
+}
