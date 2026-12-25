@@ -2387,3 +2387,323 @@ body.theme-mittelalter .chapter-pager a:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* === Renaissance & Reformation: Florentiner Terrakotta, Tintenblau & Antikes Bronze-Gold === */
+body.theme-renaissance {
+  background:
+    linear-gradient(180deg, rgba(16, 23, 34, 0.85) 0%, rgba(22, 28, 38, 0.91) 45%, rgba(16, 20, 28, 0.96) 100%),
+    url("../images/renaissance-reformation/bg-renaissance.jpg") center / cover fixed no-repeat;
+  color: #f3eee4;
+}
+
+body.theme-renaissance .site-header {
+  background: rgba(16, 23, 34, 0.93);
+  border-bottom: 1px solid rgba(212, 132, 82, 0.42);
+}
+
+body.theme-renaissance .site-brand {
+  color: #f0c98d;
+}
+
+body.theme-renaissance .site-nav a {
+  color: #e4ded3;
+}
+
+body.theme-renaissance .site-nav a.active,
+body.theme-renaissance .site-nav a:hover {
+  color: #f2a974;
+}
+
+.card.card-renaissance {
+  background:
+    linear-gradient(180deg, rgba(22, 32, 48, 0.42) 0%, rgba(18, 22, 32, 0.92) 100%),
+    url("../images/renaissance-reformation/card-renaissance.jpg") center / cover no-repeat;
+  border: 1px solid rgba(218, 140, 86, 0.48);
+  color: #f5efe5;
+}
+
+.card.card-renaissance h2,
+.card.card-renaissance h3 {
+  color: #f5caa0;
+}
+
+.card.card-renaissance p {
+  color: #e8dfd2;
+}
+
+.ren-folio-header {
+  background: linear-gradient(135deg, rgba(28, 39, 56, 0.94) 0%, rgba(36, 30, 32, 0.94) 55%, rgba(64, 36, 28, 0.92) 100%);
+  border: 1px solid rgba(218, 145, 92, 0.55);
+  border-top: 4px solid #c96a3d;
+  border-bottom: 3px solid #d4a657;
+  border-radius: 12px;
+  padding: 2rem 2.2rem;
+  margin-bottom: 1.7rem;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.42);
+}
+
+.ren-kicker {
+  display: inline-block;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f6c78c;
+  background: rgba(196, 98, 52, 0.34);
+  border: 1px solid rgba(218, 145, 92, 0.5);
+  padding: 0.28rem 0.78rem;
+  border-radius: 4px;
+  margin-bottom: 0.8rem;
+}
+
+.ren-folio-header h1 {
+  color: #fbf6ec;
+  margin: 0 0 0.7rem 0;
+  font-size: clamp(1.9rem, 3.5vw, 2.7rem);
+  line-height: 1.18;
+}
+
+.ren-folio-header .lead {
+  color: #e5ddd0;
+  font-size: 1.07rem;
+  line-height: 1.65;
+  margin: 0;
+  max-width: 78ch;
+}
+
+.ren-pillar-strip {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 0 0 2rem 0;
+}
+
+.ren-pillar-box {
+  background: rgba(24, 33, 46, 0.90);
+  border: 1px solid rgba(212, 158, 96, 0.35);
+  border-left: 4px solid #c96a3d;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+}
+
+.ren-pillar-box--ref {
+  border-left-color: #d4a657;
+}
+
+.ren-pillar-box strong {
+  display: block;
+  color: #f6cc96;
+  font-size: 1rem;
+  margin-bottom: 0.28rem;
+}
+
+.ren-pillar-box span {
+  display: block;
+  color: #dad1c3;
+  font-size: 0.9rem;
+  line-height: 1.48;
+}
+
+.ren-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.4rem;
+}
+
+.ren-gallery-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  background: rgba(24, 31, 43, 0.92);
+  border: 1px solid rgba(212, 148, 94, 0.35);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  color: #f3eee4;
+}
+
+.ren-gallery-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(238, 174, 110, 0.78);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.46);
+}
+
+.ren-gallery-thumb {
+  height: 175px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-bottom: 2px solid rgba(201, 106, 61, 0.72);
+}
+
+.ren-gallery-body {
+  padding: 1.15rem 1.25rem 1.3rem;
+  flex: 1;
+}
+
+.ren-plaque {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f8d8a8;
+  background: rgba(186, 88, 46, 0.42);
+  border: 1px solid rgba(224, 168, 98, 0.52);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.6rem;
+}
+
+.ren-gallery-body h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.14rem;
+  color: #f9e4c3;
+  line-height: 1.3;
+}
+
+.ren-gallery-body p {
+  margin: 0;
+  color: #ded5c7;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.ren-article-shell {
+  background: rgba(22, 28, 39, 0.93);
+  border: 1px solid rgba(212, 148, 94, 0.34);
+  border-radius: 14px;
+  padding: 2rem clamp(1.2rem, 3vw, 2.5rem);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.44);
+}
+
+.ren-key-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.85rem;
+  background: linear-gradient(135deg, rgba(44, 34, 32, 0.62), rgba(26, 36, 52, 0.78));
+  border-top: 2px solid #c96a3d;
+  border-bottom: 2px solid #d4a657;
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin: 1.4rem 0 1.8rem 0;
+}
+
+.ren-key-item strong {
+  display: block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #f2b782;
+  margin-bottom: 0.2rem;
+}
+
+.ren-key-item span {
+  font-size: 0.92rem;
+  color: #f2ece0;
+  line-height: 1.4;
+}
+
+body.theme-renaissance .article-body h2 {
+  color: #f4c88c;
+  border-bottom: 1px solid rgba(212, 148, 94, 0.35);
+  padding-bottom: 0.35rem;
+  margin-top: 2.1rem;
+}
+
+body.theme-renaissance .article-body h3 {
+  color: #e9a778;
+  margin-top: 1.5rem;
+}
+
+body.theme-renaissance .article-body p,
+body.theme-renaissance .article-body li {
+  color: #ece5d8;
+  line-height: 1.72;
+}
+
+body.theme-renaissance .article-body strong {
+  color: #fbf5ea;
+}
+
+body.theme-renaissance .article-body a {
+  color: #f2b77d;
+}
+
+body.theme-renaissance .article-body blockquote {
+  border-left: 3px solid #c96a3d;
+  background: rgba(201, 106, 61, 0.14);
+  padding: 0.8rem 1.1rem;
+  border-radius: 0 8px 8px 0;
+  color: #f2e8da;
+}
+
+.ren-table-wrap {
+  overflow-x: auto;
+  margin: 1.4rem 0;
+  border-radius: 10px;
+  border: 1px solid rgba(212, 148, 94, 0.38);
+}
+
+.ren-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(18, 24, 34, 0.88);
+  font-size: 0.94rem;
+}
+
+.ren-table th {
+  background: rgba(146, 70, 38, 0.72);
+  color: #fbe5be;
+  text-align: left;
+  padding: 0.75rem 0.9rem;
+  border-bottom: 1px solid rgba(218, 158, 96, 0.45);
+}
+
+.ren-table td {
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid rgba(212, 148, 94, 0.18);
+  color: #ebe2d4;
+  vertical-align: top;
+}
+
+.ren-table tr:last-child td {
+  border-bottom: none;
+}
+
+body.theme-renaissance .figure {
+  background: rgba(16, 22, 32, 0.82);
+  border: 1px solid rgba(212, 148, 94, 0.34);
+  border-radius: 10px;
+  padding: 0.75rem;
+  margin: 1.6rem 0;
+}
+
+body.theme-renaissance .figure figcaption {
+  color: #d6ccbc;
+  font-size: 0.88rem;
+  margin-top: 0.55rem;
+  line-height: 1.45;
+}
+
+body.theme-renaissance .breadcrumb a {
+  color: #f0b97e;
+}
+
+body.theme-renaissance .chapter-pager a {
+  background: rgba(30, 38, 52, 0.90);
+  border-color: rgba(212, 148, 94, 0.42);
+  color: #f6e8ce;
+}
+
+body.theme-renaissance .chapter-pager a:hover {
+  border-color: #f2b77d;
+  background: rgba(132, 64, 36, 0.82);
+}
+
+@media (max-width: 760px) {
+  .ren-pillar-strip {
+    grid-template-columns: 1fr;
+  }
+}
