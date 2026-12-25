@@ -1728,3 +1728,346 @@ body.theme-aegypten .chapter-pager a:hover {
   border-color: var(--accent);
   background: rgba(224, 176, 79, 0.16);
 }
+
+/* === Antikes Griechenland chapter theme (Ägäis-Blau / Pentelischer Marmor / Attische Terrakotta) === */
+body.theme-griechenland {
+  --bg: #0b141e;
+  --surface: #12202f;
+  --surface-2: #182b3e;
+  --text: #f2f6fa;
+  --muted: #b5c6d8;
+  --accent: #5cb8e6;
+  --accent-soft: rgba(92, 184, 230, 0.17);
+  --terracotta: #de7e4f;
+  --terracotta-soft: rgba(222, 126, 79, 0.18);
+  --border: rgba(168, 206, 234, 0.24);
+  --griechenland-bg: url("../images/antikes-griechenland/bg-griechenland.jpg");
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(180deg, rgba(11, 20, 30, 0.78), rgba(8, 15, 23, 0.92)),
+    var(--griechenland-bg);
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+body.theme-griechenland .topbar {
+  background: rgba(11, 20, 30, 0.92);
+  border-bottom: 1px solid rgba(92, 184, 230, 0.28);
+}
+
+body.theme-griechenland .brand-mark {
+  background: linear-gradient(135deg, #5cb8e6, #2b6f9e);
+  color: #0b141e;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+body.theme-griechenland .nav a:hover,
+body.theme-griechenland .nav a.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+body.theme-griechenland .page-header h1 {
+  color: #f6f9fc;
+  letter-spacing: 0.015em;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+}
+
+/* Klassischer Giebel-Kopf (Pediment) */
+body.theme-griechenland .greek-pediment {
+  position: relative;
+  padding: 2rem 1.85rem;
+  border-radius: 12px;
+  border: 1px solid rgba(168, 206, 234, 0.34);
+  border-top: 4px solid var(--terracotta);
+  border-bottom: 2px solid rgba(92, 184, 230, 0.42);
+  background:
+    linear-gradient(135deg, rgba(17, 31, 46, 0.90), rgba(10, 18, 28, 0.94)),
+    var(--griechenland-bg);
+  background-size: auto, cover;
+  background-position: center, center 30%;
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.48);
+  margin-bottom: 1.6rem;
+}
+
+body.theme-griechenland .greek-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0.85rem;
+  border-radius: 4px;
+  border: 1px solid rgba(222, 126, 79, 0.65);
+  background: var(--terracotta-soft);
+  color: #f8c6aa;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+body.theme-griechenland .greek-pediment h1 {
+  margin-top: 0.7rem;
+  font-size: clamp(1.85rem, 3.6vw, 2.55rem);
+  color: #ffffff;
+}
+
+body.theme-griechenland .greek-pediment p.lead {
+  margin-top: 0.65rem;
+  max-width: 70ch;
+  color: #cedce9;
+  font-size: 1.03rem;
+}
+
+/* Horizontales Faktenband über Artikelseiten (klar abgegrenzt von Ägyptens Randspalte) */
+body.theme-griechenland .greek-fact-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.85rem;
+  margin: 1.2rem 0 1.6rem;
+}
+
+body.theme-griechenland .greek-fact-item {
+  padding: 0.95rem 1.05rem;
+  border-radius: 10px;
+  background: rgba(18, 32, 47, 0.92);
+  border: 1px solid rgba(168, 206, 234, 0.24);
+  border-top: 3px solid var(--terracotta);
+}
+
+body.theme-griechenland .greek-fact-item strong {
+  display: block;
+  color: #f5f9fc;
+  font-size: 0.88rem;
+  margin-bottom: 0.25rem;
+}
+
+body.theme-griechenland .greek-fact-item span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+/* Nummeriertes Agora-Karten-Raster für Unterseiten */
+body.theme-griechenland .agora-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.15rem;
+  margin: 1.2rem 0 1.8rem;
+}
+
+body.theme-griechenland .agora-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.3rem 1.35rem;
+  border-radius: 10px;
+  background: linear-gradient(175deg, rgba(22, 39, 57, 0.94), rgba(13, 24, 36, 0.96));
+  border: 1px solid rgba(168, 206, 234, 0.26);
+  border-left: 4px solid var(--terracotta);
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+body.theme-griechenland .agora-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.44);
+}
+
+body.theme-griechenland .agora-card .agora-num {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+body.theme-griechenland .agora-card h2 {
+  font-size: 1.14rem;
+  color: #f6f9fc;
+}
+
+body.theme-griechenland .agora-card p {
+  color: var(--muted);
+  font-size: 0.93rem;
+  flex: 1;
+}
+
+body.theme-griechenland .agora-card .more {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+/* Redaktionelle Prosa & Tabellen für Griechenland */
+body.theme-griechenland .content-panel {
+  background: rgba(16, 29, 43, 0.93);
+  border-color: rgba(168, 206, 234, 0.24);
+}
+
+body.theme-griechenland .greek-prose h2 {
+  margin-top: 2rem;
+  margin-bottom: 0.7rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(92, 184, 230, 0.28);
+  color: #f6f9fc;
+  font-size: 1.36rem;
+  scroll-margin-top: 5.5rem;
+}
+
+body.theme-griechenland .greek-prose h2:first-child {
+  margin-top: 0;
+}
+
+body.theme-griechenland .greek-prose h3 {
+  margin-top: 1.25rem;
+  margin-bottom: 0.45rem;
+  color: #f2a279;
+  font-size: 1.08rem;
+}
+
+body.theme-griechenland .greek-prose p {
+  color: var(--muted);
+  margin-bottom: 0.85rem;
+}
+
+body.theme-griechenland .greek-prose ul,
+body.theme-griechenland .greek-prose ol {
+  margin: 0.5rem 0 1rem 1.3rem;
+  color: var(--muted);
+}
+
+body.theme-griechenland .greek-prose li + li {
+  margin-top: 0.4rem;
+}
+
+body.theme-griechenland .greek-prose a {
+  color: var(--accent);
+  word-break: break-word;
+}
+
+body.theme-griechenland .greek-table-wrap {
+  overflow-x: auto;
+  margin: 1.15rem 0 1.35rem;
+  border-radius: 10px;
+  border: 1px solid rgba(168, 206, 234, 0.28);
+  background: rgba(11, 20, 30, 0.92);
+}
+
+body.theme-griechenland .greek-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+body.theme-griechenland .greek-table th {
+  text-align: left;
+  padding: 0.7rem 0.9rem;
+  background: rgba(92, 184, 230, 0.14);
+  color: #f6f9fc;
+  border-bottom: 1px solid rgba(92, 184, 230, 0.34);
+  font-weight: 700;
+}
+
+body.theme-griechenland .greek-table td {
+  padding: 0.65rem 0.9rem;
+  color: var(--muted);
+  border-top: 1px solid rgba(168, 206, 234, 0.14);
+  vertical-align: top;
+}
+
+body.theme-griechenland .figure,
+body.theme-griechenland .article-hero {
+  border-color: rgba(168, 206, 234, 0.3);
+  background: rgba(10, 18, 27, 0.94);
+}
+
+body.theme-griechenland .chapter-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(168, 206, 234, 0.25);
+}
+
+body.theme-griechenland .chapter-pager a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: rgba(18, 32, 47, 0.94);
+  border: 1px solid rgba(92, 184, 230, 0.35);
+  color: #f2f6fa;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+body.theme-griechenland .chapter-pager a:hover {
+  border-color: var(--terracotta);
+  background: rgba(92, 184, 230, 0.16);
+}
+
+/* Geschichte-Übersichtskarte für Antikes Griechenland */
+.card.card-griechenland {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid rgba(92, 184, 230, 0.56);
+  border-radius: 12px;
+  background:
+    linear-gradient(165deg, rgba(16, 33, 52, 0.52), rgba(10, 18, 28, 0.84)),
+    url("../images/antikes-griechenland/card-griechenland.jpg") center / cover no-repeat;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.42),
+    inset 0 0 0 1px rgba(242, 246, 250, 0.12);
+}
+
+.card.card-griechenland::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(222, 126, 79, 0.34);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.card.card-griechenland > * {
+  position: relative;
+  z-index: 1;
+}
+
+.card.card-griechenland .card-icon {
+  background: rgba(11, 20, 30, 0.72);
+  color: #5cb8e6;
+  border: 1px solid rgba(92, 184, 230, 0.45);
+}
+
+.card.card-griechenland h2 {
+  color: #f6f9fc;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+}
+
+.card.card-griechenland p {
+  color: #d2e0ee;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+.card.card-griechenland .more {
+  color: #f2a279;
+  font-weight: 700;
+}
+
+.card.card-griechenland:hover {
+  transform: translateY(-3px);
+  border-color: rgba(222, 126, 79, 0.82);
+}
