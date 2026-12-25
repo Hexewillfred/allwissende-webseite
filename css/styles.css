@@ -1321,3 +1321,304 @@ body.theme-geografie .page-header p,
 body.theme-geografie .breadcrumb {
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
 }
+
+/* === Altes Ägypten chapter theme (Sandstone / Gold / Lapis Lazuli) === */
+body.theme-aegypten {
+  --bg: #15100a;
+  --surface: #201810;
+  --surface-2: #2b2015;
+  --text: #f5ecdc;
+  --muted: #cab99e;
+  --accent: #e0b04f;
+  --accent-soft: rgba(224, 176, 79, 0.18);
+  --lapis: #3d8fd6;
+  --lapis-soft: rgba(61, 143, 214, 0.18);
+  --border: rgba(224, 176, 79, 0.28);
+  --aegypten-bg: url("../images/altes-aegypten/bg-aegypten.jpg");
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(180deg, rgba(21, 16, 10, 0.76), rgba(16, 11, 7, 0.90)),
+    var(--aegypten-bg);
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+body.theme-aegypten .topbar {
+  background: rgba(21, 16, 10, 0.92);
+  border-bottom: 1px solid rgba(224, 176, 79, 0.3);
+}
+
+body.theme-aegypten .brand-mark {
+  background: linear-gradient(135deg, #e0b04f, #9c6b1e);
+  color: #15100a;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+body.theme-aegypten .nav a:hover,
+body.theme-aegypten .nav a.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+body.theme-aegypten .page-header h1 {
+  color: #fae8be;
+  letter-spacing: 0.015em;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+}
+
+/* Kartusche (ovaler Pharaonen-Rahmen für Zeiträume / Epochen) */
+body.theme-aegypten .cartouche {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.95rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--accent);
+  background: linear-gradient(90deg, rgba(224, 176, 79, 0.16), rgba(61, 143, 214, 0.14));
+  color: #fae8be;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: inset 0 0 0 2px rgba(21, 16, 10, 0.65);
+}
+
+/* Monumentaler Tempel-Kopf für Deckblatt & Kapitel */
+body.theme-aegypten .egypt-masthead {
+  position: relative;
+  padding: 2rem 1.8rem;
+  border-radius: 14px;
+  border: 1px solid rgba(224, 176, 79, 0.42);
+  border-top: 4px solid var(--accent);
+  background:
+    linear-gradient(135deg, rgba(36, 26, 15, 0.90), rgba(18, 13, 8, 0.93)),
+    var(--aegypten-bg);
+  background-size: auto, cover;
+  background-position: center, center 35%;
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.5);
+  margin-bottom: 1.6rem;
+}
+
+body.theme-aegypten .egypt-masthead h1 {
+  margin-top: 0.7rem;
+  font-size: clamp(1.8rem, 3.6vw, 2.55rem);
+  color: #fdf1d4;
+}
+
+body.theme-aegypten .egypt-masthead p.lead {
+  margin-top: 0.65rem;
+  max-width: 68ch;
+  color: #dfd0b6;
+  font-size: 1.03rem;
+}
+
+/* Horizontales Dynastien-Band */
+body.theme-aegypten .dynasty-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.7rem;
+  margin: 1.3rem 0 1.8rem;
+}
+
+body.theme-aegypten .dynasty-pill {
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  background: rgba(32, 24, 16, 0.88);
+  border: 1px solid rgba(224, 176, 79, 0.28);
+  border-left: 3px solid var(--lapis);
+}
+
+body.theme-aegypten .dynasty-pill strong {
+  display: block;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+body.theme-aegypten .dynasty-pill span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-top: 0.15rem;
+}
+
+/* Stelen-Karten-Raster für Unterseiten (flexibel für beliebig viele Kapitel) */
+body.theme-aegypten .stele-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.15rem;
+  margin: 1.2rem 0 1.8rem;
+}
+
+body.theme-aegypten .stele-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1.25rem 1.3rem;
+  border-radius: 12px;
+  background: linear-gradient(170deg, rgba(40, 30, 19, 0.93), rgba(24, 18, 12, 0.95));
+  border: 1px solid rgba(224, 176, 79, 0.30);
+  border-top: 3px solid var(--accent);
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+body.theme-aegypten .stele-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45);
+}
+
+body.theme-aegypten .stele-card .stele-meta {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--lapis);
+}
+
+body.theme-aegypten .stele-card h2,
+body.theme-aegypten .stele-card h3 {
+  font-size: 1.15rem;
+  color: #fae8be;
+}
+
+body.theme-aegypten .stele-card p {
+  color: var(--muted);
+  font-size: 0.93rem;
+  flex: 1;
+}
+
+body.theme-aegypten .stele-card .more {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+/* Zweispaltiges Magazin-Layout für Artikelseiten mit Papyrus-Randspalte */
+body.theme-aegypten .egypt-article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  gap: 1.6rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  body.theme-aegypten .egypt-article-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+body.theme-aegypten .papyrus-aside {
+  background: linear-gradient(180deg, rgba(43, 32, 21, 0.94), rgba(27, 20, 13, 0.95));
+  border: 1px solid rgba(224, 176, 79, 0.34);
+  border-top: 3px solid var(--lapis);
+  border-radius: 12px;
+  padding: 1.15rem 1.2rem;
+  position: sticky;
+  top: 5.2rem;
+}
+
+body.theme-aegypten .papyrus-aside h2,
+body.theme-aegypten .papyrus-aside h3 {
+  font-size: 1rem;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+body.theme-aegypten .papyrus-aside dl {
+  display: grid;
+  gap: 0.55rem;
+  font-size: 0.88rem;
+}
+
+body.theme-aegypten .papyrus-aside dt {
+  color: #fae8be;
+  font-weight: 700;
+}
+
+body.theme-aegypten .papyrus-aside dd {
+  color: var(--muted);
+  margin: 0.1rem 0 0;
+}
+
+body.theme-aegypten .media-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.1rem 0 1.3rem;
+}
+
+body.theme-aegypten .media-pair .figure {
+  margin: 0;
+}
+
+body.theme-aegypten .figure,
+body.theme-aegypten .article-hero {
+  border-color: rgba(224, 176, 79, 0.34);
+  background: rgba(18, 13, 8, 0.92);
+}
+
+body.theme-aegypten .content-panel {
+  background: rgba(32, 24, 16, 0.92);
+  border-color: rgba(224, 176, 79, 0.28);
+}
+
+/* Geschichte-Übersichtskarte für Altes Ägypten */
+.card.card-aegypten {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid rgba(224, 176, 79, 0.60);
+  border-radius: 12px;
+  background:
+    linear-gradient(165deg, rgba(46, 33, 18, 0.54), rgba(18, 13, 8, 0.82)),
+    url("../images/altes-aegypten/card-aegypten.jpg") center / cover no-repeat;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.42),
+    inset 0 0 0 1px rgba(245, 236, 220, 0.12);
+}
+
+.card.card-aegypten::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(224, 176, 79, 0.30);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.card.card-aegypten > * {
+  position: relative;
+  z-index: 1;
+}
+
+.card.card-aegypten .card-icon {
+  background: rgba(21, 16, 10, 0.72);
+  color: #e0b04f;
+  border: 1px solid rgba(224, 176, 79, 0.45);
+}
+
+.card.card-aegypten h2 {
+  color: #fdf1d4;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+}
+
+.card.card-aegypten p {
+  color: #e0d2ba;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+.card.card-aegypten .more {
+  color: #e0b04f;
+  font-weight: 700;
+}
+
+.card.card-aegypten:hover {
+  transform: translateY(-3px);
+  border-color: rgba(61, 143, 214, 0.85);
+}
