@@ -5,3 +5,165 @@ Bildnachweise – Altes Ägypten (Wikimedia Commons)
   Urheber: Diego Delso (delso.photo)
   Lizenz: CC BY-SA 4.0
   Quelle: https://commons.wikimedia.org/wiki/File:Templo_de_Luxor,_Luxor,_Egipto,_2022-04-01,_DD_01.jpg
+
+- nil-satellite.jpg:
+  File:ISS035-E-007148 Nile - Sinai - Dead Sea - Wide Angle View.jpg
+  Urheber: Expedition 35 Crew Image courtesy of the NASA Johnson Space Center, Image Science &amp; Analysis Laboratory Derivative work including grading, noise reduction, lens distortion and vignetting correction and dust spot removal: Julian Herzog
+  Lizenz: Public domain
+  Quelle: https://commons.wikimedia.org/wiki/File:ISS035-E-007148_Nile_-_Sinai_-_Dead_Sea_-_Wide_Angle_View.jpg
+
+- narmer-palette.jpg:
+  File:Narmer palette (obverse).jpg
+  Urheber: anonymous
+  Lizenz: Public domain
+  Quelle: https://commons.wikimedia.org/wiki/File:Narmer_palette_(obverse).jpg
+
+- naqada-keramik.jpg:
+  File:Evolution of Egyptian prehistoric pottery styles, from Naqada I to Naqada II and Naqada III, with Mesopotamian-style Naqada II straight-spouted jar, circa 3500 BCE.jpg
+  Urheber: Petrie, W. M. Flinders (William Matthew Flinders), 1853-1942; Mace, A. C. (Arthur Cruttenden), 1874-1928
+  Lizenz: Public domain
+  Quelle: https://commons.wikimedia.org/wiki/File:Evolution_of_Egyptian_prehistoric_pottery_styles,_from_Naqada_I_to_Naqada_II_and_Naqada_III,_with_Mesopotamian-style_Naqada_II_straight-spouted_jar,_circa_3500_BCE.jpg
+
+- gizeh-panorama.jpg:
+  File:All Gizah Pyramids.jpg
+  Urheber: Ricardo Liberato
+  Lizenz: CC BY-SA 2.0
+  Quelle: https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg
+
+- djoser-saqqara.jpg:
+  File:Saqqara, Pyramid of Djoser, Ancient Egypt.jpg
+  Urheber: Vyacheslav Argenberg
+  Lizenz: CC BY 4.0
+  Quelle: https://commons.wikimedia.org/wiki/File:Saqqara,_Pyramid_of_Djoser,_Ancient_Egypt.jpg
+
+- knickpyramide-dahschur.jpg:
+  File:11-degree angle change of the Bent Pyramid at Dahshur.jpg
+  Urheber: Darer101
+  Lizenz: CC BY-SA 4.0
+  Quelle: https://commons.wikimedia.org/wiki/File:11-degree_angle_change_of_the_Bent_Pyramid_at_Dahshur.jpg
+
+- chephren-statue.jpg:
+  File:Khafre Enthroned, near-front view.JPG
+  Urheber: A. Parrot
+  Lizenz: CC0
+  Quelle: https://commons.wikimedia.org/wiki/File:Khafre_Enthroned,_near-front_view.JPG
+
+- deir-el-bahari.jpg:
+  File:Templo funerario de Hatshepsut, Luxor, Egipto, 2022-04-03, DD 13.jpg
+  Urheber: Diego Delso
+  Lizenz: CC BY-SA 4.0
+  Quelle: https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Luxor,_Egipto,_2022-04-03,_DD_13.jpg
+
+- sesostris-iii.jpg:
+  File:Young Sesostris III-E 12960-IMG 9942-gradient.jpg
+  Urheber: Rama
+  Lizenz: CC BY-SA 3.0 fr
+  Quelle: https://commons.wikimedia.org/wiki/File:Young_Sesostris_III-E_12960-IMG_9942-gradient.jpg
+
+- beni-hasan-aamu.jpg:
+  File:Procession of the Aamu, Tomb of Khnumhotep II (composite).jpg
+  Urheber: Image 1:A.D. Riddle Photograph of a 2-Dimentional object which is in the Public Domain, hence PD-Art applies Image 2: Brown University Photograph of a 2-Dimentional object which is in the Public Domain, hence PD-Art applies Image 3: Macquarie University  Photograph of a 2-Dimentional object which is in the Public Domain, hence PD-Art applies
+  Lizenz: Public domain
+  Quelle: https://commons.wikimedia.org/wiki/File:Procession_of_the_Aamu,_Tomb_of_Khnumhotep_II_(composite).jpg
+
+- abu-simbel.jpg:
+  File:Abu Simbel, Ramesses Temple, front, Egypt, Oct 2004.jpg
+  Urheber: Unbekannt
+  Lizenz: CC BY-SA 2.0
+  Quelle: https://commons.wikimedia.org/wiki/File:Abu_Simbel,_Ramesses_Temple,_front,_Egypt,_Oct_2004.jpg
+
+- nofretete-bueste.jpg:
+  File:Nofretete Neues Museum.jpg
+  Urheber: Philip Pikart
+  Lizenz: CC BY-SA 3.0
+  Quelle: https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg
+
+- tutanchamun-maske.jpg:
+  File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg
+  Urheber: Roland Unger
+  Lizenz: Public domain
+  Quelle: https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg
+
+- karnak-saeulenhalle.jpg:
+  File:Luxor, Egypt, Karnak, Great Hypostyle Hall, Columns.jpg
+  Urheber: Vyacheslav Argenberg
+  Lizenz: CC BY 4.0
+  Quelle: https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Karnak,_Great_Hypostyle_Hall,_Columns.jpg
+
+- deir-el-medina.jpg:
+  File:Deir el-Medina ruins (2009a).jpg
+  Urheber: Andrew®
+  Lizenz: CC BY 2.0
+  Quelle: https://commons.wikimedia.org/wiki/File:Deir_el-Medina_ruins_(2009a).jpg
+
+- nebamun-grab.jpg:
+  File:Maler der Grabkammer des Nebamun 002.jpg
+  Urheber: Maler der Grabkammer des Nebamun
+  Lizenz: Public domain
+  Quelle: https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Nebamun_002.jpg
+
+- sitzender-schreiber.jpg:
+  File:Seated scribe-E 3023-p1020377-gradient.jpg
+  Urheber: Rama
+  Lizenz: CC BY-SA 3.0 fr
+  Quelle: https://commons.wikimedia.org/wiki/File:Seated_scribe-E_3023-p1020377-gradient.jpg
+
+- totenbuch-herzwaegung.jpg:
+  File:BD Weighing of the Heart.jpg
+  Urheber: Photographed by the British Museum; original artist unknown
+  Lizenz: Public domain
+  Quelle: https://commons.wikimedia.org/wiki/File:BD_Weighing_of_the_Heart.jpg
+
+- stein-von-rosette.jpg:
+  File:Rosetta Stone.JPG
+  Urheber: Hans Hillewaert
+  Lizenz: CC BY-SA 4.0
+  Quelle: https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG
+
+- karnak-hieroglyphen.jpg:
+  File:Karnak temple wall hieroglyphic script.jpg
+  Urheber: Mmelouk
+  Lizenz: CC BY-SA 4.0
+  Quelle: https://commons.wikimedia.org/wiki/File:Karnak_temple_wall_hieroglyphic_script.jpg
+
+- philae-tempel.jpg:
+  File:File, Asuán, Egipto, 2022-04-01, DD 144.jpg
+  Urheber: Diego Delso
+  Lizenz: CC BY-SA 4.0
+  Quelle: https://commons.wikimedia.org/wiki/File:File,_Asu%C3%A1n,_Egipto,_2022-04-01,_DD_144.jpg
+
+- kleopatra-vii.jpg:
+  File:Berlín Cleopatra 01.JPG
+  Urheber: Miguel Hermoso Cuesta
+  Lizenz: Public domain
+  Quelle: https://commons.wikimedia.org/wiki/File:Berl%C3%ADn_Cleopatra_01.JPG
+
+- dendera-hathor.jpg:
+  File:Dendera. Hypostyle hall of the temple of Hathor 03.jpg
+  Urheber: Hamerani
+  Lizenz: CC BY-SA 4.0
+  Quelle: https://commons.wikimedia.org/wiki/File:Dendera._Hypostyle_hall_of_the_temple_of_Hathor_03.jpg
+
+- knickpyramide-dahschur.jpg (ersetzt):
+  File:Snefru's Bent Pyramid in Dahshur.jpg
+  Urheber: Ivrienen at English Wikipedia
+  Lizenz: CC BY 3.0
+  Quelle: https://commons.wikimedia.org/wiki/File:Snefru%27s_Bent_Pyramid_in_Dahshur.jpg
+
+- dendera-hathor.jpg (ersetzt):
+  File:Dendera Temple of Hathor.jpg
+  Urheber: en:user:Chapultepec
+  Lizenz: Public domain
+  Quelle: https://commons.wikimedia.org/wiki/File:Dendera_Temple_of_Hathor.jpg
+
+- naqada-keramik.jpg (ersetzt):
+  File:Jar, Late Naqada II, 3500-3300 BCE, Egypt.jpg
+  Urheber: Metropolitan Museum of Art
+  Lizenz: CC0
+  Quelle: https://commons.wikimedia.org/wiki/File:Jar,_Late_Naqada_II,_3500-3300_BCE,_Egypt.jpg
+
+- sitzender-schreiber.jpg (ersetzt):
+  File:Le Scribe accroupi - Musée du Louvre Antiquités égyptiennes E 3023.jpg
+  Urheber: Shonagon
+  Lizenz: CC0
+  Quelle: https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg

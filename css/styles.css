@@ -1622,3 +1622,109 @@ body.theme-aegypten .content-panel {
   transform: translateY(-3px);
   border-color: rgba(61, 143, 214, 0.85);
 }
+
+/* Tabellen & Kapitel-Navigation für Altes Ägypten */
+body.theme-aegypten .egypt-table-wrap {
+  overflow-x: auto;
+  margin: 1.15rem 0 1.35rem;
+  border-radius: 10px;
+  border: 1px solid rgba(224, 176, 79, 0.34);
+  background: rgba(20, 15, 9, 0.9);
+}
+
+body.theme-aegypten .egypt-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+body.theme-aegypten .egypt-table th {
+  text-align: left;
+  padding: 0.7rem 0.9rem;
+  background: rgba(224, 176, 79, 0.16);
+  color: #fae8be;
+  border-bottom: 1px solid rgba(224, 176, 79, 0.35);
+  font-weight: 700;
+}
+
+body.theme-aegypten .egypt-table td {
+  padding: 0.65rem 0.9rem;
+  color: var(--muted);
+  border-top: 1px solid rgba(224, 176, 79, 0.14);
+  vertical-align: top;
+}
+
+body.theme-aegypten .egypt-table tr:hover td {
+  background: rgba(224, 176, 79, 0.05);
+}
+
+body.theme-aegypten .egypt-prose h2 {
+  margin-top: 1.9rem;
+  margin-bottom: 0.7rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(224, 176, 79, 0.25);
+  color: #fae8be;
+  font-size: 1.35rem;
+  scroll-margin-top: 5.5rem;
+}
+
+body.theme-aegypten .egypt-prose h2:first-child {
+  margin-top: 0;
+}
+
+body.theme-aegypten .egypt-prose h3 {
+  margin-top: 1.25rem;
+  margin-bottom: 0.45rem;
+  color: var(--accent);
+  font-size: 1.08rem;
+}
+
+body.theme-aegypten .egypt-prose p {
+  color: var(--muted);
+  margin-bottom: 0.85rem;
+}
+
+body.theme-aegypten .egypt-prose ul,
+body.theme-aegypten .egypt-prose ol {
+  margin: 0.5rem 0 1rem 1.3rem;
+  color: var(--muted);
+}
+
+body.theme-aegypten .egypt-prose li + li {
+  margin-top: 0.4rem;
+}
+
+body.theme-aegypten .egypt-prose a {
+  color: var(--accent);
+  word-break: break-word;
+}
+
+body.theme-aegypten .chapter-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(224, 176, 79, 0.28);
+}
+
+body.theme-aegypten .chapter-pager a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: rgba(32, 24, 16, 0.92);
+  border: 1px solid rgba(224, 176, 79, 0.35);
+  color: #fae8be;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+body.theme-aegypten .chapter-pager a:hover {
+  border-color: var(--accent);
+  background: rgba(224, 176, 79, 0.16);
+}
