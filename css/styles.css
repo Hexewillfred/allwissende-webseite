@@ -284,7 +284,9 @@ main {
 }
 .figure img { display: block; width: 100%; height: auto; }
 .figure.portrait { max-width: 280px; }
-.figure.portrait img { aspect-ratio: 3/4; object-fit: cover; }
+.figure.portrait img { aspect-ratio: 3/4; object-fit: cover; object-position: center top; }
+.figure.figure--portrait { max-width: 420px; margin-left: auto; margin-right: auto; }
+.figure.figure--portrait img { width: 100%; height: auto; object-fit: contain; }
 .figure figcaption {
   padding: 0.65rem 0.9rem; font-size: 0.82rem; color: var(--muted);
   background: rgba(255, 255, 255, 0.02);
@@ -306,7 +308,9 @@ main {
   border-radius: var(--radius); border: 1px solid var(--border);
   overflow: hidden; margin-bottom: 1.5rem; box-shadow: var(--shadow);
 }
-.article-hero img { display: block; width: 100%; max-height: 360px; object-fit: cover; }
+.article-hero img { display: block; width: 100%; max-height: 400px; object-fit: cover; object-position: center 25%; }
+.article-hero.article-hero--portrait { background: rgba(12, 18, 26, 0.92); }
+.article-hero.article-hero--portrait img { width: auto; max-width: 100%; max-height: 480px; margin: 0 auto; object-fit: contain; }
 .article-hero .caption {
   padding: 0.85rem 1.1rem; background: var(--surface); color: var(--muted); font-size: 0.9rem;
 }
