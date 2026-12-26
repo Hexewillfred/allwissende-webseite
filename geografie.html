@@ -68,6 +68,51 @@
       </div>
     </section>
 
+    <section class="geo-globe-section" id="geo-globe" aria-labelledby="globus">
+      <div class="geo-section-heading">
+        <h2 id="globus">Interaktiver Weltglobus</h2>
+        <p>Drehen, zoomen und Länder anklicken: Hauptstadt, Einwohnerzahl und Fläche im Überblick.</p>
+      </div>
+      <div class="geo-globe-widget">
+        <div class="geo-globe-toolbar">
+          <div class="geo-globe-search">
+            <input type="search" id="geo-globe-search" placeholder="Land suchen…" aria-label="Land suchen" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="geo-globe-suggest" />
+            <ul class="geo-globe-suggest" id="geo-globe-suggest" role="listbox" aria-label="Vorschläge" hidden></ul>
+          </div>
+          <div class="geo-globe-continents" role="group" aria-label="Kontinent-Schnellwahl">
+            <button type="button" class="geo-globe-btn" data-continent="europa">Europa</button>
+            <button type="button" class="geo-globe-btn" data-continent="afrika">Afrika</button>
+            <button type="button" class="geo-globe-btn" data-continent="asien">Asien</button>
+            <button type="button" class="geo-globe-btn" data-continent="nordamerika">Nordamerika</button>
+            <button type="button" class="geo-globe-btn" data-continent="suedamerika">Südamerika</button>
+            <button type="button" class="geo-globe-btn" data-continent="australien-ozeanien">Australien &amp; Ozeanien</button>
+            <button type="button" class="geo-globe-btn" data-continent="antarktika">Antarktika</button>
+          </div>
+        </div>
+        <div class="geo-globe-layout">
+          <div class="geo-globe-stage">
+            <canvas id="geo-globe-canvas" role="img" aria-label="Interaktiver 3D-Globus mit Ländergrenzen. Länder lassen sich anklicken; die Ländersuche bietet eine barrierefreie Alternative."></canvas>
+            <div class="geo-globe-tip" id="geo-globe-tip" hidden></div>
+            <button type="button" class="geo-globe-rotate" id="geo-globe-rotate" aria-pressed="false"><span aria-hidden="true">❚❚</span> Rotation pausieren</button>
+            <div class="geo-globe-controls" role="group" aria-label="Zoom">
+              <button type="button" class="geo-globe-ctrl" id="geo-globe-zoom-in" aria-label="Hineinzoomen" title="Hineinzoomen">+</button>
+              <button type="button" class="geo-globe-ctrl" id="geo-globe-zoom-out" aria-label="Herauszoomen" title="Herauszoomen">−</button>
+              <button type="button" class="geo-globe-ctrl" id="geo-globe-reset" aria-label="Ansicht zurücksetzen" title="Ansicht zurücksetzen">⟳</button>
+            </div>
+          </div>
+          <aside class="geo-globe-info" id="geo-globe-info" aria-live="polite" aria-label="Länder-Info">
+            <div class="geo-globe-info-empty">
+              <span class="geo-tag">Länder-Info</span>
+              <h3>Ein Land entdecken</h3>
+              <p>Klicke ein Land auf dem Globus an oder nutze die Suche.</p>
+            </div>
+          </aside>
+        </div>
+        <p class="geo-globe-status" id="geo-globe-status" role="status" aria-live="polite"></p>
+        <p class="geo-globe-source">Kartengeometrie: Natural Earth (Public Domain), aufbereitet als world-atlas TopoJSON · Länderdaten: UN World Population Prospects 2024 (Stand 2025), world-countries, Wikidata (CC0), Natural Earth · Darstellung: D3-Geo Orthographic</p>
+      </div>
+    </section>
+
     <section class="geo-section" aria-labelledby="kontinente">
       <div class="geo-section-heading">
         <h2 id="kontinente">Die sieben Kontinente</h2>
@@ -188,5 +233,8 @@
   <footer class="footer">
     <p>Allwissende Webseite · Bereich Geografie · Hintergrund: NASA Blue Marble (Public Domain)</p>
   </footer>
+  <script src="js/vendor/d3.min.js" defer></script>
+  <script src="js/vendor/topojson-client.min.js" defer></script>
+  <script src="js/geo-globe.js" defer></script>
 </body>
 </html>

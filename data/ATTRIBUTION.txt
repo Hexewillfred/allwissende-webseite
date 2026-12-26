@@ -1,0 +1,25 @@
+
+Daten und Bibliotheken für den interaktiven Weltglobus auf geografie.html
+=========================================================================
+
+data/countries-110m.json
+  Quelle: world-atlas (Mike Bostock), TopoJSON der Natural-Earth-Daten „Admin 0 – Countries“, Maßstab 1:110 Mio.
+  https://github.com/topojson/world-atlas · https://www.naturalearthdata.com/
+  Lizenz: Natural Earth ist Public Domain. world-atlas: ISC-Lizenz (siehe js/vendor/world-atlas-LICENSE.txt).
+
+data/countries-de.json
+  Deutsche Länderdaten (Name, Kontinent, Hauptstadt, Einwohnerzahl, Fläche, Link zur Kontinent-Seite),
+  Schlüssel = ISO-3166-1-numerische ID aus countries-110m.json (Kosovo, Somaliland und Nordzypern ohne numerische ID: KOS, SOL, CYN).
+  - Deutsche Ländernamen: world-countries (mledoze), translations.deu; Lizenz ODbL 1.0. https://github.com/mledoze/countries
+  - Einwohnerzahlen: UN World Population Prospects 2024, mittlere Variante, Stand 1. Juli 2025. https://population.un.org/wpp/
+    Ausnahmen: Somaliland und Nordzypern: Wikidata (CC0), Stand 2024; Französische Süd- und Antarktisgebiete: Natural Earth (Stand 2017);
+    Antarktika: keine dauerhafte Bevölkerung.
+  - Flächen: world-countries (mledoze); Kosovo, Somaliland, Nordzypern: Wikidata (CC0).
+  - Deutsche Hauptstadtnamen: Wikidata (CC0), deutschsprachige Bezeichnungen.
+  - Kontinent-Zuordnung: Natural Earth (Feld CONTINENT); Zypern und Nordzypern Europa, Französische Süd- und Antarktisgebiete Antarktika.
+
+js/vendor/d3.min.js
+  D3.js v7.9.2, ISC-Lizenz, Copyright Mike Bostock. https://d3js.org
+
+js/vendor/topojson-client.min.js
+  topojson-client v3.1.0, ISC-Lizenz, Copyright Mike Bostock. https://github.com/topojson/topojson-client
