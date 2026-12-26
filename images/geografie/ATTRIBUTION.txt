@@ -1050,3 +1050,62 @@ wahrzeichen/suedamerika-titicacasee-uros.jpg
 
 Hinweis: suedamerika-anden.jpg und wahrzeichen/suedamerika-torres-del-paine.jpg sowie suedamerika-iguazu.jpg und
 wahrzeichen/suedamerika-iguacu.jpg sind jeweils dasselbe Motiv und werden nie gemeinsam auf einer Seite verwendet.
+
+# Querschnitt Q1 Klima & Klimazonen (added 2026-12-26)
+
+klima-bluemarble.jpg
+  File: Blue Marble 2002.png | Public domain
+  https://commons.wikimedia.org/wiki/File:Blue_Marble_2002.png
+  Author: NASA (Terra/MODIS), uploaded version combined by Meow
+  Deckblatt geo-klima.html, Überblick (Satellitenbild der Erde, Querformat). Local copy: 1920×960.
+
+klima-zonen-legende.jpg
+  File: Köppen-Geiger climate classification (1980-2016).png | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:K%C3%B6ppen-Geiger_climate_classification_(1980-2016).png
+  Author: Maulucioni, based on a previous work by Beck, H.E. et al. 2018
+  Deckblatt geo-klima.html und Kapitel 2 (Köppen-Geiger-Weltkarte mit vollständiger Legende, Querformat). Local copy: 1920×1164.
+
+klima-thc.jpg
+  File: Thermohaline Circulation 2.png | Public domain
+  https://commons.wikimedia.org/wiki/File:Thermohaline_Circulation_2.png
+  Author: Robert Simmon, NASA; minor modifications by Robert A. Rohde
+  Kapitel 1, Abschnitt „Thermohaline Zirkulation“ (Schema, Querformat). Local copy: 1100×690.
+
+klima-monsun.jpg
+  File: Arrival of Monsoon in Maharashtra Western Ghats.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Arrival_of_Monsoon_in_Maharashtra_Western_Ghats.jpg
+  Author: Phadke09
+  Kapitel 3, Abschnitt „Monsunsysteme“ (Querformat). Local copy: 1920×1280.
+
+klima-tornado.jpg
+  File: Evolution of a Tornado.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Evolution_of_a_Tornado.jpg
+  Author: JasonWeingart
+  Kapitel 3, Abschnitt „Tornados“ (Querformat). Local copy: 1920×1280.
+
+klima-vostok.jpg
+  File: Vostok Station 2024.png | CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Vostok_Station_2024.png
+  Author: Arctic and Antarctic Research Institute
+  Kapitel 3, Fallbeispiel Wostok (Querformat). Local copy: 1299×732.
+
+klima-death-valley.jpg
+  File: Death Valley Mesquite Flats Sand Dunes 2013.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Death_Valley_Mesquite_Flats_Sand_Dunes_2013.jpg
+  Author: Tuxyso
+  Kapitel 3, Fallbeispiel Death Valley (Querformat). Local copy: 1920×792.
+
+klima-keeling.jpg
+  File: Keeling Curve up-to-date - MLO record.png | CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Keeling_Curve_up-to-date_-_MLO_record.png
+  Author: Scripps Institution of Oceanography at UC San Diego
+  Kapitel 4, Abschnitt „Der anthropogene Klimawandel“ (Keeling-Kurve, Querformat). Local copy: 1920×1239.
+
+klima-meereis.jpg
+  File: Arctic Sea Ice Minimum 2025 (SVS5583).png | Public domain
+  https://commons.wikimedia.org/wiki/File:Arctic_Sea_Ice_Minimum_2025_(SVS5583).png
+  Author: NASA's Scientific Visualization Studio
+  Kapitel 4, Abschnitt „Kippelemente“ (arktisches Meereis, Querformat). Local copy: 1920×1080.
+
+Hinweis: klima-zonen.jpg (ohne Legende) und klima-zonen-legende.jpg zeigen dieselbe Köppen-Geiger-Karte;
+auf den Q1-Seiten wird nur klima-zonen-legende.jpg verwendet, damit die Legende vollständig sichtbar ist.
