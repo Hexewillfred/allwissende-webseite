@@ -1109,3 +1109,42 @@ klima-meereis.jpg
 
 Hinweis: klima-zonen.jpg (ohne Legende) und klima-zonen-legende.jpg zeigen dieselbe Köppen-Geiger-Karte;
 auf den Q1-Seiten wird nur klima-zonen-legende.jpg verwendet, damit die Legende vollständig sichtbar ist.
+
+# --- Geografie Block 3 Q3: Meere & Ozeane – neu geladene Bilder (Wikimedia Commons, 2026-12-26) ---
+
+meere-foerderband.jpg
+  File: Overturning circulation of the global ocean.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Overturning_circulation_of_the_global_ocean.jpg
+  Author: NASA
+  Kapitel 2, Abschnitt „Das globale Förderband: Thermohaline Zirkulation und AMOC“ (Querformat). Local copy: 1920×960.
+
+meere-fundy-hopewell-rocks.jpg
+  File: Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks, Hopewell Cape, New Brunswick.jpg | CC0
+  https://commons.wikimedia.org/wiki/File:Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg
+  Author: Z3lvs
+  Kapitel 2, Abschnitt „Gezeiten: Ebbe und Flut“ (Hopewell Rocks bei Ebbe, Querformat). Local copy: 1920×1437.
+
+meere-mangroven.jpg
+  File: Detail of mangrove roots.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Detail_of_mangrove_roots.jpg
+  Author: Jonathan Wilkins
+  Kapitel 3, Abschnitt „Mangroven“ (Stelzwurzeln, Querformat). Local copy: 1920×1280.
+
+meere-kelpwald.jpg
+  File: Fish swarm through the kelp forest.jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Fish_swarm_through_the_kelp_forest.jpg
+  Author: oliver.dodd
+  Kapitel 3, Abschnitt „Kelpwälder“ (Querformat). Local copy: 1920×1278.
+
+meere-schwarzer-raucher.jpg
+  File: MARUM Schwarzer Raucher.jpg | CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:MARUM_Schwarzer_Raucher.jpg
+  Author: MARUM − Zentrum für Marine Umweltwissenschaften, Universität Bremen
+  Kapitel 3, Abschnitt „Hydrothermalquellen und Chemosynthese“ (Querformat). Local copy: 1920×1440.
+
+Vorhandene Bilder, die auf den Q3-Seiten verwendet werden: meere-wellen.jpg (Deckblatt-Hero), meere-ozeane.jpg (Karte im
+Fließtext von Deckblatt und Kapitel 1), meere-golfstrom.jpg (Header Kapitel 2), meere-korallen.jpg (Header Kapitel 3),
+europa-mittelmeer.jpg (Header Kapitel 1), asien-singapur-hafen.jpg (Header Kapitel 4), tektonik-atlantik.jpg (Hochformat,
+Kapitel 1, unbeschnitten in .figure--portrait), antarktika-schelfeiskante.jpg (Kapitel 1), australien-barrier-reef.jpg und
+australien-funafuti-atoll.jpg (Kapitel 3; australien-barrier-reef.jpg auch Kapitel 4), nordamerika-panamakanal.jpg,
+europa-rotterdam.jpg und antarktika-tafeleisberg.jpg (Kapitel 4). Nachweise siehe oben in dieser Datei.
