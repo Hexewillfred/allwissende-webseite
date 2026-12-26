@@ -1148,3 +1148,68 @@ europa-mittelmeer.jpg (Header Kapitel 1), asien-singapur-hafen.jpg (Header Kapit
 Kapitel 1, unbeschnitten in .figure--portrait), antarktika-schelfeiskante.jpg (Kapitel 1), australien-barrier-reef.jpg und
 australien-funafuti-atoll.jpg (Kapitel 3; australien-barrier-reef.jpg auch Kapitel 4), nordamerika-panamakanal.jpg,
 europa-rotterdam.jpg und antarktika-tafeleisberg.jpg (Kapitel 4). Nachweise siehe oben in dieser Datei.
+
+=== Querschnitt Q4: Flüsse & Süßwasser ===
+
+# --- Geografie Q4: Flüsse & Süßwasser – neu geladene Bilder (Wikimedia Commons / NASA, 2026-12-26) ---
+
+fluesse-wasserkreislauf.jpg
+  File:USGS WaterCycle English (2022).pdf | Public domain
+  https://commons.wikimedia.org/wiki/File:USGS_WaterCycle_English_(2022).pdf
+  Author: Corson-Dosch, H., Nell, C., Volentine, R., Archer, A.A., Bechtel, E., Bruce, J.L., Felts, N., Gross, T. A., Lopez-Trujillo, D., Riggs, C. E., Read, E. K.
+  Deckblatt (Überblick) und Kapitel 1, Abschnitt „Der globale Wasserkreislauf“ (USGS-Schema, Querformat). Local copy: 1920×1044.
+
+fluesse-altarme-jamal.jpg
+  File:Oxbow lake,Yamal Peninsula,Russia.JPG | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Oxbow_lake,Yamal_Peninsula,Russia.JPG
+  Author: katorisi
+  Kapitel 1, Mäander und Altarme (Luftbild Jamal-Halbinsel, Querformat). Local copy: 1920×1285.
+
+fluesse-mississippi-delta.jpg
+  File:Mississippi River Delta Aerial (33155714566).jpg | CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Mississippi_River_Delta_Aerial_(33155714566).jpg
+  Author: formulanone from Huntsville, United States
+  Kapitel 1, Deltas (Mississippi-Delta aus der Luft, Querformat). Local copy: 1920×1280.
+
+fluesse-jangtse-qutang.jpg
+  File:Qutang Gorge on Changjiang.jpg | CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Qutang_Gorge_on_Changjiang.jpg
+  Author: Tan Wei Liang Byorn
+  Kapitel 2, Steckbrief Jangtse (Qutang-Schlucht, Querformat). Local copy: 1920×1280.
+
+fluesse-mississippi.jpg
+  File:La Crosse August 2026 08 (Mississippi River and Mississippi River Bridge).jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:La_Crosse_August_2026_08_(Mississippi_River_and_Mississippi_River_Bridge).jpg
+  Author: Michael Barera
+  Kapitel 2, Steckbrief Mississippi-Missouri (Mississippi bei La Crosse, Querformat). Local copy: 1920×1280.
+
+fluesse-donau-wachau.jpg
+  File:Wachau vom Gochelberg 20220519 01.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Wachau_vom_Gochelberg_20220519_01.jpg
+  Author: Uoaei1
+  Kapitel 2, Steckbrief Donau (Wachau vom Gochelberg, Querformat). Local copy: 1920×960.
+
+fluesse-mekong-luang-prabang.jpg
+  File:Mountains clouds Mekong and dwellings from Mount Phou Si at sunrise in Luang Prabang Laos.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Mountains_clouds_Mekong_and_dwellings_from_Mount_Phou_Si_at_sunrise_in_Luang_Prabang_Laos.jpg
+  Author: Basile Morin
+  Kapitel 2, Steckbrief Mekong (Mekong bei Luang Prabang, Querformat). Local copy: 1920×1080.
+
+fluesse-drei-schluchten-damm.jpg
+  File:Three Gorges Dam 2014.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_2014.jpg
+  Author: Ekrem Canli
+  Kapitel 4, Abschnitt „Staudämme, Wasserkraft und Flussbegradigungen“ (Querformat). Local copy: 1920×1279.
+
+fluesse-aralsee-zeitreihe.jpg
+  File:Aral Sea 1989-2008.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Aral_Sea_1989-2008.jpg
+  Author: NASA, derivative work by Zafiroblue05 at en.wikipedia
+  Kapitel 4, Abschnitt „Wasserstress und schrumpfende Gewässer“ (NASA-Satellitenvergleich 1989/2008, Querformat). Local copy: 1471×1250.
+
+Vorhandene Bilder, die auf den Q4-Seiten verwendet werden: fluesse-maeander.jpg (Deckblatt-Hero), australien-murray-river.jpg (Header Kapitel 1),
+biome-amazonas-regenwald.jpg (Header Kapitel 2), suedamerika-amazonas.jpg (Kapitel 2, Steckbrief Amazonas), afrika-kairo.jpg (Kapitel 2, Steckbrief Nil),
+afrika-kongo-regenwald.jpg (Kapitel 2, Steckbrief Kongo), asien-varanasi.jpg (Kapitel 2, Steckbrief Ganges-Brahmaputra; Header Kapitel 4),
+asien-baikal-kap-burchan.jpg (Header Kapitel 3), klima-gletscher.jpg, nordamerika-grand-canyon.jpg und afrika-victoriafaelle.jpg (Kapitel 1),
+nordamerika-grosse-seen-satellit.jpg, suedamerika-titicacasee.jpg, suedamerika-perito-moreno.jpg, suedamerika-pantanal.jpg und afrika-okavango.jpg (Kapitel 3),
+asien-terrassen.jpg (Kapitel 4). Nachweise siehe oben in dieser Datei.
