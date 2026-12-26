@@ -6002,7 +6002,7 @@ a.geo-photo-card:hover::before { transform: scale(1.05); }
 .geo-card-fluesse { --geo-card-accent: #6bb6ec; --geo-card-img: url("../images/geografie/fluesse-maeander.jpg"); }
 .geo-card-wuesten { --geo-card-accent: #e8c078; --geo-card-img: url("../images/geografie/klima-wueste.jpg"); --geo-card-pos: center 55%; }
 .geo-card-biome { --geo-card-accent: #9ad86a; --geo-card-img: url("../images/geografie/biome-amazonas-regenwald.jpg"); }
-.geo-card-megastaedte { --geo-card-accent: #f5b451; --geo-card-img: url("../images/geografie/nordamerika-nyc.jpg"); --geo-card-pos: center 60%; }
+.geo-card-megastaedte { --geo-card-accent: #f5b451; --geo-card-img: url("../images/geografie/asien-shanghai.jpg"); --geo-card-pos: center 50%; }
 
 /* Themen-Headerbilder: --geo-header-img immer HIER im Stylesheet setzen (Pfade relativ zu css/),
    nicht per style-Attribut im HTML – dort würden relative Pfade nicht auf css/ bezogen. */
@@ -6426,3 +6426,6 @@ body[class*="theme-geo-"] .sources a { color: var(--geo-accent); }
 @media (max-width: 900px) { .geo-fact-bar.geo-fact-bar--8 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* Asien: Querformat-Heroes vollständig zeigen (kein Beschnitt durch max-height/cover) */
 body.theme-geo-asien .article-hero img { max-height: none; height: auto; object-fit: contain; }
+
+/* Hochformat-Abbildungen auf allen Geografie-Seiten mittig setzen */
+body[class*="theme-geo-"] .figure.figure--portrait { margin-inline: auto; }
