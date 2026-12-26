@@ -1419,3 +1419,74 @@ inseln-osterinsel-kueste.jpg
   Kapitel 4, Steckbrief Osterinsel (Rapa Nui) (Küstenlandschaft, Querformat). Local copy: 1920×1299.
 
 Vorhandene Bilder, die auf den Q10-Seiten verwendet werden: australien-funafuti-atoll.jpg (Deckblatt-Hero und Kapitel 3), wahrzeichen/australien-bora-bora.jpg (Deckblatt-Überblick, Header Kapitel 4 und Kapitel 1), europa-thingvellir.jpg (Header Kapitel 1 und Kapitel 4, Steckbrief Island), wuesten-groenland-eisschild.jpg (Header Kapitel 2 und Kapitel 4, Steckbrief Grönland), wahrzeichen/suedamerika-galapagos.jpg (Header Kapitel 3 und Kapitel 4, Steckbrief Galápagos), asien-borneo-regenwald.jpg (Kapitel 2 und Kapitel 4, Steckbrief Borneo), asien-krakatau.jpg (Kapitel 1), meere-korallen.jpg (Kapitel 1 und Kapitel 3), megastaedte-jakarta.jpg (Kapitel 2), europa-lofoten.jpg (Kapitel 2), wahrzeichen/australien-nan-madol.jpg (Kapitel 2), australien-gaualofa-vaka.jpg (Kapitel 2), australien-barrier-reef.jpg (Kapitel 3) und meere-mangroven.jpg (Kapitel 3). Nachweise siehe oben in dieser Datei.
+
+=== Querschnitt Q9: Welthandel, Seewege & Rohstoffe ===
+
+welthandel-containerterminal-hamburg.jpg
+  File: Container Terminal Tollerort 01.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Container_Terminal_Tollerort_01.jpg
+  Author: Huhu Uet
+  Deckblatt, Abschnitt „Überblick“ (Container Terminal Tollerort im Hamburger Hafen, Querformat). Local copy: 1920×1297.
+
+welthandel-suezkanal-satellit.jpg
+  File: Suez Canal, Egypt (satellite view).jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Suez_Canal,_Egypt_(satellite_view).jpg
+  Author: Axelspace Corporation
+  Deckblatt, Abschnitt „Überblick“, und Kapitel 2, Steckbrief Suezkanal (Suezkanal aus dem All, Querformat). Local copy: 1920×1080.
+
+welthandel-containerschiff-luftbild.jpg
+  File: Aerial photograph of a cargo ship.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_a_cargo_ship.jpg
+  Author: Wilfredo Rodríguez (Wilfredor)
+  Kapitel 1, Abschnitt „Die Containerrevolution von 1956“, und Kapitel 2, Steckbrief Panamakanal (Containerschiff aus der Luft, Querformat). Local copy: 1920×1338.
+
+
+welthandel-hormus-satellit.jpg
+  File: Strait of Hormuz (MODIS 2020-12-04).jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg
+  Author: MODIS Land Rapid Response Team, NASA GSFC
+  Kapitel 2, Steckbrief Straße von Hormus (Satellitenbild, Querformat). Local copy: 1920×1496.
+
+welthandel-bab-al-mandab.jpg
+  File: Bab-el-Mandeb, outer space.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Bab-el-Mandeb,_outer_space.jpg
+  Author: Earth Science and Remote Sensing Unit, NASA Johnson Space Center
+  Kapitel 2, Steckbrief Bab al-Mandab (Satellitenaufnahme, Querformat). Local copy: 1263×939.
+
+welthandel-bosporus-frachtschiff.jpg
+  File: Istanbul Bosphorus General cargo ship PALLADIY IMG 8543 1940.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Istanbul_Bosphorus_General_cargo_ship_PALLADIY_IMG_8543_1940.jpg
+  Author: Alexxx1979
+  Kapitel 2, Steckbrief Bosporus und Dardanellen (Frachtschiff auf dem Bosporus vor Istanbul, Querformat). Local copy: 1920×1017.
+
+welthandel-gibraltar-strasse.jpg
+  File: Blick auf die Straße von Gibraltar mit der Küste von Marokko - 52345002585.jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Blick_auf_die_Stra%C3%9Fe_von_Gibraltar_mit_der_K%C3%BCste_von_Marokko_-_52345002585.jpg
+  Author: Werner Wilmes
+  Kapitel 2, Steckbrief Straße von Gibraltar (Blick auf die marokkanische Küste, Querformat). Local copy: 1920×1080.
+
+welthandel-lng-tanker.jpg
+  File: BW HELIOS (53509514133).jpg | CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:BW_HELIOS_(53509514133).jpg
+  Author: kees torn
+  Kapitel 3, Abschnitt „Erdgas und LNG“ (LNG-Tanker BW Helios, Querformat). Local copy: 1920×877.
+
+welthandel-halbleiter-wafer.jpg
+  File: Semiconductor Wafer of Microelectronics.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg
+  Author: DrHughManning
+  Kapitel 4, Abschnitt „Mikroelektronik und die Konzentration in Taiwan“ (Halbleiter-Wafer, Querformat). Local copy: 1920×1080.
+
+welthandel-ever-given-suezkanal.jpg
+  File: Ever Given in Suez Canal viewed from ISS.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg
+  Author: NASA JSC ISS image library
+  Kapitel 4, Abschnitt „Die Ever Given 2021“ (die Ever Given im Suezkanal aus Sicht der ISS, Querformat). Local copy: 1674×1159.
+
+welthandel-gueterzug-cr-express.jpg
+  File: CR Express train near Putian, Zhengzhou 2020061201.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:CR_Express_train_near_Putian,_Zhengzhou_2020061201.jpg
+  Author: Windmemories
+  Kapitel 4, Abschnitt „Die Neue Seidenstraße und westliche Gegenprojekte“ (Containerzug der China Railway Express, Querformat). Local copy: 1800×1200.
+
+Vorhandene Bilder, die auf den Q9-Seiten verwendet werden: asien-singapur-hafen.jpg (Deckblatt-Hero und Kapitel 2, Steckbrief Straße von Malakka), afrika-tanger-med.jpg (Header Kapitel 1), nordamerika-panamakanal.jpg (Header Kapitel 2 und Kapitel 4, Abschnitt „Die Dürre am Panamakanal“), suedamerika-lithium-atacama.jpg (Header Kapitel 3), afrika-eisenbahn.jpg (Header Kapitel 4), wahrzeichen/afrika-kap-guten-hoffnung.jpg (Kapitel 1 und Kapitel 2), klima-meereis.jpg (Kapitel 1), europa-rotterdam.jpg (Kapitel 1 und Kapitel 3), asien-shanghai.jpg (Kapitel 1), wahrzeichen/suedamerika-salar-uyuni.jpg (Kapitel 3), australien-pilbara-mine.jpg (Kapitel 3 und Kapitel 4) und suedamerika-soja.jpg (Kapitel 3 und Kapitel 4). Nachweise siehe oben in dieser Datei.
