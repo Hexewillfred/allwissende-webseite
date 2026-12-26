@@ -829,3 +829,145 @@ wahrzeichen/nordamerika-panamakanal.jpg
   https://commons.wikimedia.org/wiki/File:Panama_Canal,_Agua_Clara_locks.jpg
   Author: Dr. Thomas Liptak
   Kapitel 5, Steckbrief Panamakanal (Querformat; inhaltsgleich mit nordamerika-panamakanal.jpg, nur auf anderer Seite verwendet). Local copy: 1920×1080.
+
+# --- Geografie Block 2: Südamerika – neu geladene Bilder (Wikimedia Commons, 2026-12-26) ---
+suedamerika-satellit.jpg
+  File:South America satellite view.png | CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:South_America_satellite_view.png
+  Author: Przemek Pietrak
+  Kapitel 1, Headerbild (Satellitenansicht Südamerikas, Querformat). Local copy: 1527×970.
+
+suedamerika-roraima.jpg
+  File:Roraima3 (79).JPG | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Roraima3_(79).JPG
+  Author: Paolo Costa Baldi
+  Kapitel 1, Abschnitt „Guayana-Schild“ (Querformat). Local copy: 1920×1014.
+
+suedamerika-pantanal.jpg
+  File:Pantanal Corumbá-MS 01.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Pantanal_Corumb%C3%A1-MS_01.jpg
+  Author: Wilson Brito7
+  Kapitel 1, Abschnitt „Tiefländer, Pantanal und Patagonien“ (Querformat). Local copy: 1920×1080.
+
+suedamerika-perito-moreno.jpg
+  File:Perito Moreno Glacier Patagonia Argentina Luca Galuzzi 2005.JPG | CC BY-SA 2.5
+  https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG
+  Author: Luca Galuzzi (Lucag)
+  Kapitel 1, Abschnitt „Tiefländer, Pantanal und Patagonien“ (Patagonien, Querformat). Local copy: 1920×1280.
+
+suedamerika-cerrado.jpg
+  File:Um dia de quase chuva no Cerrado goiano.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Um_dia_de_quase_chuva_no_Cerrado_goiano.jpg
+  Author: Joedison Rocha
+  Kapitel 2, Abschnitt „Cerrado, Caatinga und Gran Chaco“ (Querformat). Local copy: 1920×1440.
+
+suedamerika-pampa.jpg
+  File:Ganado vacuno en Pampas-1.JPG | CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Ganado_vacuno_en_Pampas-1.JPG
+  Author: Digary
+  Kapitel 2, Abschnitt „Llanos und Pampa“ (Querformat). Local copy: 1920×1080.
+
+suedamerika-atacama.jpg
+  File:Miscanti Lagoon near San Pedro de Atacama Chile Luca Galuzzi 2006.jpg | CC BY-SA 2.5
+  https://commons.wikimedia.org/wiki/File:Miscanti_Lagoon_near_San_Pedro_de_Atacama_Chile_Luca_Galuzzi_2006.jpg
+  Author: Luca Galuzzi (Lucag)
+  Kapitel 2, Abschnitt „Atacama“ (Laguna Miscanti, Querformat). Local copy: 1920×1280.
+
+suedamerika-patagonien-steppe.jpg
+  File:Morning on the Patagonian Steppe.jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Morning_on_the_Patagonian_Steppe.jpg
+  Author: Remarksman
+  Kapitel 2, Abschnitt „Patagonische Steppe und südliche Wälder“ (Querformat). Local copy: 1920×1080.
+
+suedamerika-titicacasee.jpg
+  File:Lake Titicaca near Capachica, Peru.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Lake_Titicaca_near_Capachica,_Peru.jpg
+  Author: Miro Denck
+  Kapitel 2, Abschnitt „Titicacasee und weitere Seen“ (Querformat). Local copy: 1920×1287.
+
+suedamerika-sao-paulo.jpg
+  File:Panorama of Sao Paulo from Avenida Santa Catarina.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Panorama_of_Sao_Paulo_from_Avenida_Santa_Catarina.jpg
+  Author: Wilfredo Rodríguez (Wilfredor)
+  Kapitel 3, Headerbild (Panorama São Paulo, Querformat). Local copy: 1920×789.
+
+suedamerika-buenos-aires.jpg
+  File:Buenos Aires, Argentina Skyline - panoramio (3).jpg | CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Buenos_Aires,_Argentina_Skyline_-_panoramio_(3).jpg
+  Author: Michelle Maria
+  Kapitel 3, Abschnitt „Buenos Aires“ (Querformat). Local copy: 1920×1053.
+
+suedamerika-rio-zuckerhut.jpg
+  File:Sugarloaf Mountain, Rio de Janeiro, Brazil.jpg | CC0
+  https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain,_Rio_de_Janeiro,_Brazil.jpg
+  Author: Wilfredo Rodríguez (Wilfredor)
+  Kapitel 3, Abschnitt „Rio de Janeiro“ (Zuckerhut, Querformat). Local copy: 1920×1188.
+
+suedamerika-lima.jpg
+  File:Coast of Lima Peru.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Coast_of_Lima_Peru.jpg
+  Author: Checo890
+  Kapitel 3, Abschnitt „Lima“ (Querformat). Local copy: 1920×1080.
+
+suedamerika-bogota.jpg
+  File:Skyline downtown Bogota.jpg | CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Skyline_downtown_Bogota.jpg
+  Author: Tijs Zwinkels
+  Kapitel 3, Abschnitt „Bogotá“ (Querformat). Local copy: 1920×1278.
+
+suedamerika-santiago.jpg
+  File:Santiago night skyline.jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Santiago_night_skyline.jpg
+  Author: Javier Vieras
+  Kapitel 3, Abschnitt „Santiago de Chile“ (Querformat). Local copy: 1920×1222.
+
+suedamerika-otavalo-markt.jpg
+  File:Otavalo Market (43775961872).jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Otavalo_Market_(43775961872).jpg
+  Author: Paul from Hacketts Cove, Canada
+  Kapitel 4, Headerbild (Markt in Otavalo, Ecuador, Querformat). Local copy: 1920×1285.
+
+suedamerika-moray.jpg
+  File:View of Inca terraces of Moray, 2018.jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:View_of_Inca_terraces_of_Moray,_2018.jpg
+  Author: F Delventhal
+  Kapitel 4, Abschnitt „Indigene Kulturen“ (Querformat). Local copy: 1920×1440.
+
+suedamerika-soja.jpg
+  File:Plantação de Soja em Novo Barreiro.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Planta%C3%A7%C3%A3o_de_Soja_em_Novo_Barreiro.jpg
+  Author: Lucas Friederich
+  Kapitel 4, Abschnitt „Agrarexporte“ (Querformat). Local copy: 1920×1287.
+
+suedamerika-lithium-atacama.jpg
+  File:ISS-64 Salar de Atacama salt works, Chile.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:ISS-64_Salar_de_Atacama_salt_works,_Chile.jpg
+  Author: NASA
+  Kapitel 4, Abschnitt „Bergbau und Energie“ (Salar de Atacama von der ISS, Querformat). Local copy: 1920×1280.
+
+suedamerika-karneval-rio.jpg
+  File:Carnival Parade in Rio - Sambadrome Monday Night 21.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Carnival_Parade_in_Rio_-_Sambadrome_Monday_Night_21.jpg
+  Author: Stacey, Brian
+  Kapitel 4, Abschnitt „Kultur“ (Querformat). Local copy: 1920×1278.
+
+wahrzeichen/suedamerika-machu-picchu-blick.jpg
+  File:Machu Picchu, Perú, 2015-07-30, DD 47.JPG | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG
+  Author: Diego Delso
+  Kapitel 5, Steckbrief Machu Picchu (Querformat; Header zeigt das vorhandene Machu-Picchu-Bild). Local copy: 1920×1276.
+
+wahrzeichen/suedamerika-angel-falls.jpg
+  File:Salto del Angel-Canaima-Venezuela18.JPG | CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Salto_del_Angel-Canaima-Venezuela18.JPG
+  Author: Diego Delso
+  Kapitel 5, Steckbrief Angel Falls (Querformat). Local copy: 1920×1440.
+
+wahrzeichen/suedamerika-titicacasee-uros.jpg
+  File:Islas flotantes de los Uros, Lago Titicaca, Perú, 2015-08-01, DD 25.JPG | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Islas_flotantes_de_los_Uros,_Lago_Titicaca,_Per%C3%BA,_2015-08-01,_DD_25.JPG
+  Author: Diego Delso
+  Kapitel 5, Steckbrief Titicacasee (schwimmende Inseln der Uros, Querformat). Local copy: 1920×888.
+
+Hinweis: suedamerika-anden.jpg und wahrzeichen/suedamerika-torres-del-paine.jpg sowie suedamerika-iguazu.jpg und
+wahrzeichen/suedamerika-iguacu.jpg sind jeweils dasselbe Motiv und werden nie gemeinsam auf einer Seite verwendet.
