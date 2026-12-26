@@ -719,3 +719,113 @@ wahrzeichen/antarktika-blood-falls.jpg
   File: Blood Falls by Peter Rejcek.jpg | Public domain
   https://commons.wikimedia.org/wiki/File:Blood_Falls_by_Peter_Rejcek.jpg
   Credit: National Science Foundation / Peter Rejcek
+
+# --- Geografie Block 2: Nordamerika (neu geladene Bilder, 2026-12-26) ---
+
+nordamerika-denali.jpg
+  File: Parque nacional y reserva Denali, Alaska, Estados Unidos, 2017-08-30, DD 72.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Parque_nacional_y_reserva_Denali,_Alaska,_Estados_Unidos,_2017-08-30,_DD_72.jpg
+  Author: Diego Delso
+  Kapitel 1, Headerbild (Querformat-Panorama der Alaskakette). Local copy: 1920×774.
+
+nordamerika-kanadischer-schild.jpg
+  File: Canadian Shield, Rainy Lake (Mn & Ont).jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Canadian_Shield,_Rainy_Lake_(Mn_%26_Ont).jpg
+  Author: Chris Light
+  Kapitel 1, Abschnitt „Der Kanadische Schild“ (Querformat). Local copy: 1920×704.
+
+nordamerika-carrizo-plain-satellit.jpg
+  File: Carrizo Plain, California (ASTER).jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Carrizo_Plain,_California_(ASTER).jpg
+  Author: NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team
+  Kapitel 1, Abschnitt „San-Andreas-Verwerfung und Plattentektonik am Westrand“ (Satellitenbild, Querformat). Local copy: 1920×1144.
+
+wahrzeichen/nordamerika-yellowstone.jpg
+  File: Aerial image of Grand Prismatic Spring (view from the south).jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg
+  Author: Carsten Steger
+  Kapitel 5, Steckbrief Yellowstone; außerdem Kapitel 1, Abschnitt „Der Yellowstone-Supervulkan“ (Querformat). Local copy: 1920×1360.
+
+nordamerika-grosse-seen-satellit.jpg
+  File: MODIS satellite image of Great Lakes (15871272758).jpg | CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:MODIS_satellite_image_of_Great_Lakes_(15871272758).jpg
+  Author: NOAA Great Lakes Environmental Research Laboratory
+  Kapitel 1, Abschnitt „Die Eiszeiten und die Entstehung der Großen Seen“ (Satellitenbild, Querformat). Local copy: 1920×1284.
+
+nordamerika-hurrikan-isabel.jpg
+  File: Hurricane Isabel from ISS.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Hurricane_Isabel_from_ISS.jpg
+  Author: Image courtesy of Mike Trenchard, Earth Sciences & Image Analysis Laboratory, NASA Johnson Space Center.
+  Kapitel 2, Abschnitt „Extremwetter: Kaltluft, Tornados und Hurrikans“ (Querformat). Local copy: 1920×1271.
+
+nordamerika-taiga.jpg
+  File: Taiga and bedrock in Yellowknife.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Taiga_and_bedrock_in_Yellowknife.jpg
+  Author: Daniel Case
+  Kapitel 2, Abschnitt „Biome und Naturräume“ (borealer Nadelwald, Querformat). Local copy: 1920×1280.
+
+nordamerika-praerie.jpg
+  File: Grasslands National Park.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Grasslands_National_Park.jpg
+  Author: Eric Van Lochem
+  Kapitel 2, Abschnitt „Große Flüsse und Seen“ (Prärie, Querformat). Local copy: 1920×1272.
+
+nordamerika-regenwald-corcovado.jpg
+  File: Corcovado National Park (8440028662).jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Corcovado_National_Park_(8440028662).jpg
+  Author: rob Stoeltje from loenen, netherlands
+  Kapitel 2, Abschnitt „Biome und Naturräume“ (tropischer Regenwald, Querformat). Local copy: 1920×1277.
+
+nordamerika-sonora.jpg
+  File: Saguaro forest in Sonora 02.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Saguaro_forest_in_Sonora_02.jpg
+  Author: Tomascastelazo
+  Kapitel 2, Abschnitt „Klimawandel und Umweltveränderungen“ (Sonora-Wüste, Querformat). Local copy: 1920×1280.
+
+nordamerika-mexiko-stadt.jpg
+  File: Mexico City Reforma skyline (cropped).jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Mexico_City_Reforma_skyline_(cropped).jpg
+  Author: Jonathan Salvador
+  Kapitel 3, Abschnitt „Großregionen Nordamerikas“ (Skyline, Querformat). Local copy: 1920×1287.
+
+nordamerika-chicago.jpg
+  File: Skyline de Chicago desde el centro, Illinois, Estados Unidos, 2012-10-20, DD 06.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Skyline_de_Chicago_desde_el_centro,_Illinois,_Estados_Unidos,_2012-10-20,_DD_06.jpg
+  Author: Diego Delso
+  Kapitel 3, Abschnitt „Metropolräume“ (Querformat). Local copy: 1920×929.
+
+nordamerika-toronto.jpg
+  File: Toronto skyline viewed from Trillium Park.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Toronto_skyline_viewed_from_Trillium_Park.jpg
+  Author: Maksim Sokolov (maxergon.com)
+  Kapitel 3, Abschnitt „Metropolräume“ (Querformat-Skyline mit CN Tower). Local copy: 1920×1047.
+
+nordamerika-quebec.jpg
+  File: Quebec-city Corridor du Littoral (2).JPG | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Quebec-city_Corridor_du_Littoral_(2).JPG
+  Author: Pierre André
+  Kapitel 4, Headerbild (Québec, Querformat). Local copy: 1920×1276.
+
+nordamerika-markt-chichicastenango.jpg
+  File: Chichicastenango market.jpg | CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Chichicastenango_market.jpg
+  Author: Toby Argüelles
+  Kapitel 4, Abschnitt „Demografie: Einwanderungsgesellschaften und indigene Völker“ (Querformat). Local copy: 1920×1152.
+
+nordamerika-panamakanal.jpg
+  File: Panama Canal, Agua Clara locks.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Panama_Canal,_Agua_Clara_locks.jpg
+  Author: Dr. Thomas Liptak
+  Kapitel 4, Abschnitt „Wirtschaft“ (Agua-Clara-Schleusen, Querformat). Local copy: 1920×1080.
+
+wahrzeichen/nordamerika-teotihuacan.jpg
+  File: Teotihuacán, México, 2013-10-13, DD 71.JPG | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Teotihuac%C3%A1n,_M%C3%A9xico,_2013-10-13,_DD_71.JPG
+  Author: Diego Delso
+  Kapitel 5, Steckbrief Teotihuacán (Querformat-Panorama). Local copy: 1920×874.
+
+wahrzeichen/nordamerika-panamakanal.jpg
+  File: Panama Canal, Agua Clara locks.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Panama_Canal,_Agua_Clara_locks.jpg
+  Author: Dr. Thomas Liptak
+  Kapitel 5, Steckbrief Panamakanal (Querformat; inhaltsgleich mit nordamerika-panamakanal.jpg, nur auf anderer Seite verwendet). Local copy: 1920×1080.
