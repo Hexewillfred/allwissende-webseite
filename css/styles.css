@@ -6674,12 +6674,46 @@ body[class*="theme-geo-"] .figure.figure--portrait { margin-inline: auto; }
   line-height: 1.5;
   color: var(--geo-muted);
 }
-.geo-globe-status {
+.geo-globe-status,
+.sr-only {
   position: absolute;
-  width: 1px; height: 1px;
+  width: 1px;
+  height: 1px;
   overflow: hidden;
-  clip: rect(0 0 0 0);
+  clip: rect(0, 0, 0, 0);
   white-space: nowrap;
+}
+/* Kompakte Länder-Info: Label unterstrichen + Doppelpunkt + Wert in einer Zeile */
+.geo-globe-facts--compact { gap: 0.45rem; margin: 0.4rem 0 0; }
+.geo-globe-facts--compact > .geo-globe-fact {
+  display: block;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(92, 184, 234, 0.14);
+  line-height: 1.55;
+  font-size: 0.98rem;
+}
+.geo-globe-facts--compact > .geo-globe-fact:last-child { border-bottom: 0; }
+.geo-globe-facts--compact dt {
+  display: inline;
+  font-size: inherit;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--geo-accent);
+}
+.geo-globe-facts--compact .geo-globe-fact-label {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.geo-globe-facts--compact dd {
+  display: inline;
+  font-weight: 600;
+  color: var(--geo-heading);
+  font-size: inherit;
+}
+@media (max-width: 480px) {
+  .geo-globe-facts--compact > .geo-globe-fact { font-size: 0.95rem; }
 }
 @media (max-width: 860px) {
   .geo-globe-layout { grid-template-columns: minmax(0, 1fr); }

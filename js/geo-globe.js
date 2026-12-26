@@ -314,18 +314,18 @@
       return;
     }
     var contName = m.kontinent;
+    function fact(label, field, value) {
+      return '<div class="geo-globe-fact"><dt><span class="geo-globe-fact-label">' + escapeHtml(label) + '</span>:</dt> <dd data-field="' + field + '">' + escapeHtml(value) + '</dd></div>';
+    }
     info.innerHTML =
       '<div class="geo-globe-info-card">' +
       '<span class="geo-tag">' + escapeHtml(contName) + '</span>' +
       '<h3 class="geo-globe-country">' + escapeHtml(m.name) + '</h3>' +
-      '<dl class="geo-globe-facts">' +
-      '<div><dt>Kontinent</dt><dd data-field="kontinent">' + escapeHtml(contName) + '</dd></div>' +
-      '<div><dt>Hauptstadt</dt><dd data-field="hauptstadt">' + escapeHtml(m.hauptstadt) + '</dd></div>' +
-      '<div><dt>Einwohnerzahl</dt><dd data-field="einwohner">' + escapeHtml(formatPop(m)) + '</dd></div>' +
-      '<div><dt>Fläche</dt><dd data-field="flaeche">' + escapeHtml(formatArea(m.flaeche)) + '</dd></div>' +
+      '<dl class="geo-globe-facts geo-globe-facts--compact">' +
+      fact("Hauptstadt", "hauptstadt", m.hauptstadt) +
+      fact("Einwohnerzahl", "einwohner", formatPop(m)) +
+      fact("Fläche", "flaeche", formatArea(m.flaeche)) +
       '</dl>' +
-      '<a class="geo-globe-link" data-field="link" href="' + escapeHtml(m.link) + '">Mehr über ' + escapeHtml(contName) + ' →</a>' +
-      '<p class="geo-globe-info-note">Einwohner: ' + escapeHtml(m.einwohnerQuelle) + ' · Fläche: ' + escapeHtml(m.flaecheQuelle) + '</p>' +
       '</div>';
   }
 
@@ -339,7 +339,6 @@
       var c = d3.geoCentroid(f);
       var targetZoom = zoom;
       if (!targetZoom) {
-        var b = d3.geoBounds(f);
         targetZoom = state.zoom < 1.25 ? 1.25 : state.zoom;
         if (m && m.kontinent === "Antarktika") targetZoom = 1.1;
       }
@@ -425,7 +424,7 @@
       if (wasDrag && !moved && ev.type === "pointerup") {
         var p = canvasPoint(ev);
         var f = featureAt(p[0], p[1]);
-        if (f) selectFeature(f, false);
+        if (f) selectFeature(f, true);
         else setAutoRotate(false);
       }
     }
