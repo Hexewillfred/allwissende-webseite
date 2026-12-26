@@ -2223,14 +2223,18 @@ body.theme-mittelalter .site-nav a:hover {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2rem;
-  height: 2rem;
+  width: auto;
+  min-height: 1.7rem;
+  padding: 0.22rem 0.7rem;
   border-radius: 6px;
   background: linear-gradient(135deg, #8e2435, #5e1824);
   border: 1px solid rgba(236, 193, 106, 0.6);
   color: #f7dfa6;
   font-weight: 700;
-  font-size: 0.9rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
   margin-bottom: 0.65rem;
 }
 
