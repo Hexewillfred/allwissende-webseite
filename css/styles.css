@@ -1605,7 +1605,7 @@ body.theme-aegypten .content-panel {
 
 .card.card-aegypten h2 {
   color: #fdf1d4;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 2px 12px rgba(0, 0, 0, 0.75);
 }
 
 .card.card-aegypten p {
@@ -2054,7 +2054,7 @@ body.theme-griechenland .chapter-pager a:hover {
 
 .card.card-griechenland h2 {
   color: #f6f9fc;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 2px 12px rgba(0, 0, 0, 0.75);
 }
 
 .card.card-griechenland p {
@@ -5535,3 +5535,855 @@ body.theme-rom .chapter-pager a:hover {
   .rom-header { padding: 1.4rem 1.25rem; }
 }
 @media (max-width: 520px) { .rom-era-bar { grid-template-columns: 1fr; } }
+
+/* ==========================================================================
+   Geografie-Fundament (ab 2026-12-26): dunkler Weltatlas-Hub + 14 Themenwelten
+   Alle Regeln sind auf body.theme-geo-* bzw. .geo-* beschränkt, damit die
+   bestehenden Geografie-Seiten (body.theme-geografie) unverändert bleiben.
+   ========================================================================== */
+
+/* --- Gemeinsame Basis aller neuen Geografie-Themes ------------------------- */
+body[class*="theme-geo-"] {
+  --geo-bg: #070f1a;
+  --geo-surface: #0f1c2c;
+  --geo-surface-2: #16283c;
+  --geo-accent: #5fb3e6;
+  --geo-accent-2: #d8b46a;
+  --geo-border: rgba(95, 179, 230, 0.26);
+  --geo-text: #e8eef4;
+  --geo-muted: #b4c2cf;
+  --geo-heading: #f4f7fa;
+  --geo-bg-img: url("../images/geografie/bg-weltkarte.jpg");
+  --geo-bg-overlay: linear-gradient(180deg, rgba(5, 11, 20, 0.86) 0%, rgba(6, 13, 23, 0.92) 55%, rgba(4, 9, 17, 0.96) 100%);
+  position: relative;
+  isolation: isolate;
+  background: var(--geo-bg);
+  color: var(--geo-text);
+}
+
+body[class*="theme-geo-"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--geo-bg-overlay), var(--geo-bg-img) center / cover no-repeat;
+}
+
+body[class*="theme-geo-"] .topbar {
+  background: color-mix(in srgb, var(--geo-bg) 92%, transparent);
+  border-bottom: 2px solid var(--geo-accent);
+}
+
+body[class*="theme-geo-"] .brand-mark {
+  background: linear-gradient(135deg, var(--geo-accent), var(--geo-accent-2));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--geo-accent) 20%, transparent);
+}
+
+body[class*="theme-geo-"] .nav a:hover,
+body[class*="theme-geo-"] .nav a.active {
+  background: color-mix(in srgb, var(--geo-accent) 18%, transparent);
+  color: var(--geo-accent);
+}
+
+body[class*="theme-geo-"] .breadcrumb { color: var(--geo-muted); }
+body[class*="theme-geo-"] .breadcrumb a { color: var(--geo-accent); }
+body[class*="theme-geo-"] .breadcrumb a:hover { color: var(--geo-heading); }
+
+body[class*="theme-geo-"] .footer {
+  color: var(--geo-muted);
+  border-top: 1px solid var(--geo-border);
+  padding-top: 1.2rem;
+}
+
+/* --- 14 individuelle dunkle Farbwelten ------------------------------------ */
+/* Hub: Weltatlas-Nachtblau mit Blue Marble */
+body.theme-geo-hub {
+  --geo-bg: #060e19;
+  --geo-surface: #0d1b2c;
+  --geo-surface-2: #14283e;
+  --geo-accent: #5cb8ea;
+  --geo-accent-2: #e0bc72;
+  --geo-border: rgba(92, 184, 234, 0.28);
+  --geo-bg-overlay: linear-gradient(180deg, rgba(4, 10, 19, 0.74) 0%, rgba(5, 12, 22, 0.88) 50%, rgba(3, 8, 15, 0.95) 100%);
+}
+
+/* Europa: Atlantikblau / Sandstein / Schiefer */
+body.theme-geo-europa {
+  --geo-bg: #0d141c;
+  --geo-surface: #16212d;
+  --geo-surface-2: #1f2d3b;
+  --geo-accent: #6ea6d6;
+  --geo-accent-2: #d8c39a;
+  --geo-border: rgba(150, 170, 190, 0.28);
+}
+
+/* Afrika: Nachtbraun / Savannen-Ocker / Kupfer */
+body.theme-geo-afrika {
+  --geo-bg: #140e09;
+  --geo-surface: #221810;
+  --geo-surface-2: #2e2116;
+  --geo-accent: #d9a04a;
+  --geo-accent-2: #c8703f;
+  --geo-border: rgba(217, 160, 74, 0.28);
+}
+
+/* Asien: Dunkelschiefer / Jade / Gold */
+body.theme-geo-asien {
+  --geo-bg: #0f1416;
+  --geo-surface: #182124;
+  --geo-surface-2: #212d30;
+  --geo-accent: #5fbf9a;
+  --geo-accent-2: #dcb75e;
+  --geo-border: rgba(95, 191, 154, 0.26);
+}
+
+/* Nordamerika: Kiefern-Schiefer / Canyon-Terrakotta */
+body.theme-geo-nordamerika {
+  --geo-bg: #0e1413;
+  --geo-surface: #17211f;
+  --geo-surface-2: #202c29;
+  --geo-accent: #cf7350;
+  --geo-accent-2: #8fb39a;
+  --geo-border: rgba(207, 115, 80, 0.28);
+}
+
+/* Südamerika: Regenwald-Smaragd / Anden-Gold */
+body.theme-geo-suedamerika {
+  --geo-bg: #08130f;
+  --geo-surface: #0f201a;
+  --geo-surface-2: #162c24;
+  --geo-accent: #3fc48a;
+  --geo-accent-2: #e0b955;
+  --geo-border: rgba(63, 196, 138, 0.26);
+}
+
+/* Australien & Ozeanien: Outback-Rostrot / Korallen-Türkis */
+body.theme-geo-australien {
+  --geo-bg: #150d0b;
+  --geo-surface: #241512;
+  --geo-surface-2: #301d18;
+  --geo-accent: #d3653f;
+  --geo-accent-2: #45c4c0;
+  --geo-border: rgba(211, 101, 63, 0.30);
+}
+
+/* Antarktika: Polar-Nachtblau / Eis-Cyan */
+body.theme-geo-antarktika {
+  --geo-bg: #060d18;
+  --geo-surface: #0c1828;
+  --geo-surface-2: #122338;
+  --geo-accent: #8fdcf2;
+  --geo-accent-2: #d6eef7;
+  --geo-border: rgba(143, 220, 242, 0.26);
+}
+
+/* Q1 Klima & Klimazonen: Gewitter-Schiefer / Sonnen-Bernstein */
+body.theme-geo-klima {
+  --geo-bg: #0d1219;
+  --geo-surface: #161e29;
+  --geo-surface-2: #1f2a38;
+  --geo-accent: #f0b44c;
+  --geo-accent-2: #7fb6e0;
+  --geo-border: rgba(240, 180, 76, 0.26);
+}
+
+/* Q2 Gebirge & Plattentektonik: Granit-Anthrazit / Gletscherblau / Felsocker */
+body.theme-geo-gebirge {
+  --geo-bg: #111315;
+  --geo-surface: #1c1f22;
+  --geo-surface-2: #262a2e;
+  --geo-accent: #9cc3d8;
+  --geo-accent-2: #c9a36b;
+  --geo-border: rgba(156, 195, 216, 0.26);
+}
+
+/* Q3 Meere & Ozeane: Tiefsee-Navy / Lagunen-Türkis / Gischt */
+body.theme-geo-meere {
+  --geo-bg: #05101c;
+  --geo-surface: #0a1c2e;
+  --geo-surface-2: #0f2840;
+  --geo-accent: #36c2c9;
+  --geo-accent-2: #bfe6ef;
+  --geo-border: rgba(54, 194, 201, 0.26);
+}
+
+/* Q4 Flüsse & Süßwasser: Flussnacht-Blaugrün / Wasserblau / Ufersand */
+body.theme-geo-fluesse {
+  --geo-bg: #08141a;
+  --geo-surface: #0f212a;
+  --geo-surface-2: #162d38;
+  --geo-accent: #5aa9e6;
+  --geo-accent-2: #cdbb8e;
+  --geo-border: rgba(90, 169, 230, 0.26);
+}
+
+/* Q5 Wüsten & Extremräume: Nacht-Sandbraun / Dünen-Gold / Abendrot */
+body.theme-geo-wuesten {
+  --geo-bg: #16100b;
+  --geo-surface: #241a12;
+  --geo-surface-2: #31241a;
+  --geo-accent: #e3b768;
+  --geo-accent-2: #d98a6a;
+  --geo-border: rgba(227, 183, 104, 0.28);
+}
+
+/* Q6 Biome & Ökosysteme: Waldboden-Dunkelgrün / Blattgrün / Blüten-Magenta */
+body.theme-geo-biome {
+  --geo-bg: #0b120c;
+  --geo-surface: #131e15;
+  --geo-surface-2: #1b2a1e;
+  --geo-accent: #8ccf5a;
+  --geo-accent-2: #d98ab0;
+  --geo-border: rgba(140, 207, 90, 0.26);
+}
+
+/* Q7 Megastädte & Weltbevölkerung: Nachtstadt-Graphit / Neon-Amber / Stahlblau */
+body.theme-geo-megastaedte {
+  --geo-bg: #0e0f13;
+  --geo-surface: #181a20;
+  --geo-surface-2: #22252d;
+  --geo-accent: #f2a93b;
+  --geo-accent-2: #7d9fd0;
+  --geo-border: rgba(242, 169, 59, 0.26);
+}
+
+/* --- Hub: Header, Erd-Faktenband, Abschnitte, Fotokarten ------------------- */
+.geo-hub-header {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--geo-border);
+  border-left: 5px solid var(--geo-accent);
+  border-radius: 14px;
+  padding: 2.6rem 2.4rem 2.4rem;
+  margin-bottom: 1.4rem;
+  background: var(--geo-surface);
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.6);
+}
+
+.geo-hub-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(5, 12, 22, 0.94) 0%, rgba(5, 12, 22, 0.82) 48%, rgba(5, 12, 22, 0.42) 100%),
+    linear-gradient(180deg, rgba(5, 12, 22, 0.25), rgba(5, 12, 22, 0.55)),
+    var(--geo-header-img, var(--geo-bg-img)) center 48% / cover no-repeat;
+}
+
+.geo-tag {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--geo-accent-2);
+  margin-bottom: 0.55rem;
+}
+
+.geo-hub-header h1 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+  line-height: 1.15;
+  color: var(--geo-heading);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+}
+
+.geo-hub-header p {
+  margin: 0 0 0.8rem;
+  max-width: 66ch;
+  font-size: 1.03rem;
+  line-height: 1.68;
+  color: #d3dde6;
+}
+
+.geo-hub-header p:last-child { margin-bottom: 0; }
+.geo-hub-header strong { color: #ffffff; }
+
+.geo-earth-bar,
+.geo-fact-bar {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin: 0 0 2.2rem;
+}
+
+.geo-earth-item,
+.geo-fact {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--geo-surface) 94%, transparent), color-mix(in srgb, var(--geo-bg) 96%, transparent));
+  border: 1px solid var(--geo-border);
+  border-top: 3px solid var(--geo-accent);
+  border-radius: 9px;
+  padding: 0.8rem 0.85rem 0.85rem;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.38);
+}
+
+.geo-earth-item:nth-child(even),
+.geo-fact:nth-child(even) { border-top-color: var(--geo-accent-2); }
+
+.geo-earth-label,
+.geo-fact-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--geo-accent);
+  margin-bottom: 0.3rem;
+}
+
+.geo-earth-item:nth-child(even) .geo-earth-label,
+.geo-fact:nth-child(even) .geo-fact-label { color: var(--geo-accent-2); }
+
+.geo-earth-value,
+.geo-fact-value {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.32;
+  color: var(--geo-heading);
+}
+
+.geo-earth-note,
+.geo-fact-note {
+  display: block;
+  margin-top: 0.18rem;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--geo-muted);
+}
+
+.geo-section { margin: 0 0 2.4rem; }
+
+.geo-section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  padding-bottom: 0.55rem;
+  margin-bottom: 1.1rem;
+  border-bottom: 1px solid var(--geo-border);
+}
+
+.geo-section-heading h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--geo-heading);
+  letter-spacing: 0.01em;
+}
+
+.geo-section-heading p {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--geo-muted);
+}
+
+.geo-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.geo-photo-card {
+  --geo-card-accent: var(--geo-accent);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 290px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--geo-card-accent) 42%, transparent);
+  border-top: 3px solid var(--geo-card-accent);
+  background: var(--geo-bg);
+  color: var(--geo-text);
+  text-decoration: none;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.geo-photo-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: var(--geo-card-img, none) var(--geo-card-pos, center) / cover no-repeat;
+  transition: transform 0.45s ease;
+}
+
+.geo-photo-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(3, 8, 14, 0.10) 0%, rgba(3, 8, 14, 0.20) 26%, rgba(3, 8, 14, 0.70) 52%, rgba(3, 8, 14, 0.90) 74%, rgba(3, 8, 14, 0.96) 100%),
+    linear-gradient(90deg, rgba(3, 8, 14, 0.42) 0%, rgba(3, 8, 14, 0.18) 60%, rgba(3, 8, 14, 0.05) 100%);
+}
+
+a.geo-photo-card:hover,
+a.geo-photo-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: var(--geo-card-accent);
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.62), 0 0 0 1px color-mix(in srgb, var(--geo-card-accent) 45%, transparent);
+}
+
+a.geo-photo-card:hover::before { transform: scale(1.05); }
+
+.geo-photo-card-body {
+  padding: 1.1rem 1.15rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.geo-photo-card h3 {
+  margin: 0;
+  font-size: 1.28rem;
+  line-height: 1.25;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 2px 12px rgba(0, 0, 0, 0.75);
+}
+
+.geo-photo-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.52;
+  color: #dde5ec;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+.geo-photo-card-more {
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--geo-card-accent);
+}
+
+.geo-photo-card-badge {
+  position: absolute;
+  top: 0.8rem;
+  right: 0.8rem;
+  z-index: 1;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  color: #eef3f7;
+  background: rgba(6, 12, 20, 0.72);
+  border: 1px solid color-mix(in srgb, var(--geo-card-accent) 60%, transparent);
+  backdrop-filter: blur(4px);
+}
+
+.geo-photo-card--soon::after {
+  background: linear-gradient(180deg, rgba(3, 8, 14, 0.22) 0%, rgba(3, 8, 14, 0.36) 32%, rgba(3, 8, 14, 0.82) 66%, rgba(3, 8, 14, 0.96) 100%);
+}
+
+.geo-photo-card--soon .geo-photo-card-more { color: #c9d3dc; font-weight: 600; }
+
+/* Karten-Akzente passend zur jeweiligen Themenwelt */
+.geo-card-europa { --geo-card-accent: #8fbbe2; --geo-card-img: url("../images/geografie/europa-alpen.jpg"); --geo-card-pos: center 40%; }
+.geo-card-afrika { --geo-card-accent: #e0aa55; --geo-card-img: url("../images/geografie/afrika-kilimandscharo.jpg"); --geo-card-pos: center 45%; }
+.geo-card-asien { --geo-card-accent: #6ccba6; --geo-card-img: url("../images/geografie/asien-himalaya.jpg"); --geo-card-pos: center 45%; }
+.geo-card-nordamerika { --geo-card-accent: #dc8260; --geo-card-img: url("../images/geografie/nordamerika-rockies.jpg"); }
+.geo-card-suedamerika { --geo-card-accent: #4fd198; --geo-card-img: url("../images/geografie/suedamerika-iguazu.jpg"); --geo-card-pos: center 55%; }
+.geo-card-australien { --geo-card-accent: #e0764f; --geo-card-img: url("../images/geografie/australien-uluru.jpg"); --geo-card-pos: center 55%; }
+.geo-card-antarktika { --geo-card-accent: #9fe2f5; --geo-card-img: url("../images/geografie/antarktika-station.jpg"); }
+.geo-card-klima { --geo-card-accent: #f2bd5c; --geo-card-img: url("../images/geografie/klima-gletscher.jpg"); }
+.geo-card-gebirge { --geo-card-accent: #a9cde0; --geo-card-img: url("../images/geografie/gebirge-julische-alpen.jpg"); --geo-card-pos: center 45%; }
+.geo-card-meere { --geo-card-accent: #45cdd3; --geo-card-img: url("../images/geografie/meere-wellen.jpg"); --geo-card-pos: center 55%; }
+.geo-card-fluesse { --geo-card-accent: #6bb6ec; --geo-card-img: url("../images/geografie/fluesse-maeander.jpg"); }
+.geo-card-wuesten { --geo-card-accent: #e8c078; --geo-card-img: url("../images/geografie/klima-wueste.jpg"); --geo-card-pos: center 55%; }
+.geo-card-biome { --geo-card-accent: #9ad86a; --geo-card-img: url("../images/geografie/biome-amazonas-regenwald.jpg"); }
+.geo-card-megastaedte { --geo-card-accent: #f5b451; --geo-card-img: url("../images/geografie/nordamerika-nyc.jpg"); --geo-card-pos: center 60%; }
+
+/* Themen-Headerbilder: --geo-header-img immer HIER im Stylesheet setzen (Pfade relativ zu css/),
+   nicht per style-Attribut im HTML – dort würden relative Pfade nicht auf css/ bezogen. */
+body.theme-geo-europa .geo-header--photo { --geo-header-img: url("../images/geografie/europa-alpen.jpg"); --geo-header-pos: center 40%; }
+body.theme-geo-afrika .geo-header--photo { --geo-header-img: url("../images/geografie/afrika-kilimandscharo.jpg"); --geo-header-pos: center 45%; }
+body.theme-geo-asien .geo-header--photo { --geo-header-img: url("../images/geografie/asien-himalaya.jpg"); --geo-header-pos: center 45%; }
+body.theme-geo-nordamerika .geo-header--photo { --geo-header-img: url("../images/geografie/nordamerika-rockies.jpg"); }
+body.theme-geo-suedamerika .geo-header--photo { --geo-header-img: url("../images/geografie/suedamerika-iguazu.jpg"); --geo-header-pos: center 55%; }
+body.theme-geo-australien .geo-header--photo { --geo-header-img: url("../images/geografie/australien-uluru.jpg"); --geo-header-pos: center 55%; }
+body.theme-geo-antarktika .geo-header--photo { --geo-header-img: url("../images/geografie/antarktika-station.jpg"); }
+body.theme-geo-klima .geo-header--photo { --geo-header-img: url("../images/geografie/klima-gletscher.jpg"); }
+body.theme-geo-gebirge .geo-header--photo { --geo-header-img: url("../images/geografie/gebirge-julische-alpen.jpg"); --geo-header-pos: center 45%; }
+body.theme-geo-meere .geo-header--photo { --geo-header-img: url("../images/geografie/meere-wellen.jpg"); --geo-header-pos: center 55%; }
+body.theme-geo-fluesse .geo-header--photo { --geo-header-img: url("../images/geografie/fluesse-maeander.jpg"); }
+body.theme-geo-wuesten .geo-header--photo { --geo-header-img: url("../images/geografie/klima-wueste.jpg"); --geo-header-pos: center 55%; }
+body.theme-geo-biome .geo-header--photo { --geo-header-img: url("../images/geografie/biome-amazonas-regenwald.jpg"); }
+body.theme-geo-megastaedte .geo-header--photo { --geo-header-img: url("../images/geografie/nordamerika-nyc.jpg"); --geo-header-pos: center 60%; }
+
+/* --- Themen-Deckblätter (Kontinente & Querschnitte) ------------------------ */
+.geo-header {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--geo-border);
+  border-left: 5px solid var(--geo-accent);
+  border-radius: 12px;
+  padding: 2rem 2.2rem 1.9rem;
+  margin-bottom: 1.4rem;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--geo-surface) 96%, transparent), color-mix(in srgb, var(--geo-bg) 98%, transparent));
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.56);
+}
+
+.geo-header--photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--geo-bg) 94%, transparent) 0%, color-mix(in srgb, var(--geo-bg) 80%, transparent) 50%, color-mix(in srgb, var(--geo-bg) 40%, transparent) 100%),
+    var(--geo-header-img, none) var(--geo-header-pos, center) / cover no-repeat;
+}
+
+.geo-header h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+  line-height: 1.18;
+  color: var(--geo-heading);
+}
+
+.geo-header p {
+  margin: 0 0 0.8rem;
+  max-width: 74ch;
+  font-size: 1.02rem;
+  line-height: 1.68;
+  color: var(--geo-muted);
+}
+
+.geo-header p:last-child { margin-bottom: 0; }
+.geo-header strong { color: var(--geo-heading); }
+
+.geo-fact-bar { margin: 1.3rem 0 1.8rem; }
+
+.geo-chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.geo-chapter-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+  text-decoration: none;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--geo-surface) 96%, transparent), color-mix(in srgb, var(--geo-bg) 98%, transparent));
+  border: 1px solid var(--geo-border);
+  border-left: 4px solid var(--geo-accent);
+  border-radius: 10px;
+  padding: 1.25rem 1.35rem;
+  color: var(--geo-text);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.44);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.geo-chapter-card:nth-child(even) { border-left-color: var(--geo-accent-2); }
+
+.geo-chapter-card:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--geo-accent) 60%, transparent);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.58);
+}
+
+.geo-chapter-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.8rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.geo-chapter-idx {
+  display: inline-block;
+  width: auto;
+  white-space: nowrap;
+  flex: 0 0 auto;
+  color: var(--geo-bg);
+  background: var(--geo-accent);
+  padding: 0.16rem 0.6rem;
+  border-radius: 4px;
+  line-height: 1.4;
+}
+
+.geo-chapter-card:nth-child(even) .geo-chapter-idx {
+  background: var(--geo-accent-2);
+  color: var(--geo-bg);
+}
+
+.geo-chapter-kicker { color: var(--geo-accent-2); }
+
+.geo-chapter-card h2,
+.geo-chapter-card h3 {
+  margin: 0.2rem 0 0;
+  font-size: 1.15rem;
+  line-height: 1.32;
+  color: var(--geo-heading);
+}
+
+.geo-chapter-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.56;
+  color: var(--geo-muted);
+}
+
+.geo-chapter-more {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-size: 0.87rem;
+  font-weight: 700;
+  color: var(--geo-accent);
+}
+
+/* --- Artikelseiten -------------------------------------------------------- */
+body[class*="theme-geo-"] .article-shell {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--geo-surface) 97%, transparent), color-mix(in srgb, var(--geo-bg) 98%, transparent));
+  border: 1px solid var(--geo-border);
+  border-left: 5px solid var(--geo-accent);
+  border-radius: 12px;
+  padding: 1.85rem 2.2rem 2.2rem;
+  box-shadow: 0 22px 56px rgba(0, 0, 0, 0.58);
+  color: var(--geo-text);
+}
+
+body[class*="theme-geo-"] .article-shell h1 { color: var(--geo-heading); margin-top: 0.2rem; }
+body[class*="theme-geo-"] .article-lead { color: var(--geo-muted); font-size: 1.04rem; line-height: 1.66; }
+
+.geo-meta-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  background: color-mix(in srgb, var(--geo-bg) 92%, transparent);
+  border: 1px solid var(--geo-border);
+  border-top: 3px solid var(--geo-accent-2);
+  border-radius: 8px;
+  padding: 0.9rem 1.05rem;
+  margin: 1.2rem 0 1.5rem;
+}
+
+.geo-meta-item strong {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--geo-accent);
+  margin-bottom: 0.22rem;
+}
+
+.geo-meta-item span { font-size: 0.9rem; color: var(--geo-text); line-height: 1.42; }
+
+body[class*="theme-geo-"] .article-body h2 {
+  color: var(--geo-heading);
+  border-bottom: 1px solid color-mix(in srgb, var(--geo-accent) 45%, transparent);
+  padding-bottom: 0.35rem;
+  margin-top: 2.1rem;
+}
+
+body[class*="theme-geo-"] .article-body h3 { color: var(--geo-accent); margin-top: 1.45rem; }
+body[class*="theme-geo-"] .article-body p,
+body[class*="theme-geo-"] .article-body li { color: var(--geo-muted); line-height: 1.74; }
+body[class*="theme-geo-"] .article-body strong { color: var(--geo-heading); }
+body[class*="theme-geo-"] .article-body a { color: var(--geo-accent); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--geo-accent) 45%, transparent); }
+
+body[class*="theme-geo-"] .article-body blockquote {
+  border-left: 3px solid var(--geo-accent-2);
+  background: color-mix(in srgb, var(--geo-accent-2) 12%, transparent);
+  padding: 0.85rem 1.15rem;
+  border-radius: 0 8px 8px 0;
+  color: var(--geo-text);
+  margin: 1.3rem 0;
+}
+
+.geo-table-wrap {
+  overflow-x: auto;
+  margin: 1.4rem 0;
+  border-radius: 8px;
+  border: 1px solid var(--geo-border);
+}
+
+.geo-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: color-mix(in srgb, var(--geo-bg) 94%, transparent);
+  font-size: 0.92rem;
+}
+
+.geo-table th {
+  background: color-mix(in srgb, var(--geo-surface-2) 94%, transparent);
+  color: var(--geo-heading);
+  text-align: left;
+  padding: 0.72rem 0.9rem;
+  border-bottom: 2px solid var(--geo-accent);
+}
+
+.geo-table td {
+  padding: 0.68rem 0.9rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--geo-accent) 16%, transparent);
+  color: var(--geo-muted);
+  vertical-align: top;
+  line-height: 1.54;
+}
+
+.geo-table tr:nth-child(even) td { background: color-mix(in srgb, var(--geo-surface) 62%, transparent); }
+.geo-table tr:last-child td { border-bottom: none; }
+.geo-table td strong { color: var(--geo-heading); }
+
+body[class*="theme-geo-"] .figure {
+  background: color-mix(in srgb, var(--geo-bg) 92%, transparent);
+  border: 1px solid var(--geo-border);
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin: 1.65rem 0;
+}
+
+body[class*="theme-geo-"] .figure img { max-width: 100%; height: auto; border-radius: 4px; }
+body[class*="theme-geo-"] .figure figcaption,
+body[class*="theme-geo-"] .figure .caption { color: var(--geo-muted); font-size: 0.88rem; margin-top: 0.55rem; line-height: 1.48; }
+
+body[class*="theme-geo-"] .figure--portrait img,
+body[class*="theme-geo-"] .figure.portrait img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 560px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+body[class*="theme-geo-"] .chapter-pager a {
+  background: color-mix(in srgb, var(--geo-surface) 95%, transparent);
+  border-color: var(--geo-border);
+  color: var(--geo-text);
+}
+
+body[class*="theme-geo-"] .chapter-pager a:hover {
+  border-color: var(--geo-accent);
+  background: color-mix(in srgb, var(--geo-accent) 20%, transparent);
+}
+
+/* --- Wahrzeichen-Steckbrief-Karten (Hoch- & Querformat unbeschnitten) ------ */
+.geo-landmark-intro {
+  color: var(--geo-muted);
+  margin-bottom: 1.2rem;
+}
+
+.geo-landmark-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+  margin: 1.3rem 0 2.1rem;
+}
+
+.geo-landmark-card {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--geo-surface) 96%, transparent), color-mix(in srgb, var(--geo-bg) 98%, transparent));
+  border: 1px solid var(--geo-border);
+  border-top: 3px solid var(--geo-accent);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.48);
+}
+
+.geo-landmark-card:nth-child(even) { border-top-color: var(--geo-accent-2); }
+
+.geo-landmark-media {
+  background: color-mix(in srgb, var(--geo-bg) 70%, #000000);
+  border-bottom: 1px solid var(--geo-border);
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+}
+
+.geo-landmark-media img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 4px;
+  display: block;
+}
+
+.geo-landmark-body {
+  padding: 1.05rem 1.2rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.geo-landmark-body h3 {
+  margin: 0 !important;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  color: var(--geo-heading) !important;
+}
+
+.geo-landmark-body h3 a { color: inherit !important; text-decoration: none; }
+.geo-landmark-body h3 a:hover { color: var(--geo-accent) !important; }
+
+.geo-landmark-body dl {
+  margin: 0 0 0.3rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.36rem 0.75rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--geo-bg) 70%, transparent);
+  border: 1px solid color-mix(in srgb, var(--geo-accent) 14%, transparent);
+}
+
+.geo-landmark-body dt {
+  font-weight: 700;
+  color: var(--geo-accent-2);
+  white-space: nowrap;
+}
+
+.geo-landmark-body dd { margin: 0; color: var(--geo-text); }
+
+.geo-landmark-body p {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.62;
+  color: var(--geo-muted);
+}
+
+/* --- Responsiv ------------------------------------------------------------ */
+@media (max-width: 1000px) {
+  .geo-earth-bar, .geo-fact-bar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 900px) {
+  .geo-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .geo-chapter-grid, .geo-landmark-grid { grid-template-columns: 1fr; }
+  .geo-meta-strip { grid-template-columns: 1fr; }
+  body[class*="theme-geo-"] .article-shell { padding: 1.35rem 1.15rem 1.65rem; }
+}
+
+@media (max-width: 600px) {
+  .geo-card-grid { grid-template-columns: 1fr; }
+  .geo-earth-bar, .geo-fact-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .geo-hub-header, .geo-header { padding: 1.5rem 1.25rem; }
+  .geo-photo-card { min-height: 250px; }
+  .geo-landmark-media { height: 260px; }
+}

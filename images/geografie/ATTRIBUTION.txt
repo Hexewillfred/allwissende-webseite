@@ -395,3 +395,34 @@ wahrzeichen/suedamerika-salar-uyuni.jpg
 wahrzeichen/suedamerika-torres-del-paine.jpg
   File: Torres del Paine1.jpg | CC BY-SA 4.0
   https://commons.wikimedia.org/wiki/File:Torres_del_Paine1.jpg
+
+# Geografie-Hub-Ausbau (added 2026-12-26) – neue Hub-Bilder für Querschnittsthemen
+
+gebirge-julische-alpen.jpg
+  File: 1 julian alps panorama.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:1_julian_alps_panorama.jpg
+  Author: chensiyuan
+  Hub-Karte: Gebirge & Plattentektonik (Julische Alpen über dem Bohinj-See, Slowenien). Local copy: 1920×932.
+
+fluesse-maeander.jpg
+  File: Meandering river aerial photography.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg
+  Author: Hillebrand Steve, U.S. Fish and Wildlife Service
+  Hub-Karte: Flüsse & Süßwasser. Local copy: 1920×1278.
+
+biome-amazonas-regenwald.jpg
+  File: Aerial view of the Amazon Rainforest.jpg | CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg
+  Author: lubasi
+  Hub-Karte: Biome & Ökosysteme. Local copy: 1920×1179.
+
+# Hub-Karten auf geografie.html (Stand 2026-12-26) – verwendete Bestandsbilder, Nachweise oben bzw. in den Abschnitten dieser Datei:
+#   europa-alpen.jpg, afrika-kilimandscharo.jpg, asien-himalaya.jpg, nordamerika-rockies.jpg,
+#   suedamerika-iguazu.jpg, australien-uluru.jpg, antarktika-station.jpg, klima-gletscher.jpg,
+#   meere-wellen.jpg, klima-wueste.jpg, nordamerika-nyc.jpg, bg-weltkarte.jpg (NASA Blue Marble, Hintergrund)
+
+afrika-kilimandscharo.jpg
+  File: Kilimanjaro from Amboseli.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg
+  Author: Sergey Pesterev (2012) – Nachweis am 2026-12-26 per Bildabgleich mit Wikimedia Commons ergänzt.
+  Hub-Karte: Afrika.
