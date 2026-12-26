@@ -830,6 +830,85 @@ wahrzeichen/nordamerika-panamakanal.jpg
   Author: Dr. Thomas Liptak
   Kapitel 5, Steckbrief Panamakanal (Querformat; inhaltsgleich mit nordamerika-panamakanal.jpg, nur auf anderer Seite verwendet). Local copy: 1920×1080.
 
+# --- Geografie Block 2: Australien & Ozeanien – neu geladene Bilder (Wikimedia Commons) ---
+australien-satellit.jpg
+  File: Australia satellite plane.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Australia_satellite_plane.jpg
+  Author: Reto Stöckl / NASA Goddard Space Flight Center
+  Kapitel 1, Headerbild (Satellitenbild Australiens, Querformat). Local copy: 1920×1580.
+
+australien-blue-mountains.jpg
+  File: Blue Mountains National Park (AU), Jamison Valley -- 2019 -- 1874.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_(AU),_Jamison_Valley_--_2019_--_1874.jpg
+  Author: Dietmar Rabich
+  Kapitel 1, Abschnitt „Die Great Dividing Range und die östlichen Hochländer“ (Querformat). Local copy: 1920×1280.
+
+australien-funafuti-atoll.jpg
+  File: Tuvalu Funafuti Atoll.JPG | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll.JPG
+  Author: Gabriella Jacobi
+  Kapitel 1, Abschnitt „Vulkanische Inseln, Inselbögen und Korallenatolle“ (Querformat). Local copy: 1920×1280.
+
+australien-simpson-wueste.jpg
+  File: Travelling the French Line in the Simpson Desert Regional Reserve.JPG | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Travelling_the_French_Line_in_the_Simpson_Desert_Regional_Reserve.JPG
+  Author: Tandrew22
+  Kapitel 2, Abschnitt „Das trockene Innere: Outback und Wüsten“ (Querformat). Local copy: 1920×1277.
+
+australien-murray-river.jpg
+  File: Murray River scenery, Yarrawonga, Victoria, Australia.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Murray_River_scenery,_Yarrawonga,_Victoria,_Australia.jpg
+  Author: Dancar79
+  Kapitel 2, Abschnitt „Flüsse und Seen“ (Querformat). Local copy: 1920×1440.
+
+australien-melbourne.jpg
+  File: Princes Bridge and Melbourne skyline, southwest view 20230219 1.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Princes_Bridge_and_Melbourne_skyline,_southwest_view_20230219_1.jpg
+  Author: DXR
+  Kapitel 3, Abschnitt „Melbourne“ (Querformat). Local copy: 1920×1201.
+
+australien-auckland.jpg
+  File: Auckland CBD skyline from Waitemata Harbour entrance.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Auckland_CBD_skyline_from_Waitemata_Harbour_entrance.jpg
+  Author: Pseudopanax at English Wikipedia
+  Kapitel 3, Abschnitt „Auckland“ (Querformat). Local copy: 1920×1280.
+
+australien-pilbara-mine.jpg
+  File: Cloudbreak Mine - Pilbara WA-2008.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Cloudbreak_Mine_-_Pilbara_WA-2008.jpg
+  Author: Geez-oz
+  Kapitel 4, Abschnitt „Australien: Rohstoffe, Landwirtschaft und Dienstleistungen“ (Querformat). Local copy: 1920×1279.
+
+australien-gaualofa-vaka.jpg
+  File: Gaualofa in 2016.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Gaualofa_in_2016.jpg
+  Author: US Embassy
+  Kapitel 4, Abschnitt „Polynesische und mikronesische Seefahrertradition“ (Querformat). Local copy: 1920×1280.
+
+wahrzeichen/australien-milford-sound.jpg
+  File: Milford Sound, Mitre Peak, ships 2016-01-31.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Milford_Sound,_Mitre_Peak,_ships_2016-01-31.jpg
+  Author: Szilas
+  Kapitel 5, Steckbrief Milford Sound / Fiordland; außerdem Kapitel 2, Abschnitt „Neuseeland“ (Querformat). Local copy: 1920×1203.
+
+wahrzeichen/australien-twelve-apostles.jpg
+  File: The Twelve Apostles (Victoria).jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:The_Twelve_Apostles_(Victoria).jpg
+  Author: Bernard Gagnon
+  Kapitel 5, Steckbrief Twelve Apostles (Querformat). Local copy: 1920×1277.
+
+wahrzeichen/australien-nan-madol.jpg
+  File: Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 5.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Nan_Madol_megalithic_site,_Pohnpei_(Federated_States_of_Micronesia)_5.jpg
+  Author: Patrick Nunn
+  Kapitel 5, Steckbrief Nan Madol (Querformat). Local copy: 1920×1440.
+
+wahrzeichen/australien-bora-bora.jpg
+  File: Bora Bora (16542797633).jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Bora_Bora_(16542797633).jpg
+  Author: The TerraMar Project
+  Kapitel 5, Steckbrief Bora Bora / Korallenatolle (Querformat). Local copy: 1920×1024.
+
 # --- Geografie Block 2: Südamerika – neu geladene Bilder (Wikimedia Commons, 2026-12-26) ---
 suedamerika-satellit.jpg
   File:South America satellite view.png | CC BY 3.0
