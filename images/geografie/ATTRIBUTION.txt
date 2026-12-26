@@ -1334,3 +1334,48 @@ wahrzeichen/europa-geirangerfjord.jpg (Kapitel 2), europa-aetna.jpg (Header Kapi
 wahrzeichen/nordamerika-yellowstone.jpg, wahrzeichen/antarktika-erebus.jpg, tektonik-vulkan.jpg (Hochformat) und
 asien-krakatau.jpg (Kapitel 3), nordamerika-rockies.jpg (Header Kapitel 4), suedamerika-lithium-atacama.jpg,
 wahrzeichen/suedamerika-salar-uyuni.jpg und nordamerika-denali.jpg (Kapitel 4). Nachweise siehe oben in dieser Datei.
+
+=== Querschnitt Q7: Megastädte & Weltbevölkerung ===
+
+megastaedte-delhi-india-gate.jpg
+  File: India Gate, New Delhi from West.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:India_Gate,_New_Delhi_from_West.jpg
+  Author: Nikhilb239
+  Kapitel 3, Steckbrief „Delhi“ (India Gate in Neu-Delhi, Querformat). Local copy: 1920×1490.
+
+megastaedte-dhaka.jpg
+  File: Skyline View of the City of Dhaka on a Cloudy Day.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Skyline_View_of_the_City_of_Dhaka_on_a_Cloudy_Day.jpg
+  Author: Tarunno
+  Kapitel 1, Abschnitt „Wo die Menschen leben: Ökumene und Anökumene“ (Stadtbild von Dhaka, Querformat). Local copy: 1920×1079.
+
+megastaedte-jakarta.jpg
+  File: Jakarta-Panorama.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Jakarta-Panorama.jpg
+  Author: Gunawan Kartapranata
+  Kapitel 2, Abschnitt „Vergleich der größten Megastädte“ (Panorama von Jakarta mit Monas, Querformat). Local copy: 1920×939.
+
+megastaedte-rocinha.jpg
+  File: 1 rocinha favela closeup.JPG | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:1_rocinha_favela_closeup.JPG
+  Author: chensiyuan
+  Kapitel 2, Abschnitt „Formelle und informelle Stadtentwicklung“ (Favela Rocinha, Rio de Janeiro, Querformat). Local copy: 1920×1275.
+
+megastaedte-shinkansen.jpg
+  File: JR East Shinkansen lineup at Niigata Depot 201210.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:JR_East_Shinkansen_lineup_at_Niigata_Depot_201210.jpg
+  Author: Rsa
+  Kapitel 4, Abschnitt „Mobilität und öffentlicher Nahverkehr“ (Shinkansen-Züge im Depot Niigata, Querformat). Local copy: 1920×1180.
+
+megastaedte-transmilenio.jpg
+  File: Articulated buses TransMilenio BOG 03 2018 8551.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Articulated_buses_TransMilenio_BOG_03_2018_8551.jpg
+  Author: Mariordo (Mario Roberto Durán Ortiz)
+  Kapitel 4, Abschnitt „Fallbeispiel Bogotá: TransMilenio und Radverkehr“ (Gelenkbusse des TransMilenio, Querformat). Local copy: 1920×1280.
+
+Vorhandene Bilder, die auf den Q7-Seiten verwendet werden: asien-tokio.jpg (Deckblatt-Hero und Kapitel 3, Steckbrief Tokio), asien-shanghai.jpg (Deckblatt-Überblick, Kapitel 3, Steckbrief Shanghai und Kartenbild Q7 auf geografie.html), afrika-lagos.jpg
+(Deckblatt-Überblick und Kapitel 3, Steckbrief Lagos), asien-varanasi.jpg (Header Kapitel 1), bg-weltkarte.jpg (Kapitel 1),
+suedamerika-sao-paulo.jpg (Header Kapitel 2 und Kapitel 3, Steckbrief São Paulo), nordamerika-chicago.jpg (Header Kapitel 3),
+afrika-kairo.jpg (Kapitel 3, Steckbrief Kairo), nordamerika-mexiko-stadt.jpg (Kapitel 3, Steckbrief Mexiko-Stadt),
+nordamerika-nyc.jpg (Kapitel 3, Steckbrief New York City), asien-singapur-hafen.jpg (Header Kapitel 4) und
+europa-rotterdam.jpg (Kapitel 4). Nachweise siehe oben in dieser Datei.
