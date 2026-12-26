@@ -19,7 +19,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 110879,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Bulgarisch",
+   "waehrung": "Bulgarischer Lew (BGN)"
   },
   "104": {
    "name": "Myanmar",
@@ -31,7 +33,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 676578,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Birmanisch",
+   "waehrung": "Kyat (MMK)"
   },
   "108": {
    "name": "Burundi",
@@ -43,7 +47,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 27834,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Kirundi, Französisch",
+   "waehrung": "Burundi-Franc (BIF)"
   },
   "112": {
    "name": "Belarus",
@@ -55,7 +61,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 207600,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Belarussisch, Russisch",
+   "waehrung": "Belarus-Rubel (BYN)"
   },
   "116": {
    "name": "Kambodscha",
@@ -67,7 +75,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 181035,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Khmer",
+   "waehrung": "Riel (KHR)"
   },
   "120": {
    "name": "Kamerun",
@@ -79,7 +89,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 475442,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch, Englisch",
+   "waehrung": "CFA-Franc BEAC (XAF)"
   },
   "124": {
    "name": "Kanada",
@@ -91,7 +103,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 9984670,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Englisch, Französisch",
+   "waehrung": "Kanadischer Dollar (CAD)"
   },
   "140": {
    "name": "Zentralafrikanische Republik",
@@ -103,7 +117,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 622984,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch, Sango",
+   "waehrung": "CFA-Franc BEAC (XAF)"
   },
   "144": {
    "name": "Sri Lanka",
@@ -115,7 +131,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 65610,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Singhalesisch, Tamil",
+   "waehrung": "Sri-Lanka-Rupie (LKR)"
   },
   "148": {
    "name": "Tschad",
@@ -127,7 +145,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1284000,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch, Arabisch",
+   "waehrung": "CFA-Franc BEAC (XAF)"
   },
   "152": {
    "name": "Chile",
@@ -139,7 +159,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 756102,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Chilenischer Peso (CLP)"
   },
   "156": {
    "name": "China",
@@ -151,7 +173,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 9706961,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Chinesisch",
+   "waehrung": "Renminbi Yuan (CNY)"
   },
   "158": {
    "name": "Taiwan",
@@ -163,7 +187,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 36193,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Chinesisch",
+   "waehrung": "Neuer Taiwan-Dollar (TWD)"
   },
   "170": {
    "name": "Kolumbien",
@@ -175,7 +201,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1141748,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Kolumbianischer Peso (COP)"
   },
   "178": {
    "name": "Republik Kongo",
@@ -187,7 +215,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 342000,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "CFA-Franc BEAC (XAF)"
   },
   "180": {
    "name": "Demokratische Republik Kongo",
@@ -199,7 +229,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 2344858,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "Kongo-Franc (CDF)"
   },
   "188": {
    "name": "Costa Rica",
@@ -211,7 +243,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 51100,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Costa-Rica-Colón (CRC)"
   },
   "191": {
    "name": "Kroatien",
@@ -223,7 +257,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 56594,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Kroatisch",
+   "waehrung": "Euro (EUR)"
   },
   "192": {
    "name": "Kuba",
@@ -235,7 +271,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 109884,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Kubanischer Peso (CUP)"
   },
   "196": {
    "name": "Zypern",
@@ -247,7 +285,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 9251,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Griechisch, Türkisch",
+   "waehrung": "Euro (EUR)"
   },
   "203": {
    "name": "Tschechien",
@@ -259,7 +299,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 78865,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Tschechisch",
+   "waehrung": "Tschechische Krone (CZK)"
   },
   "204": {
    "name": "Benin",
@@ -271,7 +313,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 112622,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "CFA-Franc BCEAO (XOF)"
   },
   "208": {
    "name": "Dänemark",
@@ -283,7 +327,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 43094,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Dänisch",
+   "waehrung": "Dänische Krone (DKK)"
   },
   "214": {
    "name": "Dominikanische Republik",
@@ -295,7 +341,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 48671,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Dominikanischer Peso (DOP)"
   },
   "218": {
    "name": "Ecuador",
@@ -307,7 +355,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 276841,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "US-Dollar (USD)"
   },
   "222": {
    "name": "El Salvador",
@@ -319,7 +369,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 21041,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "US-Dollar (USD)"
   },
   "226": {
    "name": "Äquatorialguinea",
@@ -331,7 +383,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 28051,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Spanisch, Französisch, Portugiesisch",
+   "waehrung": "CFA-Franc BEAC (XAF)"
   },
   "231": {
    "name": "Äthiopien",
@@ -343,7 +397,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1104300,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Amharisch",
+   "waehrung": "Birr (ETB)"
   },
   "232": {
    "name": "Eritrea",
@@ -355,7 +411,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 117600,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Tigrinya, Arabisch, Englisch",
+   "waehrung": "Nakfa (ERN)"
   },
   "233": {
    "name": "Estland",
@@ -367,7 +425,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 45227,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Estnisch",
+   "waehrung": "Euro (EUR)"
   },
   "238": {
    "name": "Falklandinseln",
@@ -379,7 +439,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 12173,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Englisch",
+   "waehrung": "Falkland-Pfund (FKP)"
   },
   "242": {
    "name": "Fidschi",
@@ -391,7 +453,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 18272,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "australien-ozeanien.html"
+   "link": "australien-ozeanien.html",
+   "sprache": "Englisch, Fidschianisch, Fidschi-Hindi",
+   "waehrung": "Fidschi-Dollar (FJD)"
   },
   "246": {
    "name": "Finnland",
@@ -403,7 +467,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 338424,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Finnisch, Schwedisch",
+   "waehrung": "Euro (EUR)"
   },
   "250": {
    "name": "Frankreich",
@@ -415,7 +481,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 551695,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Französisch",
+   "waehrung": "Euro (EUR)"
   },
   "260": {
    "name": "Französische Süd- und Antarktisgebiete",
@@ -427,7 +495,9 @@
    "einwohnerQuelle": "Natural Earth, Stand 2017",
    "flaeche": 7747,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "antarktika.html"
+   "link": "antarktika.html",
+   "sprache": "Französisch",
+   "waehrung": "Euro (EUR)"
   },
   "262": {
    "name": "Dschibuti",
@@ -439,7 +509,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 23200,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch, Arabisch",
+   "waehrung": "Dschibuti-Franc (DJF)"
   },
   "266": {
    "name": "Gabun",
@@ -451,7 +523,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 267668,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "CFA-Franc BEAC (XAF)"
   },
   "268": {
    "name": "Georgien",
@@ -463,7 +537,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 69700,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Georgisch",
+   "waehrung": "Lari (GEL)"
   },
   "270": {
    "name": "Gambia",
@@ -475,7 +551,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 10689,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch",
+   "waehrung": "Dalasi (GMD)"
   },
   "275": {
    "name": "Palästina",
@@ -487,7 +565,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 6220,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch",
+   "waehrung": "Schekel (ILS)"
   },
   "276": {
    "name": "Deutschland",
@@ -499,7 +579,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 357114,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Deutsch",
+   "waehrung": "Euro (EUR)"
   },
   "288": {
    "name": "Ghana",
@@ -511,7 +593,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 238533,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch",
+   "waehrung": "Cedi (GHS)"
   },
   "300": {
    "name": "Griechenland",
@@ -523,7 +607,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 131990,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Griechisch",
+   "waehrung": "Euro (EUR)"
   },
   "304": {
    "name": "Grönland",
@@ -535,7 +621,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 2166086,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Grönländisch, Dänisch",
+   "waehrung": "Dänische Krone (DKK)"
   },
   "320": {
    "name": "Guatemala",
@@ -547,7 +635,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 108889,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Quetzal (GTQ)"
   },
   "324": {
    "name": "Guinea",
@@ -559,7 +649,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 245857,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "Guinea-Franc (GNF)"
   },
   "328": {
    "name": "Guyana",
@@ -571,7 +663,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 214969,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Englisch",
+   "waehrung": "Guyana-Dollar (GYD)"
   },
   "332": {
    "name": "Haiti",
@@ -583,7 +677,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 27750,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Französisch, Haitianisch-Kreolisch",
+   "waehrung": "Gourde (HTG)"
   },
   "340": {
    "name": "Honduras",
@@ -595,7 +691,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 112492,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Lempira (HNL)"
   },
   "348": {
    "name": "Ungarn",
@@ -607,7 +705,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 93028,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Ungarisch",
+   "waehrung": "Forint (HUF)"
   },
   "352": {
    "name": "Island",
@@ -619,7 +719,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 103000,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Isländisch",
+   "waehrung": "Isländische Krone (ISK)"
   },
   "356": {
    "name": "Indien",
@@ -631,7 +733,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 3287590,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Hindi, Englisch",
+   "waehrung": "Indische Rupie (INR)"
   },
   "360": {
    "name": "Indonesien",
@@ -643,7 +747,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1904569,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Indonesisch",
+   "waehrung": "Indonesische Rupiah (IDR)"
   },
   "364": {
    "name": "Iran",
@@ -655,7 +761,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1648195,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Persisch",
+   "waehrung": "Iranischer Rial (IRR)"
   },
   "368": {
    "name": "Irak",
@@ -667,7 +775,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 438317,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch, Kurdisch",
+   "waehrung": "Irakischer Dinar (IQD)"
   },
   "372": {
    "name": "Irland",
@@ -679,7 +789,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 70273,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Irisch, Englisch",
+   "waehrung": "Euro (EUR)"
   },
   "376": {
    "name": "Israel",
@@ -691,7 +803,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 20770,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Hebräisch, Arabisch",
+   "waehrung": "Schekel (ILS)"
   },
   "380": {
    "name": "Italien",
@@ -703,7 +817,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 301336,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Italienisch",
+   "waehrung": "Euro (EUR)"
   },
   "384": {
    "name": "Elfenbeinküste",
@@ -715,7 +831,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 322463,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "CFA-Franc BCEAO (XOF)"
   },
   "388": {
    "name": "Jamaika",
@@ -727,7 +845,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 10991,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Englisch",
+   "waehrung": "Jamaika-Dollar (JMD)"
   },
   "392": {
    "name": "Japan",
@@ -739,7 +859,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 377930,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Japanisch",
+   "waehrung": "Japanischer Yen (JPY)"
   },
   "398": {
    "name": "Kasachstan",
@@ -751,7 +873,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 2724900,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Kasachisch, Russisch",
+   "waehrung": "Tenge (KZT)"
   },
   "400": {
    "name": "Jordanien",
@@ -763,7 +887,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 89342,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch",
+   "waehrung": "Jordanischer Dinar (JOD)"
   },
   "404": {
    "name": "Kenia",
@@ -775,7 +901,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 580367,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Swahili, Englisch",
+   "waehrung": "Kenia-Schilling (KES)"
   },
   "408": {
    "name": "Nordkorea",
@@ -787,7 +915,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 120538,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Koreanisch",
+   "waehrung": "Nordkoreanischer Won (KPW)"
   },
   "410": {
    "name": "Südkorea",
@@ -799,7 +929,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 100210,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Koreanisch",
+   "waehrung": "Südkoreanischer Won (KRW)"
   },
   "414": {
    "name": "Kuwait",
@@ -811,7 +943,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 17818,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch",
+   "waehrung": "Kuwait-Dinar (KWD)"
   },
   "417": {
    "name": "Kirgisistan",
@@ -823,7 +957,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 199951,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Kirgisisch, Russisch",
+   "waehrung": "Som (KGS)"
   },
   "418": {
    "name": "Laos",
@@ -835,7 +971,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 236800,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Laotisch",
+   "waehrung": "Kip (LAK)"
   },
   "422": {
    "name": "Libanon",
@@ -847,7 +985,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 10452,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch",
+   "waehrung": "Libanesisches Pfund (LBP)"
   },
   "426": {
    "name": "Lesotho",
@@ -859,7 +999,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 30355,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Sesotho, Englisch",
+   "waehrung": "Loti (LSL), Südafrikanischer Rand (ZAR)"
   },
   "428": {
    "name": "Lettland",
@@ -871,7 +1013,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 64559,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Lettisch",
+   "waehrung": "Euro (EUR)"
   },
   "430": {
    "name": "Liberia",
@@ -883,7 +1027,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 111369,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch",
+   "waehrung": "Liberianischer Dollar (LRD)"
   },
   "434": {
    "name": "Libyen",
@@ -895,7 +1041,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1759540,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Arabisch",
+   "waehrung": "Libyscher Dinar (LYD)"
   },
   "440": {
    "name": "Litauen",
@@ -907,7 +1055,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 65300,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Litauisch",
+   "waehrung": "Euro (EUR)"
   },
   "442": {
    "name": "Luxemburg",
@@ -919,7 +1069,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 2586,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Luxemburgisch, Französisch, Deutsch",
+   "waehrung": "Euro (EUR)"
   },
   "450": {
    "name": "Madagaskar",
@@ -931,7 +1083,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 587041,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Malagasy, Französisch",
+   "waehrung": "Ariary (MGA)"
   },
   "454": {
    "name": "Malawi",
@@ -943,7 +1097,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 118484,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch, Chichewa",
+   "waehrung": "Malawi-Kwacha (MWK)"
   },
   "458": {
    "name": "Malaysia",
@@ -955,7 +1111,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 330803,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Malaiisch",
+   "waehrung": "Ringgit (MYR)"
   },
   "466": {
    "name": "Mali",
@@ -967,7 +1125,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1240192,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "CFA-Franc BCEAO (XOF)"
   },
   "478": {
    "name": "Mauretanien",
@@ -979,7 +1139,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1030700,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Arabisch",
+   "waehrung": "Ouguiya (MRU)"
   },
   "484": {
    "name": "Mexiko",
@@ -991,7 +1153,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1964375,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Mexikanischer Peso (MXN)"
   },
   "496": {
    "name": "Mongolei",
@@ -1003,7 +1167,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1564110,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Mongolisch",
+   "waehrung": "Tögrög (MNT)"
   },
   "498": {
    "name": "Moldau",
@@ -1015,7 +1181,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 33846,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Rumänisch",
+   "waehrung": "Moldau-Leu (MDL)"
   },
   "499": {
    "name": "Montenegro",
@@ -1027,7 +1195,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 13812,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Montenegrinisch",
+   "waehrung": "Euro (EUR)"
   },
   "504": {
    "name": "Marokko",
@@ -1039,7 +1209,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 446550,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Arabisch, Amazigh",
+   "waehrung": "Marokkanischer Dirham (MAD)"
   },
   "508": {
    "name": "Mosambik",
@@ -1051,7 +1223,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 801590,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Portugiesisch",
+   "waehrung": "Metical (MZN)"
   },
   "512": {
    "name": "Oman",
@@ -1063,7 +1237,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 309500,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch",
+   "waehrung": "Omanischer Rial (OMR)"
   },
   "516": {
    "name": "Namibia",
@@ -1075,7 +1251,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 825615,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch",
+   "waehrung": "Namibia-Dollar (NAD), Südafrikanischer Rand (ZAR)"
   },
   "524": {
    "name": "Nepal",
@@ -1087,7 +1265,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 147181,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Nepalesisch",
+   "waehrung": "Nepalesische Rupie (NPR)"
   },
   "528": {
    "name": "Niederlande",
@@ -1099,7 +1279,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 41850,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Niederländisch",
+   "waehrung": "Euro (EUR)"
   },
   "540": {
    "name": "Neukaledonien",
@@ -1111,7 +1293,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 18575,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "australien-ozeanien.html"
+   "link": "australien-ozeanien.html",
+   "sprache": "Französisch",
+   "waehrung": "CFP-Franc (XPF)"
   },
   "548": {
    "name": "Vanuatu",
@@ -1123,7 +1307,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 12189,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "australien-ozeanien.html"
+   "link": "australien-ozeanien.html",
+   "sprache": "Bislama, Englisch, Französisch",
+   "waehrung": "Vatu (VUV)"
   },
   "554": {
    "name": "Neuseeland",
@@ -1135,7 +1321,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 270467,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "australien-ozeanien.html"
+   "link": "australien-ozeanien.html",
+   "sprache": "Englisch, Māori",
+   "waehrung": "Neuseeland-Dollar (NZD)"
   },
   "558": {
    "name": "Nicaragua",
@@ -1147,7 +1335,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 130373,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Córdoba (NIO)"
   },
   "562": {
    "name": "Niger",
@@ -1159,7 +1349,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1267000,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "CFA-Franc BCEAO (XOF)"
   },
   "566": {
    "name": "Nigeria",
@@ -1171,7 +1363,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 923768,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch",
+   "waehrung": "Naira (NGN)"
   },
   "578": {
    "name": "Norwegen",
@@ -1183,7 +1377,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 323802,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Norwegisch",
+   "waehrung": "Norwegische Krone (NOK)"
   },
   "586": {
    "name": "Pakistan",
@@ -1195,7 +1391,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 881912,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Urdu, Englisch",
+   "waehrung": "Pakistanische Rupie (PKR)"
   },
   "591": {
    "name": "Panama",
@@ -1207,7 +1405,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 75417,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Balboa (PAB), US-Dollar (USD)"
   },
   "598": {
    "name": "Papua-Neuguinea",
@@ -1219,7 +1419,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 462840,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "australien-ozeanien.html"
+   "link": "australien-ozeanien.html",
+   "sprache": "Englisch, Tok Pisin, Hiri Motu",
+   "waehrung": "Kina (PGK)"
   },
   "600": {
    "name": "Paraguay",
@@ -1231,7 +1433,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 406752,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Spanisch, Guaraní",
+   "waehrung": "Guaraní (PYG)"
   },
   "604": {
    "name": "Peru",
@@ -1243,7 +1447,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1285216,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Spanisch, Quechua, Aymara",
+   "waehrung": "Sol (PEN)"
   },
   "608": {
    "name": "Philippinen",
@@ -1255,7 +1461,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 342353,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Filipino, Englisch",
+   "waehrung": "Philippinischer Peso (PHP)"
   },
   "616": {
    "name": "Polen",
@@ -1267,7 +1475,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 312679,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Polnisch",
+   "waehrung": "Złoty (PLN)"
   },
   "620": {
    "name": "Portugal",
@@ -1279,7 +1489,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 92090,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Portugiesisch",
+   "waehrung": "Euro (EUR)"
   },
   "624": {
    "name": "Guinea-Bissau",
@@ -1291,7 +1503,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 36125,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Portugiesisch",
+   "waehrung": "CFA-Franc BCEAO (XOF)"
   },
   "626": {
    "name": "Osttimor",
@@ -1303,7 +1517,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 14874,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Tetum, Portugiesisch",
+   "waehrung": "US-Dollar (USD)"
   },
   "630": {
    "name": "Puerto Rico",
@@ -1315,7 +1531,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 8870,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Spanisch, Englisch",
+   "waehrung": "US-Dollar (USD)"
   },
   "634": {
    "name": "Katar",
@@ -1327,7 +1545,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 11586,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch",
+   "waehrung": "Katar-Riyal (QAR)"
   },
   "642": {
    "name": "Rumänien",
@@ -1339,7 +1559,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 238391,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Rumänisch",
+   "waehrung": "Rumänischer Leu (RON)"
   },
   "643": {
    "name": "Russland",
@@ -1351,7 +1573,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 17098242,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Russisch",
+   "waehrung": "Russischer Rubel (RUB)"
   },
   "646": {
    "name": "Ruanda",
@@ -1363,7 +1587,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 26338,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Kinyarwanda, Englisch, Französisch",
+   "waehrung": "Ruanda-Franc (RWF)"
   },
   "682": {
    "name": "Saudi-Arabien",
@@ -1375,7 +1601,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 2149690,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch",
+   "waehrung": "Saudi-Riyal (SAR)"
   },
   "686": {
    "name": "Senegal",
@@ -1387,7 +1615,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 196722,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "CFA-Franc BCEAO (XOF)"
   },
   "688": {
    "name": "Serbien",
@@ -1399,7 +1629,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 88361,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Serbisch",
+   "waehrung": "Serbischer Dinar (RSD)"
   },
   "694": {
    "name": "Sierra Leone",
@@ -1411,7 +1643,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 71740,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch",
+   "waehrung": "Leone (SLL)"
   },
   "703": {
    "name": "Slowakei",
@@ -1423,7 +1657,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 49037,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Slowakisch",
+   "waehrung": "Euro (EUR)"
   },
   "704": {
    "name": "Vietnam",
@@ -1435,7 +1671,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 331212,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Vietnamesisch",
+   "waehrung": "Vietnamesischer Đồng (VND)"
   },
   "705": {
    "name": "Slowenien",
@@ -1447,7 +1685,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 20273,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Slowenisch",
+   "waehrung": "Euro (EUR)"
   },
   "706": {
    "name": "Somalia",
@@ -1459,7 +1699,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 637657,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Somali, Arabisch",
+   "waehrung": "Somalia-Schilling (SOS)"
   },
   "710": {
    "name": "Südafrika",
@@ -1471,7 +1713,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1221037,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch, Afrikaans, isiZulu u. a.",
+   "waehrung": "Südafrikanischer Rand (ZAR)"
   },
   "716": {
    "name": "Simbabwe",
@@ -1483,7 +1727,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 390757,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch, Shona, Ndebele u. a.",
+   "waehrung": "US-Dollar (USD) u. a."
   },
   "724": {
    "name": "Spanien",
@@ -1495,7 +1741,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 505992,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Spanisch",
+   "waehrung": "Euro (EUR)"
   },
   "728": {
    "name": "Südsudan",
@@ -1507,7 +1755,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 619745,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch",
+   "waehrung": "Südsudanesisches Pfund (SSP)"
   },
   "729": {
    "name": "Sudan",
@@ -1519,7 +1769,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1886068,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Arabisch, Englisch",
+   "waehrung": "Sudanesisches Pfund (SDG)"
   },
   "732": {
    "name": "Westsahara",
@@ -1531,7 +1783,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 266000,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Arabisch, Spanisch",
+   "waehrung": "Marokkanischer Dirham (MAD)"
   },
   "740": {
    "name": "Suriname",
@@ -1543,7 +1797,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 163820,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Niederländisch",
+   "waehrung": "Suriname-Dollar (SRD)"
   },
   "748": {
    "name": "Eswatini",
@@ -1555,7 +1811,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 17364,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Siswati, Englisch",
+   "waehrung": "Lilangeni (SZL), Südafrikanischer Rand (ZAR)"
   },
   "752": {
    "name": "Schweden",
@@ -1567,7 +1825,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 450295,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Schwedisch",
+   "waehrung": "Schwedische Krone (SEK)"
   },
   "756": {
    "name": "Schweiz",
@@ -1579,7 +1839,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 41284,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Deutsch, Französisch, Italienisch, Rätoromanisch",
+   "waehrung": "Schweizer Franken (CHF)"
   },
   "760": {
    "name": "Syrien",
@@ -1591,7 +1853,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 185180,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch",
+   "waehrung": "Syrisches Pfund (SYP)"
   },
   "762": {
    "name": "Tadschikistan",
@@ -1603,7 +1867,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 143100,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Tadschikisch",
+   "waehrung": "Somoni (TJS)"
   },
   "764": {
    "name": "Thailand",
@@ -1615,7 +1881,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 513120,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Thailändisch",
+   "waehrung": "Baht (THB)"
   },
   "768": {
    "name": "Togo",
@@ -1627,7 +1895,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 56785,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "CFA-Franc BCEAO (XOF)"
   },
   "780": {
    "name": "Trinidad und Tobago",
@@ -1639,7 +1909,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 5130,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Englisch",
+   "waehrung": "Trinidad-und-Tobago-Dollar (TTD)"
   },
   "784": {
    "name": "Vereinigte Arabische Emirate",
@@ -1651,7 +1923,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 83600,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch",
+   "waehrung": "VAE-Dirham (AED)"
   },
   "788": {
    "name": "Tunesien",
@@ -1663,7 +1937,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 163610,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Arabisch",
+   "waehrung": "Tunesischer Dinar (TND)"
   },
   "792": {
    "name": "Türkei",
@@ -1675,7 +1951,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 783562,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Türkisch",
+   "waehrung": "Türkische Lira (TRY)"
   },
   "795": {
    "name": "Turkmenistan",
@@ -1687,7 +1965,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 488100,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Turkmenisch",
+   "waehrung": "Turkmenistan-Manat (TMT)"
   },
   "800": {
    "name": "Uganda",
@@ -1699,7 +1979,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 241550,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch, Swahili",
+   "waehrung": "Uganda-Schilling (UGX)"
   },
   "804": {
    "name": "Ukraine",
@@ -1711,7 +1993,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 603500,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Ukrainisch",
+   "waehrung": "Hrywnja (UAH)"
   },
   "807": {
    "name": "Nordmazedonien",
@@ -1723,7 +2007,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 25713,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Mazedonisch, Albanisch",
+   "waehrung": "Mazedonischer Denar (MKD)"
   },
   "818": {
    "name": "Ägypten",
@@ -1735,7 +2021,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1002450,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Arabisch",
+   "waehrung": "Ägyptisches Pfund (EGP)"
   },
   "826": {
    "name": "Vereinigtes Königreich",
@@ -1747,7 +2035,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 242900,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Englisch",
+   "waehrung": "Pfund Sterling (GBP)"
   },
   "834": {
    "name": "Tansania",
@@ -1759,7 +2049,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 945087,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Swahili, Englisch",
+   "waehrung": "Tansania-Schilling (TZS)"
   },
   "840": {
    "name": "Vereinigte Staaten",
@@ -1771,7 +2063,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 9372610,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Englisch",
+   "waehrung": "US-Dollar (USD)"
   },
   "854": {
    "name": "Burkina Faso",
@@ -1783,7 +2077,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 272967,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Französisch",
+   "waehrung": "CFA-Franc BCEAO (XOF)"
   },
   "858": {
    "name": "Uruguay",
@@ -1795,7 +2091,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 181034,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Uruguayischer Peso (UYU)"
   },
   "860": {
    "name": "Usbekistan",
@@ -1807,7 +2105,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 447400,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Usbekisch",
+   "waehrung": "Soʻm (UZS)"
   },
   "862": {
    "name": "Venezuela",
@@ -1819,7 +2119,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 916445,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Bolívar (VES)"
   },
   "887": {
    "name": "Jemen",
@@ -1831,7 +2133,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 527968,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Arabisch",
+   "waehrung": "Jemen-Rial (YER)"
   },
   "894": {
    "name": "Sambia",
@@ -1843,7 +2147,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 752612,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch",
+   "waehrung": "Kwacha (ZMW)"
   },
   "032": {
    "name": "Argentinien",
@@ -1855,7 +2161,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 2780400,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Spanisch",
+   "waehrung": "Argentinischer Peso (ARS)"
   },
   "044": {
    "name": "Bahamas",
@@ -1867,7 +2175,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 13943,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Englisch",
+   "waehrung": "Bahama-Dollar (BSD)"
   },
   "076": {
    "name": "Brasilien",
@@ -1879,7 +2189,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 8515767,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Portugiesisch",
+   "waehrung": "Brasilianischer Real (BRL)"
   },
   "068": {
    "name": "Bolivien",
@@ -1891,7 +2203,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1098581,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "suedamerika.html"
+   "link": "suedamerika.html",
+   "sprache": "Spanisch, Quechua, Aymara",
+   "waehrung": "Boliviano (BOB)"
   },
   "084": {
    "name": "Belize",
@@ -1903,7 +2217,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 22966,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "nordamerika.html"
+   "link": "nordamerika.html",
+   "sprache": "Englisch",
+   "waehrung": "Belize-Dollar (BZD)"
   },
   "072": {
    "name": "Botswana",
@@ -1915,7 +2231,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 582000,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Englisch, Setswana",
+   "waehrung": "Pula (BWP)"
   },
   "024": {
    "name": "Angola",
@@ -1927,7 +2245,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 1246700,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Portugiesisch",
+   "waehrung": "Kwanza (AOA)"
   },
   "012": {
    "name": "Algerien",
@@ -1939,7 +2259,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 2381741,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Arabisch, Amazigh",
+   "waehrung": "Algerischer Dinar (DZD)"
   },
   "050": {
    "name": "Bangladesch",
@@ -1951,7 +2273,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 147570,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Bengalisch",
+   "waehrung": "Taka (BDT)"
   },
   "064": {
    "name": "Bhutan",
@@ -1963,7 +2287,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 38394,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Dzongkha",
+   "waehrung": "Ngultrum (BTN)"
   },
   "004": {
    "name": "Afghanistan",
@@ -1975,7 +2301,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 652230,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Dari, Paschtu",
+   "waehrung": "Afghani (AFN)"
   },
   "051": {
    "name": "Armenien",
@@ -1987,7 +2315,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 29743,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Armenisch",
+   "waehrung": "Dram (AMD)"
   },
   "040": {
    "name": "Österreich",
@@ -1999,7 +2329,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 83871,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Deutsch",
+   "waehrung": "Euro (EUR)"
   },
   "008": {
    "name": "Albanien",
@@ -2011,7 +2343,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 28748,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Albanisch",
+   "waehrung": "Albanischer Lek (ALL)"
   },
   "056": {
    "name": "Belgien",
@@ -2023,7 +2357,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 30528,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Niederländisch, Französisch, Deutsch",
+   "waehrung": "Euro (EUR)"
   },
   "090": {
    "name": "Salomonen",
@@ -2035,7 +2371,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 28896,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "australien-ozeanien.html"
+   "link": "australien-ozeanien.html",
+   "sprache": "Englisch",
+   "waehrung": "Salomonen-Dollar (SBD)"
   },
   "036": {
    "name": "Australien",
@@ -2047,7 +2385,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 7692024,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "australien-ozeanien.html"
+   "link": "australien-ozeanien.html",
+   "sprache": "Englisch",
+   "waehrung": "Australischer Dollar (AUD)"
   },
   "031": {
    "name": "Aserbaidschan",
@@ -2059,7 +2399,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 86600,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Aserbaidschanisch",
+   "waehrung": "Aserbaidschan-Manat (AZN)"
   },
   "096": {
    "name": "Brunei",
@@ -2071,7 +2413,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 5765,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "asien.html"
+   "link": "asien.html",
+   "sprache": "Malaiisch",
+   "waehrung": "Brunei-Dollar (BND)"
   },
   "010": {
    "name": "Antarktika",
@@ -2084,7 +2428,9 @@
    "einwohnerQuelle": "Antarktisvertrag; nur saisonale Forschungsteams",
    "flaeche": 14000000,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "antarktika.html"
+   "link": "antarktika.html",
+   "sprache": "Keine (Forschungsstationen)",
+   "waehrung": "Keine eigene Währung"
   },
   "CYN": {
    "name": "Nordzypern",
@@ -2096,7 +2442,9 @@
    "einwohnerQuelle": "Wikidata, Stand 2024",
    "flaeche": 3355,
    "flaecheQuelle": "Wikidata",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Türkisch",
+   "waehrung": "Türkische Lira (TRY)"
   },
   "SOL": {
    "name": "Somaliland",
@@ -2108,7 +2456,9 @@
    "einwohnerQuelle": "Wikidata, Stand 2024",
    "flaeche": 177000,
    "flaecheQuelle": "Wikidata",
-   "link": "afrika.html"
+   "link": "afrika.html",
+   "sprache": "Somali, Arabisch, Englisch",
+   "waehrung": "Somalia-Schilling (SOS)"
   },
   "070": {
    "name": "Bosnien und Herzegowina",
@@ -2120,7 +2470,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 51209,
    "flaecheQuelle": "world-countries (mledoze)",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Bosnisch, Kroatisch, Serbisch",
+   "waehrung": "Konvertible Mark (BAM)"
   },
   "KOS": {
    "name": "Kosovo",
@@ -2132,7 +2484,9 @@
    "einwohnerQuelle": "UN World Population Prospects 2024, Stand 2025",
    "flaeche": 10909,
    "flaecheQuelle": "Wikidata",
-   "link": "europa.html"
+   "link": "europa.html",
+   "sprache": "Albanisch, Serbisch",
+   "waehrung": "Euro (EUR)"
   }
  }
 }

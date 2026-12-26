@@ -59,6 +59,31 @@
 
   function metaOf(f) { return f ? state.meta[keyOf(f)] : null; }
 
+  /* Fokuspunkt: Schwerpunkt des größten Polygons (Kernland), damit Multi-Polygon-Länder
+     wie Frankreich (Überseegebiete) oder die USA (Alaska/Hawaii) nicht daneben landen. */
+  function polygonArea(coords) {
+    var a = d3.geoArea({ type: "Polygon", coordinates: coords });
+    return a > 2 * Math.PI ? 4 * Math.PI - a : a; // Winding-Order: ggf. Komplement der Kugel
+  }
+  var focusCache = {};
+  function focusPoint(f) {
+    var key = keyOf(f);
+    if (focusCache[key]) return focusCache[key];
+    var g = f.geometry, pt;
+    if (g && g.type === "MultiPolygon" && g.coordinates.length > 1) {
+      var best = null, bestArea = -1;
+      g.coordinates.forEach(function (poly) {
+        var a = polygonArea(poly);
+        if (a > bestArea) { bestArea = a; best = poly; }
+      });
+      pt = d3.geoCentroid({ type: "Polygon", coordinates: best });
+    } else {
+      pt = d3.geoCentroid(f);
+    }
+    focusCache[key] = pt;
+    return pt;
+  }
+
   var nfInt = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 0 });
 
   function formatPop(m) {
@@ -249,14 +274,22 @@
       state.rotation = [from[0] + dLon, to[1], 0];
       state.zoom = z1; draw(); if (done) done(); return;
     }
-    var duration = 1100;
+    var duration = 750;
     state.anim = d3.timer(function (elapsed) {
       var t = Math.min(1, elapsed / duration);
-      var e = d3.easeCubicInOut(t);
+      var e = d3.easeCubicOut(t);
+      if (t >= 1) {
+        // exakt auf dem Ziel stehen bleiben
+        state.rotation = [from[0] + dLon, to[1], 0];
+        state.zoom = z1;
+        stopAnim();
+        draw();
+        if (done) done();
+        return;
+      }
       state.rotation = [from[0] + dLon * e, from[1] + dLat * e, 0];
       state.zoom = z0 + (z1 - z0) * e;
       draw();
-      if (t >= 1) { stopAnim(); if (done) done(); }
     });
   }
 
@@ -273,7 +306,7 @@
     if (lastTick === null) { lastTick = elapsed; return; }
     var dt = elapsed - lastTick;
     lastTick = elapsed;
-    if (!state.autoRotate || !state.ready || dragging || state.anim) return;
+    if (!state.autoRotate || !state.ready || gesture || state.anim) return;
     state.rotation = [state.rotation[0] + dt * 0.004, state.rotation[1], 0];
     draw();
   });
@@ -323,6 +356,8 @@
       '<h3 class="geo-globe-country">' + escapeHtml(m.name) + '</h3>' +
       '<dl class="geo-globe-facts geo-globe-facts--compact">' +
       fact("Hauptstadt", "hauptstadt", m.hauptstadt) +
+      fact("Sprache", "sprache", m.sprache) +
+      fact("Währung", "waehrung", m.waehrung) +
       fact("Einwohnerzahl", "einwohner", formatPop(m)) +
       fact("Fläche", "flaeche", formatArea(m.flaeche)) +
       '</dl>' +
@@ -336,7 +371,7 @@
     var m = metaOf(f);
     if (statusEl) statusEl.textContent = m ? m.name + " ausgewählt, " + m.kontinent : "";
     if (fly) {
-      var c = d3.geoCentroid(f);
+      var c = focusPoint(f);
       var targetZoom = zoom;
       if (!targetZoom) {
         targetZoom = state.zoom < 1.25 ? 1.25 : state.zoom;
@@ -349,26 +384,27 @@
   }
 
   /* ---------- Zeiger-Interaktion ---------- */
+  var DRAG_THRESHOLD_MOUSE = 6;  // px
+  var DRAG_THRESHOLD_TOUCH = 10; // px – Finger-Taps zittern oft um 4–8 px
   var pointers = new Map();
-  var dragging = false;
-  var moved = false;
-  var startPt = null;
-  var lastPt = null;
+  var gesture = null; // { id, type, start, last, moved, multi }
   var pinchDist = 0;
+  var lastTapHandled = 0;
+
+  function thresholdFor(type) { return type === "mouse" ? DRAG_THRESHOLD_MOUSE : DRAG_THRESHOLD_TOUCH; }
 
   canvas.addEventListener("pointerdown", function (ev) {
-    canvas.setPointerCapture && canvas.setPointerCapture(ev.pointerId);
+    if (ev.pointerType === "mouse" && ev.button !== 0) return;
+    try { if (canvas.setPointerCapture) canvas.setPointerCapture(ev.pointerId); } catch (e) { /* ignore */ }
     pointers.set(ev.pointerId, [ev.clientX, ev.clientY]);
-    stopAnim();
     if (pointers.size === 1) {
-      dragging = true;
-      moved = false;
-      startPt = [ev.clientX, ev.clientY];
-      lastPt = [ev.clientX, ev.clientY];
+      gesture = { id: ev.pointerId, type: ev.pointerType, start: [ev.clientX, ev.clientY], last: [ev.clientX, ev.clientY], moved: false, multi: false };
+      stopAnim(); // laufende Flug-Animation: Nutzer übernimmt
     } else if (pointers.size === 2) {
       var pts = Array.from(pointers.values());
       pinchDist = Math.hypot(pts[0][0] - pts[1][0], pts[0][1] - pts[1][1]);
-      moved = true;
+      if (gesture) { gesture.multi = true; gesture.moved = true; }
+      stopAnim();
     }
     canvas.classList.add("is-dragging");
   });
@@ -384,25 +420,29 @@
       return;
     }
 
-    if (dragging && pointers.size === 1) {
-      var dx = ev.clientX - lastPt[0], dy = ev.clientY - lastPt[1];
-      if (Math.hypot(ev.clientX - startPt[0], ev.clientY - startPt[1]) > 4) {
-        if (!moved) { moved = true; setAutoRotate(false); }
+    if (gesture && gesture.id === ev.pointerId && pointers.size === 1) {
+      if (!gesture.moved && Math.hypot(ev.clientX - gesture.start[0], ev.clientY - gesture.start[1]) >= thresholdFor(gesture.type)) {
+        gesture.moved = true;
+        setAutoRotate(false);
+        // Drehen beginnt ohne Sprung an der aktuellen Position
+        gesture.last = [ev.clientX, ev.clientY];
+        return;
       }
-      if (moved) {
+      if (gesture.moved) {
+        var dx = ev.clientX - gesture.last[0], dy = ev.clientY - gesture.last[1];
         state.hover = null;
-        var k = 90 / currentScale(); // Grad pro Pixel, abhängig vom Zoom
+        var k = 90 / currentScale();
         var r = state.rotation;
         var phi = Math.max(-90, Math.min(90, r[1] - dy * k));
         state.rotation = [r[0] + dx * k, phi, 0];
         hideTip();
         scheduleDraw();
       }
-      lastPt = [ev.clientX, ev.clientY];
+      gesture.last = [ev.clientX, ev.clientY];
       return;
     }
 
-    if (ev.pointerType === "mouse") {
+    if (ev.pointerType === "mouse" && !gesture) {
       var p = canvasPoint(ev);
       var f = featureAt(p[0], p[1]);
       if (f !== state.hover) {
@@ -414,23 +454,49 @@
     }
   });
 
+  function handleTap(ev) {
+    lastTapHandled = Date.now();
+    var rect = canvas.getBoundingClientRect();
+    var p = canvasPoint(ev);
+    // Maßgeblich ist die Stelle, an der Finger/Maus aufgesetzt wurde (kleiner Versatz beim Loslassen)
+    var f = gesture ? featureAt(gesture.start[0] - rect.left, gesture.start[1] - rect.top) : null;
+    if (!f) f = featureAt(p[0], p[1]);
+    if (f) selectFeature(f, true);
+    else setAutoRotate(false);
+  }
+
   function endPointer(ev) {
-    var wasDrag = dragging;
+    var wasActive = gesture && gesture.id === ev.pointerId;
     pointers.delete(ev.pointerId);
     if (pointers.size < 2) pinchDist = 0;
+    if (!wasActive) return;
+    var g = gesture;
     if (pointers.size === 0) {
-      dragging = false;
       canvas.classList.remove("is-dragging");
-      if (wasDrag && !moved && ev.type === "pointerup") {
-        var p = canvasPoint(ev);
-        var f = featureAt(p[0], p[1]);
-        if (f) selectFeature(f, true);
-        else setAutoRotate(false);
-      }
+      if (!g.moved && !g.multi) handleTap(ev);
+      gesture = null;
+    } else {
+      var rest = Array.from(pointers.keys())[0];
+      var pt = pointers.get(rest);
+      gesture = { id: rest, type: g.type, start: pt.slice(), last: pt.slice(), moved: true, multi: true };
     }
   }
   canvas.addEventListener("pointerup", endPointer);
-  canvas.addEventListener("pointercancel", endPointer);
+  canvas.addEventListener("pointercancel", function (ev) {
+    // Browser bricht die Geste ab (z. B. Systemgeste): nur aufräumen, keine Auswahl
+    pointers.delete(ev.pointerId);
+    if (gesture && gesture.id === ev.pointerId) gesture = null;
+    if (pointers.size < 2) pinchDist = 0;
+    if (pointers.size === 0) canvas.classList.remove("is-dragging");
+  });
+  canvas.addEventListener("click", function (ev) {
+    // Fallback nur, falls pointerup die Auswahl nicht verarbeitet hat (z. B. nach pointercancel)
+    if (gesture || Date.now() - lastTapHandled < 700) return;
+    if (ev.detail === 0) return;
+    var p = canvasPoint(ev);
+    var f = featureAt(p[0], p[1]);
+    if (f) { lastTapHandled = Date.now(); selectFeature(f, true); }
+  });
   canvas.addEventListener("pointerleave", function () {
     if (state.hover) { state.hover = null; scheduleDraw(); }
     hideTip();
@@ -583,7 +649,7 @@
 
   Promise.all([
     fetch("data/countries-110m.json").then(function (r) { if (!r.ok) throw new Error("countries-110m.json " + r.status); return r.json(); }),
-    fetch("data/countries-de.json").then(function (r) { if (!r.ok) throw new Error("countries-de.json " + r.status); return r.json(); })
+    fetch("data/countries-de.json?v=globus3").then(function (r) { if (!r.ok) throw new Error("countries-de.json " + r.status); return r.json(); })
   ]).then(function (res) {
     var topo = res[0];
     state.meta = res[1].laender || res[1];
@@ -614,6 +680,7 @@
     state: state,
     keyOf: keyOf,
     project: function (lonlat) { return projection(lonlat); },
+    focusPoint: function (key) { var f = state.byKey[key]; return f ? focusPoint(f) : null; },
     featurePoint: function (key) {
       var f = state.byKey[key];
       if (!f) return null;
