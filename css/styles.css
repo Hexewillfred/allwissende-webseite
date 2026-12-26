@@ -5748,6 +5748,16 @@ body.theme-geo-megastaedte {
   --geo-border: rgba(242, 169, 59, 0.26);
 }
 
+/* Q10 Inseln & Archipele der Welt: Lagunen-Tiefpetrol / Atoll-Türkis / Basalt-Nacht / Korallen-Sandgold */
+body.theme-geo-inseln-archipele {
+  --geo-bg: #04161a;
+  --geo-surface: #0a2329;
+  --geo-surface-2: #103139;
+  --geo-accent: #3fd1c5;
+  --geo-accent-2: #e2c27e;
+  --geo-border: rgba(63, 209, 197, 0.26);
+}
+
 /* --- Hub: Header, Erd-Faktenband, Abschnitte, Fotokarten ------------------- */
 .geo-hub-header {
   position: relative;
@@ -6020,6 +6030,7 @@ body.theme-geo-fluesse .geo-header--photo { --geo-header-img: url("../images/geo
 body.theme-geo-wuesten .geo-header--photo { --geo-header-img: url("../images/geografie/klima-wueste.jpg"); --geo-header-pos: center 55%; }
 body.theme-geo-biome .geo-header--photo { --geo-header-img: url("../images/geografie/biome-amazonas-regenwald.jpg"); }
 body.theme-geo-megastaedte .geo-header--photo { --geo-header-img: url("../images/geografie/nordamerika-nyc.jpg"); --geo-header-pos: center 60%; }
+body.theme-geo-inseln-archipele .geo-header--photo { --geo-header-img: url("../images/geografie/australien-funafuti-atoll.jpg"); }
 
 /* --- Themen-Deckblätter (Kontinente & Querschnitte) ------------------------ */
 .geo-header {
