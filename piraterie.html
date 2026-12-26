@@ -3,28 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Piraterie · Geschichte · Allwissende Webseite</title>
+  <title>Piraterie: Eine Weltgeschichte des Seeraubs · Allwissende Webseite</title>
   <link rel="stylesheet" href="css/styles.css" />
-  <style>
-    .deckblatt {
-      position: relative; overflow: hidden; border-radius: var(--radius);
-      border: 1px solid var(--border);
-      background:
-        transparent;
-      padding: 2.5rem 1.75rem; box-shadow: var(--shadow); margin-bottom: 1.5rem;
-    }
-    .deckblatt .eyebrow {
-      color: var(--accent); font-size: 0.8rem; font-weight: 700;
-      text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.75rem;
-    }
-    .deckblatt h1 {
-      font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.1;
-      margin-bottom: 0.85rem; max-width: 14ch;
-    }
-    .deckblatt .lead { color: var(--muted); font-size: 1.05rem; max-width: 38rem; }
-  </style>
 </head>
-<body class="theme-piraterie era-hub">
+<body class="theme-piraterie">
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
@@ -41,68 +23,106 @@
   </header>
 
   <main>
-    <p class="breadcrumb">
-      <a href="geschichte.html">Geschichte</a> · Piraterie
-    </p>
+    <nav class="breadcrumb" aria-label="Pfad">
+      <a href="index.html">Start</a> › <a href="geschichte.html">Geschichte</a> › <span>Piraterie</span>
+    </nav>
 
-    <section class="deckblatt" aria-label="Deckblatt Piraterie">
-      <p class="eyebrow">Geschichte · Spezialthema</p>
-      <h1>Piraterie</h1>
-      <p class="lead">
-        Überblick und Einstieg: Die Timeline verlinkt auf eigene Artikel pro Epoche.
-      </p>
-      <nav class="jump-nav" aria-label="Epochen">
-        <a href="#antike">Antike</a>
-        <a href="#mittelalter">Mittelalter</a>
-        <a href="#fruehe-neuzeit">Frühe Neuzeit</a>
-        <a href="#goldenes-zeitalter">Goldenes Zeitalter</a>
-        <a href="#19-20-jh">19.–20. Jh.</a>
-        <a href="#moderne">Moderne</a>
-      </nav>
+    <header class="pir-log-header">
+      <span class="pir-tag">Weltgeschichte des Seeraubs · Antike bis 21. Jahrhundert</span>
+      <h1>Piraterie: Eine Weltgeschichte des Seeraubs</h1>
+      <p>Seit Menschen Handelsschiffe über Meere steuern, folgen ihnen Seeräuber im Kielwasser. Doch die Geschichte der <strong>Piraterie</strong> ist weit mehr als karibische Schatzromantik: Sie spiegelt über drei Jahrtausende hinweg den Aufstieg und Fall von Weltreichen, die Entwicklung des internationalen Seerechts und die wirtschaftlichen Bruchlinien der jeweiligen Epoche wider.</p>
+      <p>Von den antiken kilikischen Piraten, die Roms Getreideversorgung bedrohten, über Wikinger und die Vitalienbrüder der Hansezeit bis zu staatlich lizenzierten Kaperfahrern, nordafrikanischen Barbaresken-Korsaren und dem berühmten „Goldenen Zeitalter“ der Karibik spannt sich der Bogen über die gewaltige chinesische Flotte der Zheng Yi Sao bis zu den hochorganisierten Piratenbanden des 21. Jahrhunderts vor Somalia, im Golf von Guinea und in Südostasien.</p>
+    </header>
+
+    <section class="pir-era-bar" aria-label="Sechs Epochen der Piraterie">
+      <div class="pir-era">
+        <span class="pir-era-years">Antike · bis 67 v. Chr.</span>
+        <span class="pir-era-name">Mittelmeer &amp; Kilikier</span>
+        <span class="pir-era-text">Seevölker, Illyrer, Caesar als Geisel &amp; Pompeius’ Feldzug.</span>
+      </div>
+      <div class="pir-era">
+        <span class="pir-era-years">Mittelalter · ca. 793–1401</span>
+        <span class="pir-era-name">Wikinger &amp; Hanse</span>
+        <span class="pir-era-text">Langschiffe, Vitalienbrüder &amp; Klaus Störtebeker.</span>
+      </div>
+      <div class="pir-era">
+        <span class="pir-era-years">16.–17. Jahrhundert</span>
+        <span class="pir-era-name">Kaperfahrt &amp; Barbaresken</span>
+        <span class="pir-era-text">Kaperbriefe, Sea Dogs, Silberflotten &amp; Korsaren.</span>
+      </div>
+      <div class="pir-era">
+        <span class="pir-era-years">ca. 1650–1730</span>
+        <span class="pir-era-name">Goldenes Zeitalter</span>
+        <span class="pir-era-text">Nassau, Blackbeard, Piratenartikel &amp; Jolly Roger.</span>
+      </div>
+      <div class="pir-era">
+        <span class="pir-era-years">19.–20. Jahrhundert</span>
+        <span class="pir-era-name">Asiens Flotten &amp; Dampf</span>
+        <span class="pir-era-text">Zheng Yi Sao, Pariser Deklaration 1856 &amp; Dampfschiffe.</span>
+      </div>
+      <div class="pir-era">
+        <span class="pir-era-years">21. Jahrhundert</span>
+        <span class="pir-era-name">Moderne Hotspots</span>
+        <span class="pir-era-text">UNCLOS, Somalia, Golf von Guinea &amp; Straße von Malakka.</span>
+      </div>
     </section>
 
-    <article class="content-panel" id="timeline">
-      <h2><a class="heading-link" href="#timeline">Timeline der Piraterie</a></h2>
-      <p style="color: var(--muted); margin-bottom: 1rem;">
-        Kurzüberblick. Ausführliche Texte und Bilder stehen in den jeweiligen Artikelseiten.
-      </p>
-
-      <section class="timeline-entry era-antike" id="antike">
-        <h3><a class="heading-link" href="piraterie-antike.html">Antike (ca. 14. Jh. v. Chr. – 1. Jh. v. Chr.)</a></h3>
-        <p>Seeraub im Mittelmeer von den Seevölkern bis zur kilikischen Piraterie; Einschnitt durch Pompeius 67 v. Chr.</p>
-        <a class="read-more" href="piraterie-antike.html">Zum Artikel Antike →</a>
-      </section>
-
-      <section class="timeline-entry era-mittelalter" id="mittelalter">
-        <h3><a class="heading-link" href="piraterie-mittelalter.html">Mittelalter (ca. 8.–12. Jh.)</a></h3>
-        <p>Wikinger prägen den Seeraub in Europa: Küsten, Flüsse und Binnenstädte von West- bis Osteuropa.</p>
-        <a class="read-more" href="piraterie-mittelalter.html">Zum Artikel Mittelalter →</a>
-      </section>
-
-      <section class="timeline-entry era-fruehe-neuzeit" id="fruehe-neuzeit">
-        <h3><a class="heading-link" href="piraterie-fruehe-neuzeit.html">Frühe Neuzeit: Kaperfahrt und Barbaresken (16.–frühes 19. Jh.)</a></h3>
-        <p>Kaperbriefe europäischer Mächte und Barbaresken-Korsaren; Ende weitgehend mit der Eroberung Algiers 1830.</p>
-        <a class="read-more" href="piraterie-fruehe-neuzeit.html">Zum Artikel Frühe Neuzeit →</a>
-      </section>
-
-      <section class="timeline-entry era-goldenes-zeitalter" id="goldenes-zeitalter">
-        <h3><a class="heading-link" href="piraterie-goldenes-zeitalter.html">Goldenes Zeitalter (ca. 1650–1730)</a></h3>
-        <p>Höhepunkt atlantischer und indischer Piraterie: Bukaniere, Pirate Round, bekannte Kapitäne wie Blackbeard.</p>
-        <a class="read-more" href="piraterie-goldenes-zeitalter.html">Zum Artikel Goldenes Zeitalter →</a>
-      </section>
-
-      <section class="timeline-entry era-19-20" id="19-20-jh">
-        <h3><a class="heading-link" href="piraterie-19-20.html">19.–20. Jh.</a></h3>
-        <p>Karibik-Piraterie weitgehend vorbei; regionaler Seeraub bleibt, z. B. Straße von Malakka.</p>
-        <a class="read-more" href="piraterie-19-20.html">Zum Artikel 19.–20. Jh. →</a>
-      </section>
-
-      <section class="timeline-entry era-moderne" id="moderne">
-        <h3><a class="heading-link" href="piraterie-moderne.html">Moderne (ab ca. 1990er)</a></h3>
-        <p>Somalia / Horn von Afrika als Hotspot um 2008–2012; weitere Schwerpunkte vor Westafrika und in Südostasien.</p>
-        <a class="read-more" href="piraterie-moderne.html">Zum Artikel Moderne →</a>
-      </section>
-    </article>
+    <section class="pir-grid" aria-label="Die sechs Kapitel im Überblick">
+      <a class="pir-card" href="piraterie-antike.html">
+        <div class="pir-card-meta">
+          <span class="pir-card-idx">Kapitel 1</span>
+          <span class="pir-card-years">ca. 1200 – 67 v. Chr.</span>
+        </div>
+        <h2>Piraterie in der Antike</h2>
+        <p>Seevölker, Illyrer, die mächtigen Kilikier, Julius Caesar als Geisel und Pompeius’ großer Feldzug gegen den Seeraub 67 v. Chr.</p>
+        <span class="pir-card-more">Kapitel lesen →</span>
+      </a>
+      <a class="pir-card" href="piraterie-mittelalter.html">
+        <div class="pir-card-meta">
+          <span class="pir-card-idx">Kapitel 2</span>
+          <span class="pir-card-years">ca. 793 – 1401</span>
+        </div>
+        <h2>Piraterie im Mittelalter: Wikinger, Hanse und Vitalienbrüder</h2>
+        <p>Langschiffe im Norden, frühes Prisenrecht im Mittelmeer, Hanse-Koggen und Mythos vs. Wirklichkeit um Klaus Störtebeker.</p>
+        <span class="pir-card-more">Kapitel lesen →</span>
+      </a>
+      <a class="pir-card" href="piraterie-fruehe-neuzeit.html">
+        <div class="pir-card-meta">
+          <span class="pir-card-idx">Kapitel 3</span>
+          <span class="pir-card-years">16. – 17. Jh.</span>
+        </div>
+        <h2>Kaperfahrt, Barbaresken und die globalen Seekriege der Frühen Neuzeit</h2>
+        <p>Kaperbriefe, Sir Francis Drake, Piet Heyn, Bukaniere und der jahrhundertelange Korsarenkrieg der Barbaresken im Mittelmeer.</p>
+        <span class="pir-card-more">Kapitel lesen →</span>
+      </a>
+      <a class="pir-card" href="piraterie-goldenes-zeitalter.html">
+        <div class="pir-card-meta">
+          <span class="pir-card-idx">Kapitel 4</span>
+          <span class="pir-card-years">ca. 1650 – 1730</span>
+        </div>
+        <h2>Das „Goldene Zeitalter“ der Piraterie (ca. 1650–1730)</h2>
+        <p>Nassau, Blackbeard, Bartholomew Roberts, Anne Bonny, demokratische Piratenartikel, der Jolly Roger und die Entstehung des Popkultur-Mythos.</p>
+        <span class="pir-card-more">Kapitel lesen →</span>
+      </a>
+      <a class="pir-card" href="piraterie-19-20.html">
+        <div class="pir-card-meta">
+          <span class="pir-card-idx">Kapitel 5</span>
+          <span class="pir-card-years">1800 – 1990</span>
+        </div>
+        <h2>Piraterie im 19. und 20. Jahrhundert: Asiens Flotten und das Ende der Kaperei</h2>
+        <p>Zheng Yi Saos Riesenflotte in China, das Ende der Barbaresken 1830, die Pariser Seerechtsdeklaration 1856 und der Siegeszug der Dampfschiffe.</p>
+        <span class="pir-card-more">Kapitel lesen →</span>
+      </a>
+      <a class="pir-card" href="piraterie-moderne.html">
+        <div class="pir-card-meta">
+          <span class="pir-card-idx">Kapitel 6</span>
+          <span class="pir-card-years">Seit ca. 1990</span>
+        </div>
+        <h2>Moderne Piraterie: Hotspots, Ursachen und Seerecht im 21. Jahrhundert</h2>
+        <p>UNCLOS-Definition, Somalia und Horn von Afrika, Golf von Guinea, Straße von Malakka sowie internationale Marineeinsätze und Gegenmaßnahmen.</p>
+        <span class="pir-card-more">Kapitel lesen →</span>
+      </a>
+    </section>
   </main>
 
   <footer class="footer">
