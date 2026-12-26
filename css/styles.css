@@ -6421,9 +6421,30 @@ body[class*="theme-geo-"] .sources { border-top-color: var(--geo-border); }
 body[class*="theme-geo-"] .sources h2 { color: var(--geo-heading); }
 body[class*="theme-geo-"] .sources li { color: var(--geo-muted); }
 body[class*="theme-geo-"] .sources a { color: var(--geo-accent); }
-/* 8er-Kontinent-Faktenband: 4 × 2 statt 6 + 2 */
-.geo-fact-bar.geo-fact-bar--8 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-@media (max-width: 900px) { .geo-fact-bar.geo-fact-bar--8 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* 8er-Faktenband bzw. Afrika (7 Fakten): 4 Spalten am Desktop statt 6 + Rest */
+.geo-fact-bar.geo-fact-bar--8, .geo-fact-bar.geo-fact-bar--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) { .geo-fact-bar.geo-fact-bar--8, .geo-fact-bar.geo-fact-bar--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Mobil-Faktenband (2026-12-26): ab Tablet-/Handybreite höchstens 2 Spalten, sehr schmal 1 Spalte;
+   lange Wörter (z. B. „Kilimandscharo“, „Bevölkerungsreichste“) umbrechen statt über den Kachelrand zu laufen. */
+.geo-fact, .geo-earth-item { min-width: 0; }
+.geo-fact, .geo-earth-item,
+.geo-fact-label, .geo-fact-value, .geo-fact-note,
+.geo-earth-label, .geo-earth-value, .geo-earth-note {
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+@media (max-width: 780px) {
+  .geo-earth-bar, .geo-fact-bar, .geo-fact-bar.geo-fact-bar--8, .geo-fact-bar.geo-fact-bar--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 360px) {
+  .geo-earth-bar, .geo-fact-bar, .geo-fact-bar.geo-fact-bar--8, .geo-fact-bar.geo-fact-bar--4 { grid-template-columns: minmax(0, 1fr); }
+}
+/* Lange Quellen-URLs auf Geografie-Seiten umbrechen (Quellenlisten liegen teils in .article-body statt .sources) */
+body[class*="theme-geo"] .article-body a,
+body[class*="theme-geo"] .article-body li,
+body[class*="theme-geo"] .sources a,
+body[class*="theme-geo"] .sources li { overflow-wrap: anywhere; }
+
 /* Asien: Querformat-Heroes vollständig zeigen (kein Beschnitt durch max-height/cover) */
 body.theme-geo-asien .article-hero img { max-height: none; height: auto; object-fit: contain; }
 
