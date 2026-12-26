@@ -1213,3 +1213,40 @@ afrika-kongo-regenwald.jpg (Kapitel 2, Steckbrief Kongo), asien-varanasi.jpg (Ka
 asien-baikal-kap-burchan.jpg (Header Kapitel 3), klima-gletscher.jpg, nordamerika-grand-canyon.jpg und afrika-victoriafaelle.jpg (Kapitel 1),
 nordamerika-grosse-seen-satellit.jpg, suedamerika-titicacasee.jpg, suedamerika-perito-moreno.jpg, suedamerika-pantanal.jpg und afrika-okavango.jpg (Kapitel 3),
 asien-terrassen.jpg (Kapitel 4). Nachweise siehe oben in dieser Datei.
+
+=== Querschnitt Q6: Biome & Ökosysteme ===
+
+# --- Geografie Q6: Biome & Ökosysteme – neu geladene Bilder (Wikimedia Commons, 2026-12-26) ---
+
+biome-laubwald-herbst.jpg
+  File: Autumnal deciduous forest - Laubwand im Herbst.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Autumnal_deciduous_forest_-_Laubwand_im_Herbst.jpg
+  Author: Norbert Nagel, Mörfelden-Walldorf, Germany
+  Kapitel 2, Steckbrief „Sommergrüner Laub- und Mischwald“ (Laubwald im Herbst, Querformat). Local copy: 1920×1272.
+
+biome-tundra-arktis.jpg
+  File: Nunavut tundra -c.jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Nunavut_tundra_-c.jpg
+  Author: ADialla
+  Kapitel 3, Abschnitt „Arktische Tundra“ (Tundra in Nunavut, Kanada, Querformat). Local copy: 1920×1440.
+
+biome-hochmoor.jpg
+  File: Hornisgrinde raised bog 01.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Hornisgrinde_raised_bog_01.jpg
+  Author: H. Zell
+  Kapitel 3, Abschnitt „Moore als Kohlenstoffspeicher“ (Hochmoor auf der Hornisgrinde, Schwarzwald, Querformat). Local copy: 1920×813.
+
+biome-wildtierkorridor.jpg
+  File: Kolu ökodukt Tartu maanteel 2021. aasta septembris.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Kolu_%C3%B6kodukt_Tartu_maanteel_2021._aasta_septembris.jpg
+  Author: Sillerkiil
+  Kapitel 4, Abschnitt „Korridore und Vernetzung“ (Wildtierbrücke/Ökodukt Kolu über eine Straße in Estland, Luftaufnahme, Querformat). Local copy: 1920×950.
+
+Vorhandene Bilder, die auf den Q6-Seiten verwendet werden: biome-amazonas-regenwald.jpg (Deckblatt-Hero),
+suedamerika-amazonas.jpg (Deckblatt im Fließtext; Kapitel 2, Steckbrief Tropischer Regenwald), klima-zonen.jpg
+(Deckblatt, Klimazonenkarte; Header Kapitel 1), bg-weltkarte.jpg und afrika-kongo-regenwald.jpg (Kapitel 1),
+asien-taiga.jpg (Header Kapitel 2), suedamerika-cerrado.jpg, europa-mittelmeer.jpg, nordamerika-praerie.jpg und
+nordamerika-taiga.jpg (Kapitel 2, Biom-Steckbriefe), nordamerika-denali.jpg (Header Kapitel 3),
+gebirge-julische-alpen.jpg (Kapitel 3), meere-mangroven.jpg, meere-kelpwald.jpg und meere-schwarzer-raucher.jpg
+(Kapitel 3, marine Biome), suedamerika-pantanal.jpg (Header Kapitel 4), suedamerika-roraima.jpg, klima-meereis.jpg,
+australien-barrier-reef.jpg und afrika-okavango.jpg (Kapitel 4). Nachweise siehe oben in dieser Datei.
