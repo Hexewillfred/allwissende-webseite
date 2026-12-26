@@ -657,3 +657,65 @@ wahrzeichen/afrika-serengeti-gnuwanderung.jpg
   File:Wildebeest Migration in Serengeti National Park, Tanzania.jpg | CC BY 4.0
   https://commons.wikimedia.org/wiki/File:Wildebeest_Migration_in_Serengeti_National_Park,_Tanzania.jpg
   Author: Daniel Rosengren
+
+# --- Geografie Block 2: Antarktika (neu geladene Bilder) ---
+antarktika-transantarktisches-gebirge.jpg
+  File: Transantarctic Mountains January 2021 01.jpg | CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Transantarctic_Mountains_January_2021_01.jpg
+  Author: John Hardin
+antarktika-glossopteris.jpg
+  File: Glossopteris sp 67.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Glossopteris_sp_67.jpg
+  Author: Ghedoghedo
+antarktika-schelfeiskante.jpg
+  File: Edge of Getz Ice Shelf (30724532702).jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Edge_of_Getz_Ice_Shelf_(30724532702).jpg
+  Credit: NASA ICE
+antarktika-tafeleisberg.jpg
+  File: 00 0444 Table iceberg, Antarctica.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:00_0444_Table_iceberg,_Antarctica.jpg
+  Author: W. Bulach
+antarktika-neumayer-iii.jpg
+  File: Neumayer Station Antarctica 2009-12 2.jpg | CC BY-SA 3.0 de
+  https://commons.wikimedia.org/wiki/File:Neumayer_Station_Antarctica_2009-12_2.jpg
+  Author: Felix Riess
+antarktika-gebietsansprueche.png
+  File: Antarctic Claims.PNG | CC0
+  https://commons.wikimedia.org/wiki/File:Antarctic_Claims.PNG
+  Author: Phoenix500 (en.wikipedia)
+antarktika-icecube.jpg
+  File: IceCube Neutrino Observatory in 2023 01.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:IceCube_Neutrino_Observatory_in_2023_01.jpg
+  Author: Christopher Michel
+antarktika-eisbohrkern.jpg
+  File: Ice core extracted at Talos Dome showing an ash layer corresponding to the Toba eruption.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Ice_core_extracted_at_Talos_Dome_showing_an_ash_layer_corresponding_to_the_Toba_eruption.jpg
+  Author: Dargaud
+antarktika-thwaites.jpg
+  File: Thwaites Glacier.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Thwaites_Glacier.jpg
+  Credit: NASA
+antarktika-ozonloch.jpg
+  File: Ozone Hole Over Antarctica Reaches Annual Maximum (24270792702).jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Ozone_Hole_Over_Antarctica_Reaches_Annual_Maximum_(24270792702).jpg
+  Credit: NOAASatellites
+antarktika-kreuzfahrtschiff.jpg
+  File: Cruise ship Le Lyrial off Anvers Island, Antarctica V-P.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Cruise_ship_Le_Lyrial_off_Anvers_Island,_Antarctica_V-P.jpg
+  Author: Virtual-Pano
+wahrzeichen/antarktika-trockentaeler.jpg
+  File: A Section of the McMurdo Dry Valleys Seen by Secretary Kerry While he Conducted a Helicopter Tour in Antarctica (30877663066).jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:A_Section_of_the_McMurdo_Dry_Valleys_Seen_by_Secretary_Kerry_While_he_Conducted_a_Helicopter_Tour_in_Antarctica_(30877663066).jpg
+  Credit: U.S. Department of State
+wahrzeichen/antarktika-vinson.jpg
+  File: Mount Vinson from NW at Vinson Plateau by Christian Stangl (flickr).jpg | CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Mount_Vinson_from_NW_at_Vinson_Plateau_by_Christian_Stangl_(flickr).jpg
+  Author: Christian Stangl
+wahrzeichen/antarktika-wostoksee.jpg
+  File: Lake Vostok drill 2011.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Lake_Vostok_drill_2011.jpg
+  Author: Nicolle Rager-Fuller / NSF
+wahrzeichen/antarktika-blood-falls.jpg
+  File: Blood Falls by Peter Rejcek.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Blood_Falls_by_Peter_Rejcek.jpg
+  Credit: National Science Foundation / Peter Rejcek
