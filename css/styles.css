@@ -3772,3 +3772,311 @@ body.theme-wk1 .chapter-pager a:hover {
 @media (max-width: 520px) {
   .wk1-year-strip { grid-template-columns: 1fr; }
 }
+
+/* ==========================================================================
+   Kapitel 8: Der Zweite Weltkrieg (Kontrastreiches Basalt/Stahlgrau/Karmesin-Dokumentations-Theme)
+   ========================================================================== */
+.card-wk2 {
+  border-top: 3px solid #b32632;
+  background: linear-gradient(155deg, rgba(35, 39, 46, 0.20), rgba(179, 38, 50, 0.12));
+}
+
+body.theme-wk2 {
+  position: relative;
+  background: #101216;
+  color: #e4e6ea;
+}
+
+body.theme-wk2::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(14, 16, 20, 0.89) 0%, rgba(18, 20, 25, 0.93) 55%, rgba(13, 14, 18, 0.96) 100%),
+    url("../images/zweiter-weltkrieg/jalta-hero.jpg") center / cover no-repeat;
+  filter: grayscale(60%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+body.theme-wk2 .topbar {
+  background: rgba(14, 16, 20, 0.96);
+  border-bottom: 2px solid #a82430;
+}
+
+body.theme-wk2 .footer {
+  color: #9ea4b0;
+  border-top-color: rgba(168, 36, 48, 0.30);
+}
+
+.wk2-chronicle-header {
+  background: linear-gradient(180deg, rgba(24, 27, 33, 0.96) 0%, rgba(18, 20, 25, 0.98) 100%);
+  border: 1px solid rgba(176, 184, 198, 0.22);
+  border-left: 5px solid #b32632;
+  border-radius: 10px;
+  padding: 2rem 2.2rem 1.85rem;
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.56);
+  margin-bottom: 1.5rem;
+}
+
+.wk2-tag {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e4a95a;
+  margin-bottom: 0.55rem;
+}
+
+.wk2-chronicle-header h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+  line-height: 1.18;
+  color: #f4f6f9;
+}
+
+.wk2-chronicle-header p {
+  margin: 0 0 0.8rem;
+  font-size: 1.02rem;
+  line-height: 1.68;
+  color: #cfd4dd;
+  max-width: 74ch;
+}
+
+.wk2-chronicle-header p:last-child { margin-bottom: 0; }
+
+.wk2-phase-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin: 1.3rem 0 1.8rem;
+}
+
+.wk2-phase {
+  background: rgba(24, 27, 33, 0.94);
+  border: 1px solid rgba(176, 184, 198, 0.20);
+  border-top: 3px solid #b32632;
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+}
+
+.wk2-phase:nth-child(even) { border-top-color: #d4a259; }
+
+.wk2-phase-years {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #e4a95a;
+  margin-bottom: 0.22rem;
+}
+
+.wk2-phase-name {
+  display: block;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #f1f3f7;
+  margin-bottom: 0.2rem;
+}
+
+.wk2-phase-text {
+  display: block;
+  font-size: 0.82rem;
+  line-height: 1.44;
+  color: #b4bac6;
+}
+
+.wk2-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.wk2-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+  text-decoration: none;
+  background: linear-gradient(180deg, rgba(28, 31, 38, 0.96) 0%, rgba(20, 22, 27, 0.98) 100%);
+  border: 1px solid rgba(176, 184, 198, 0.20);
+  border-left: 4px solid #6b7382;
+  border-radius: 10px;
+  padding: 1.25rem 1.35rem;
+  color: #e4e7ec;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.wk2-card:hover {
+  transform: translateY(-3px);
+  border-left-color: #b32632;
+  border-color: rgba(212, 162, 89, 0.48);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.56);
+}
+
+.wk2-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.wk2-card-idx {
+  color: #f4f6f9;
+  background: rgba(179, 38, 50, 0.78);
+  padding: 0.16rem 0.52rem;
+  border-radius: 4px;
+}
+
+.wk2-card-years { color: #d4a259; }
+
+.wk2-card h2 {
+  margin: 0.2rem 0 0;
+  font-size: 1.15rem;
+  line-height: 1.32;
+  color: #f4f6f9;
+}
+
+.wk2-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.56;
+  color: #c1c6d0;
+}
+
+.wk2-card-more {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-size: 0.87rem;
+  font-weight: 700;
+  color: #e4a95a;
+}
+
+body.theme-wk2 .breadcrumb { color: #adb3bf; }
+body.theme-wk2 .breadcrumb a { color: #e4a95a; }
+
+body.theme-wk2 .article-shell {
+  background: linear-gradient(180deg, rgba(24, 27, 33, 0.97) 0%, rgba(18, 20, 25, 0.98) 100%);
+  border: 1px solid rgba(176, 184, 198, 0.22);
+  border-left: 5px solid #b32632;
+  border-radius: 10px;
+  padding: 1.85rem 2.2rem 2.2rem;
+  box-shadow: 0 22px 56px rgba(0, 0, 0, 0.58);
+  color: #e2e5ea;
+}
+
+body.theme-wk2 .article-shell h1 { color: #f5f7fa; margin-top: 0.2rem; }
+body.theme-wk2 .article-lead { color: #c7ccd6; font-size: 1.04rem; line-height: 1.66; }
+
+.wk2-meta-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  background: rgba(15, 17, 21, 0.92);
+  border: 1px solid rgba(176, 184, 198, 0.20);
+  border-top: 3px solid #d4a259;
+  border-radius: 8px;
+  padding: 0.9rem 1.05rem;
+  margin: 1.2rem 0 1.5rem;
+}
+
+.wk2-meta-item strong {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #e4a95a;
+  margin-bottom: 0.22rem;
+}
+
+.wk2-meta-item span { font-size: 0.9rem; color: #d8dce4; line-height: 1.42; }
+
+body.theme-wk2 .article-body h2 {
+  color: #f3f5f8;
+  border-bottom: 1px solid rgba(179, 38, 50, 0.48);
+  padding-bottom: 0.35rem;
+  margin-top: 2.1rem;
+}
+
+body.theme-wk2 .article-body h3 { color: #e4a95a; margin-top: 1.45rem; }
+body.theme-wk2 .article-body p,
+body.theme-wk2 .article-body li { color: #d3d7e0; line-height: 1.74; }
+body.theme-wk2 .article-body strong { color: #f6f7fa; }
+body.theme-wk2 .article-body a { color: #e8b36b; }
+
+body.theme-wk2 .article-body blockquote {
+  border-left: 3px solid #b32632;
+  background: rgba(179, 38, 50, 0.12);
+  padding: 0.85rem 1.15rem;
+  border-radius: 0 8px 8px 0;
+  color: #e8ebf0;
+  margin: 1.3rem 0;
+}
+
+.wk2-table-wrap {
+  overflow-x: auto;
+  margin: 1.4rem 0;
+  border-radius: 8px;
+  border: 1px solid rgba(176, 184, 198, 0.24);
+}
+
+.wk2-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(16, 18, 22, 0.94);
+  font-size: 0.92rem;
+}
+
+.wk2-table th {
+  background: rgba(42, 47, 56, 0.92);
+  color: #f4e6cf;
+  text-align: left;
+  padding: 0.72rem 0.9rem;
+  border-bottom: 2px solid #b32632;
+}
+
+.wk2-table td {
+  padding: 0.68rem 0.9rem;
+  border-bottom: 1px solid rgba(176, 184, 198, 0.14);
+  color: #d2d6df;
+  vertical-align: top;
+  line-height: 1.54;
+}
+
+.wk2-table tr:nth-child(even) td { background: rgba(29, 33, 40, 0.58); }
+.wk2-table tr:last-child td { border-bottom: none; }
+
+body.theme-wk2 .figure {
+  background: rgba(14, 16, 20, 0.90);
+  border: 1px solid rgba(176, 184, 198, 0.22);
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin: 1.65rem 0;
+}
+
+body.theme-wk2 .figure figcaption { color: #b7bdc9; font-size: 0.88rem; margin-top: 0.55rem; line-height: 1.48; }
+
+body.theme-wk2 .chapter-pager a {
+  background: rgba(24, 27, 33, 0.95);
+  border-color: rgba(176, 184, 198, 0.26);
+  color: #eaedf2;
+}
+
+body.theme-wk2 .chapter-pager a:hover {
+  border-color: #d4a259;
+  background: rgba(179, 38, 50, 0.24);
+}
+
+@media (max-width: 900px) {
+  .wk2-phase-bar { grid-template-columns: repeat(2, 1fr); }
+  .wk2-grid { grid-template-columns: 1fr; }
+  .wk2-meta-strip { grid-template-columns: 1fr; }
+  body.theme-wk2 .article-shell { padding: 1.35rem 1.15rem 1.65rem; }
+  .wk2-chronicle-header { padding: 1.4rem 1.25rem; }
+}
+@media (max-width: 520px) { .wk2-phase-bar { grid-template-columns: 1fr; } }
