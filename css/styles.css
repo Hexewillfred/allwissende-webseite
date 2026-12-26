@@ -6387,3 +6387,42 @@ body[class*="theme-geo-"] .chapter-pager a:hover {
   .geo-photo-card { min-height: 250px; }
   .geo-landmark-media { height: 260px; }
 }
+
+/* --- Asien-Ausbau (2026-12-26): Kapitel-Pager-Layout & Hero-Bildunterschrift im Geo-Theme --- */
+body[class*="theme-geo-"] .chapter-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--geo-border);
+}
+body[class*="theme-geo-"] .chapter-pager a {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--geo-border);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+body[class*="theme-geo-"] .article-hero {
+  border-color: var(--geo-border);
+  background: color-mix(in srgb, var(--geo-bg) 92%, transparent);
+}
+body[class*="theme-geo-"] .article-hero figcaption {
+  padding: 0.75rem 1.05rem;
+  background: color-mix(in srgb, var(--geo-surface) 94%, transparent);
+  color: var(--geo-muted);
+  font-size: 0.88rem;
+  line-height: 1.48;
+}
+body[class*="theme-geo-"] .sources { border-top-color: var(--geo-border); }
+body[class*="theme-geo-"] .sources h2 { color: var(--geo-heading); }
+body[class*="theme-geo-"] .sources li { color: var(--geo-muted); }
+body[class*="theme-geo-"] .sources a { color: var(--geo-accent); }
+/* 8er-Kontinent-Faktenband: 4 × 2 statt 6 + 2 */
+.geo-fact-bar.geo-fact-bar--8 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) { .geo-fact-bar.geo-fact-bar--8 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Asien: Querformat-Heroes vollständig zeigen (kein Beschnitt durch max-height/cover) */
+body.theme-geo-asien .article-hero img { max-height: none; height: auto; object-fit: contain; }

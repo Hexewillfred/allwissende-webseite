@@ -427,6 +427,83 @@ afrika-kilimandscharo.jpg
   Author: Sergey Pesterev (2012) – Nachweis am 2026-12-26 per Bildabgleich mit Wikimedia Commons ergänzt.
   Hub-Karte: Afrika.
 
+# Geografie Block 1 – Asien (added 2026-12-26)
+
+wahrzeichen/asien-burj-khalifa.jpg  [ERSETZT am 2026-12-26]
+  Hinweis: Die bisherige Datei (File: Dubai Burj Khalifa.jpg, Bahaa aldien) zeigte nicht den Burj Khalifa,
+  sondern eine nächtliche Skyline mit Brücke über einem Fluss. Ersetzt durch ein geprüftes Bild des Burj Khalifa
+  (Querformat 1920×1280, Turm samt Spitze vollständig sichtbar; in der Steckbrief-Karte unbeschnitten mit object-fit: contain).
+  File: Burj Khalifa (16260269606).jpg | CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(16260269606).jpg
+  Author: Laika ac
+
+wahrzeichen/asien-mount-everest.jpg
+  File: Everest, Nuptse, Khumbu Glacier, Nepal, Himalayas.jpg | CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Everest,_Nuptse,_Khumbu_Glacier,_Nepal,_Himalayas.jpg
+  Author: Vyacheslav Argenberg
+  Kapitel 5, Steckbrief Mount Everest. Local copy: 1920×1356.
+
+wahrzeichen/asien-baikalsee.jpg
+  File: Olkhon Island, Panoramic view, Lake Baikal, Russia.jpg | CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Olkhon_Island,_Panoramic_view,_Lake_Baikal,_Russia.jpg
+  Author: Vyacheslav Argenberg
+  Kapitel 5, Steckbrief Baikalsee. Local copy: 1920×1110.
+
+asien-baikal-kap-burchan.jpg
+  File: Baikal, Cape Burhan, Olkhon Island, Lake Baikal, Russia.jpg | CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Baikal,_Cape_Burhan,_Olkhon_Island,_Lake_Baikal,_Russia.jpg
+  Author: Vyacheslav Argenberg
+  Kapitel 1, Abschnitt Baikalsee. Local copy: 1920×1276.
+
+asien-krakatau.jpg
+  File: Gunung Anak Krakatau 081384368727 WCAI.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Gunung_Anak_Krakatau_081384368727_WCAI.jpg
+  Author: Dwi Pambudo
+  Kapitel 1, Abschnitt Pazifischer Feuerring. Local copy: 1920×1188.
+
+asien-taiga.jpg
+  File: Ergaki, Taiga in Siberia, Coniferous forest, Sayan Mountains, Siberia, Russia.jpg | CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Ergaki,_Taiga_in_Siberia,_Coniferous_forest,_Sayan_Mountains,_Siberia,_Russia.jpg
+  Author: Vyacheslav Argenberg
+  Kapitel 2, Abschnitt Sibirien. Local copy: 1920×1280.
+
+asien-borneo-regenwald.jpg
+  File: Borneo rainforest.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Borneo_rainforest.jpg
+  Author: Dukeabruzzi
+  Kapitel 2, Abschnitt Tropen. Local copy: 1920×1403.
+
+asien-shanghai.jpg
+  File: Pudong Shanghai November 2017.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017.jpg
+  Author: King of Hearts
+  Kapitel 3, Megastädte. Local copy: 1920×1152.
+
+asien-steppe-kasachstan.jpg
+  File: Kazakhstan steppe Almaty Province (1) horses.jpg | CC BY 3.0 pl
+  https://commons.wikimedia.org/wiki/File:Kazakhstan_steppe_Almaty_Province_(1)_horses.jpg
+  Author: Radosław Botev
+  Kapitel 3, Zentralasien. Local copy: 1920×1440.
+
+asien-varanasi.jpg
+  File: Scindia Ghat in morning, Varanasi, Uttar Pradesh, India (2012).jpg | CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Scindia_Ghat_in_morning,_Varanasi,_Uttar_Pradesh,_India_(2012).jpg
+  Author: travelwayoflife
+  Kapitel 4, Weltreligionen. Local copy: 1920×1280.
+
+asien-singapur-hafen.jpg
+  File: Port of Singapore.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Port_of_Singapore.jpg
+  Author: Aaaatu
+  Kapitel 4, Wirtschaft. Local copy: 1920×1280.
+
+wahrzeichen/asien-fuji.jpg  [ERSETZT am 2026-12-26]
+  Hinweis: Die bisherige Datei (File: Mount Fuji from Hotel Mt Fuji 2006-11-02.jpg) zeigte nicht den Fuji,
+  sondern ein Flugzeug vor verschneitem Berg. Ersetzt durch ein geprüftes Bild des Fuji (Querformat 1920×1280).
+  File: Mount Fuji at sunset, March 2025.jpg | CC0
+  https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg
+  Author: Romain Guy from San Francisco, USA
+
 # Geografie Block 1 – Europa (added 2026-12-26)
 
 europa-satellit.jpg
