@@ -426,3 +426,71 @@ afrika-kilimandscharo.jpg
   https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg
   Author: Sergey Pesterev (2012) – Nachweis am 2026-12-26 per Bildabgleich mit Wikimedia Commons ergänzt.
   Hub-Karte: Afrika.
+
+# Geografie Block 1 – Europa (added 2026-12-26)
+
+europa-satellit.jpg
+  File: Europe topic image Satellite image.jpg | Public domain
+  https://commons.wikimedia.org/wiki/File:Europe_topic_image_Satellite_image.jpg
+  Author: NASA/Goddard Space Flight Center; derivative work by User:Pbsouthwood
+  Kapitel 1, Headerbild. Local copy: 1920×1280.
+
+europa-thingvellir.jpg
+  File: Þingvellir National Park, Iceland, 20230502 1019 4151.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:%C3%9Eingvellir_National_Park,_Iceland,_20230502_1019_4151.jpg
+  Author: Jakub Hałun
+  Kapitel 1, Abschnitt „Der geologische Aufbau Europas“. Local copy: 1920×1282.
+
+europa-aetna.jpg
+  File: Amenta Giuseppe-052586-Etna Eruption 15-2021.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Amenta_Giuseppe-052586-Etna_Eruption_15-2021.jpg
+  Author: Giuseppe.amenta
+  Kapitel 1, Abschnitt „Vulkanismus und Erdbeben“. Local copy: 1920×1280.
+
+europa-lofoten.jpg
+  File: Cirrus front over Austnesfjorden, Austvågøya, Lofoten, Norway, 2015 April.jpg | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Cirrus_front_over_Austnesfjorden,_Austv%C3%A5g%C3%B8ya,_Lofoten,_Norway,_2015_April.jpg
+  Author: Ximonic (Simo Räsänen)
+  Kapitel 2, Abschnitt „Biome und Vegetationszonen“. Local copy: 1920×1039.
+
+europa-dubrovnik.jpg
+  File: Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 04.JPG | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_04.JPG
+  Author: Diego Delso
+  Kapitel 3, Headerbild. Local copy: 1920×1045.
+
+europa-stockholm.jpg
+  File: Panorama of Stockholm - August 2020.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Panorama_of_Stockholm_-_August_2020.jpg
+  Author: Martin Falbisoner
+  Kapitel 3, Abschnitt „Nordeuropa“. Local copy: 1920×995.
+
+europa-krakau-markt.jpg
+  File: Main Square, Rynek Główny, Kraków (50556891387).jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Main_Square,_Rynek_G%C5%82%C3%B3wny,_Krak%C3%B3w_(50556891387).jpg
+  Author: Andrew Milligan sumo
+  Kapitel 4, Headerbild. Local copy: 1920×1280.
+
+europa-rotterdam.jpg
+  File: Haven van Rotterdam 01.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Haven_van_Rotterdam_01.jpg
+  Author: FrDr
+  Kapitel 4, Abschnitt „Industrie“. Local copy: 1920×1280.
+
+europa-plitvicer-seen.jpg
+  File: Plitvice Lakes1.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Plitvice_Lakes1.jpg
+  Author: Tesla Delacroix
+  Kapitel 5, Headerbild (Querformat, keines der 10 Steckbrief-Motive). Local copy: 1920×1280.
+
+wahrzeichen/europa-matterhorn.jpg
+  File: 043 Matterhorn reflecting in Stellisee at sunset Photo by Giles Laurent.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:043_Matterhorn_reflecting_in_Stellisee_at_sunset_Photo_by_Giles_Laurent.jpg
+  Author: Giles Laurent
+  Kapitel 5, Steckbrief Matterhorn (Querformat, Gipfel vollständig). Local copy: 1920×1280.
+
+wahrzeichen/europa-geirangerfjord.jpg
+  File: "Einer der bekanntesten Fjorde Norwegens". 08.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:%22Einer_der_bekanntesten_Fjorde_Norwegens%22._08.jpg
+  Author: Holger Uwe Schmitt
+  Kapitel 5, Steckbrief Geirangerfjord; außerdem Kapitel 1, Abschnitt „Die Prägung durch die Eiszeiten“. Local copy: 1920×1052.
