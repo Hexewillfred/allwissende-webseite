@@ -1250,3 +1250,87 @@ nordamerika-taiga.jpg (Kapitel 2, Biom-Steckbriefe), nordamerika-denali.jpg (Hea
 gebirge-julische-alpen.jpg (Kapitel 3), meere-mangroven.jpg, meere-kelpwald.jpg und meere-schwarzer-raucher.jpg
 (Kapitel 3, marine Biome), suedamerika-pantanal.jpg (Header Kapitel 4), suedamerika-roraima.jpg, klima-meereis.jpg,
 australien-barrier-reef.jpg und afrika-okavango.jpg (Kapitel 4). Nachweise siehe oben in dieser Datei.
+
+=== Querschnitt Q5: Wüsten & Extremräume ===
+
+wuesten-rub-al-chali.jpg
+  File: Ar-Rub' Al-Khali (Oman) kz01.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Ar-Rub%27_Al-Khali_(Oman)_kz01.jpg
+  Author: Krzysztof Ziarnek, Kenraiz
+  Kapitel 2, Steckbrief 3 „Die Arabische Wüste und der Rub al-Chali“ (Dünen im Oman, Querformat). Local copy: 1920×1440.
+
+wuesten-lut.jpg
+  File: 2020-01-01 Iran, Kerman, Dasht-e Lut DSC 9214 DxO.jpg | CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:2020-01-01_Iran,_Kerman,_Dasht-e_Lut_DSC_9214_DxO.jpg
+  Author: Lrkrol
+  Kapitel 3, Abschnitt „Die Lut-Wüste“ (Querformat). Local copy: 1920×1275.
+
+wuesten-totes-meer.jpg
+  File: Dead Sea from Jordan.JPG | CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Dead_Sea_from_Jordan.JPG
+  Author: Faris El-Gwely
+  Kapitel 3, Abschnitt „Das Tote Meer“ (Querformat). Local copy: 1920×1041.
+
+wuesten-oimjakon.jpg
+  File: Oymyakon forests.jpg | CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Oymyakon_forests.jpg
+  Author: Maarten Takens
+  Kapitel 3, Abschnitt „Oimjakon und Werchojansk“ (Winterlandschaft, Querformat). Local copy: 1500×1000.
+
+wuesten-groenland-eisschild.jpg
+  File: Greenland-ice sheet hg.jpg | CC BY-SA 2.5
+  https://commons.wikimedia.org/wiki/File:Greenland-ice_sheet_hg.jpg
+  Author: Hannes Grobe
+  Kapitel 3, Abschnitt „Der grönländische Eisschild“ (Luftbild, Querformat). Local copy: 1920×1307.
+
+wuesten-dromedar.jpg
+  File: Dromedary in Thar desert.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Dromedary_in_Thar_desert.jpg
+  Author: Clément Bardot
+  Kapitel 4, Abschnitt „Tiere: Nebeltrinker, Kamel, Fennek und Kängururatte“ (Querformat). Local copy: 1920×1183.
+
+wuesten-fennek.jpg
+  File: Fennec FOX - Valley of the Whales - Wadi al Hitan 2.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Fennec_FOX_-_Valley_of_the_Whales_-_Wadi_al_Hitan_2.jpg
+  Author: Khaled Mokhtar
+  Kapitel 4, Abschnitt „Tiere: Nebeltrinker, Kamel, Fennek und Kängururatte“ (Querformat). Local copy: 1920×1280.
+
+Vorhandene Bilder, die auf den Q5-Seiten verwendet werden: afrika-sahara.jpg (Deckblatt-Hero), afrika-namib-sossusvlei.jpg und
+asien-gobi.jpg (Deckblatt-Überblick; Namib auch Kapitel 1 und 2, Gobi auch Kapitel 2), klima-wueste.jpg (Header Kapitel 1),
+australien-simpson-wueste.jpg (Header Kapitel 2), afrika-danakil-dallol.jpg (Header Kapitel 3), nordamerika-sonora.jpg (Header Kapitel 4
+und Steckbrief 8), klima-zirkulation.jpg, suedamerika-atacama.jpg und wahrzeichen/antarktika-trockentaeler.jpg (Kapitel 1),
+wahrzeichen/antarktika-amundsen-scott.jpg und australien-uluru.jpg (Kapitel 2), klima-death-valley.jpg,
+klima-vostok.jpg, wahrzeichen/antarktika-blood-falls.jpg, wahrzeichen/asien-mount-everest.jpg, asien-himalaya.jpg,
+suedamerika-titicacasee.jpg, wahrzeichen/suedamerika-salar-uyuni.jpg und suedamerika-lithium-atacama.jpg (Kapitel 3; Lithium-Becken auch
+Kapitel 4), wahrzeichen/afrika-timbuktu-djinger-ber.jpg, afrika-markt-tamale.jpg, suedamerika-patagonien-steppe.jpg und
+asien-steppe-kasachstan.jpg (Kapitel 4). Nachweise siehe oben in dieser Datei.
+
+=== Querschnitt Q2: Gebirge & Plattentektonik ===
+
+gebirge-appalachen.jpg
+  File: Naked Creek Overlook looking west Shenandoah National Park VA 2022-06-19 10-00-20.jpg | CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Naked_Creek_Overlook_looking_west_Shenandoah_National_Park_VA_2022-06-19_10-00-20.jpg
+  Author: G. Edward Johnson
+  Kapitel 2, Steckbrief 6 „Appalachen“ (Blue Ridge Mountains, Querformat). Local copy: 1920×1280.
+
+gebirge-erdschalen.jpg
+  File: Earth Layers diagram.jpg | CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Earth_Layers_diagram.jpg
+  Author: Brightyellowjeans
+  Kapitel 1, Abschnitt „Der Schalenbau der Erde“ (Schema, englische Beschriftung, Querformat). Local copy: 1920×1194.
+
+gebirge-seismogramm.jpg
+  File: Tōhoku Seismogram - Flickr - Joe Parks.jpg | CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:T%C5%8Dhoku_Seismogram_-_Flickr_-_Joe_Parks.jpg
+  Author: Joe Parks from Berkeley, CA
+  Kapitel 3, Abschnitt „Seismische Wellen“ (Seismogramm des Tōhoku-Erdbebens 2011, Querformat). Local copy: 1920×1205.
+
+Vorhandene Bilder, die auf den Q2-Seiten verwendet werden: gebirge-julische-alpen.jpg (Deckblatt-Hero), tektonik-platten.jpg
+(Deckblatt-Überblick und Kapitel 1), asien-himalaya.jpg (Deckblatt-Überblick), europa-thingvellir.jpg (Header Kapitel 1, Kapitel 3 und 4),
+tektonik-atlantik.jpg (Kapitel 1 und 2, Hochformat), nordamerika-carrizo-plain-satellit.jpg (Kapitel 1), europa-alpen.jpg (Header Kapitel 2),
+tektonik-himalaya.jpg (Kapitel 2, Hochformat), klima-gletscher.jpg (Kapitel 2 und 4), wahrzeichen/asien-mount-everest.jpg,
+suedamerika-anden.jpg, nordamerika-rockies.jpg, wahrzeichen/europa-matterhorn.jpg, wahrzeichen/afrika-kilimandscharo.jpg und
+wahrzeichen/europa-geirangerfjord.jpg (Kapitel 2), europa-aetna.jpg (Header Kapitel 3), wahrzeichen/asien-fuji.jpg,
+wahrzeichen/nordamerika-yellowstone.jpg, wahrzeichen/antarktika-erebus.jpg, tektonik-vulkan.jpg (Hochformat) und
+asien-krakatau.jpg (Kapitel 3), nordamerika-rockies.jpg (Header Kapitel 4), suedamerika-lithium-atacama.jpg,
+wahrzeichen/suedamerika-salar-uyuni.jpg und nordamerika-denali.jpg (Kapitel 4). Nachweise siehe oben in dieser Datei.
