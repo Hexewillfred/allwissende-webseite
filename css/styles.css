@@ -6013,6 +6013,9 @@ a.geo-photo-card:hover::before { transform: scale(1.05); }
 .geo-card-wuesten { --geo-card-accent: #e8c078; --geo-card-img: url("../images/geografie/klima-wueste.jpg"); --geo-card-pos: center 55%; }
 .geo-card-biome { --geo-card-accent: #9ad86a; --geo-card-img: url("../images/geografie/biome-amazonas-regenwald.jpg"); }
 .geo-card-megastaedte { --geo-card-accent: #f5b451; --geo-card-img: url("../images/geografie/asien-shanghai.jpg"); --geo-card-pos: center 50%; }
+.geo-card-naturkatastrophen { --geo-card-accent: #e8a93a; --geo-card-img: url("../images/geografie/katastrophen-katrina-satellit.jpg"); --geo-card-pos: center 15%; }
+.geo-card-welthandel { --geo-card-accent: #d0844f; --geo-card-img: url("../images/geografie/welthandel-containerterminal-hamburg.jpg"); --geo-card-pos: center 50%; }
+.geo-card-inseln { --geo-card-accent: #3fd1c5; --geo-card-img: url("../images/geografie/inseln-malediven-atolle.jpg"); --geo-card-pos: center 50%; }
 
 /* Themen-Headerbilder: --geo-header-img immer HIER im Stylesheet setzen (Pfade relativ zu css/),
    nicht per style-Attribut im HTML – dort würden relative Pfade nicht auf css/ bezogen. */
