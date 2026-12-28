@@ -5819,6 +5819,10 @@ body.theme-geo-inseln-archipele {
   gap: 0.7rem;
   margin: 0 0 2.2rem;
 }
+/* Faktenband der Kontinent- und Themen-Deckblätter (2026-12-28): höchstens 4 Kacheln pro Reihe am Desktop.
+   Das 6er-Erd-Faktenband .geo-earth-bar auf geografie.html bleibt bewusst 6-spaltig. */
+.geo-fact-bar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
 
 .geo-earth-item,
 .geo-fact {
