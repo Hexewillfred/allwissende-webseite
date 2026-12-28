@@ -4,9 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Geschichte · Allwissende Webseite</title>
-  <link rel="stylesheet" href="css/styles.css?v=search1" />
+  <meta name="description" content="Geschichts-Hub der Allwissenden Webseite: 13 Themenwelten von der Antike bis zur Gegenwart, geordnet nach vier Epochen-Bereichen, mit interaktiver Weltgeschichts-Zeitleiste und Epochen-Filter." />
+  <link rel="stylesheet" href="css/styles.css?v=hist1" />
 </head>
-<body>
+<body class="theme-geschichte-hub">
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
@@ -24,95 +25,297 @@
   </header>
 
   <main>
-    <header class="page-header">
-      <h1>Geschichte</h1>
-      <p>Vergangenheit verständlich: Epochen, Wendepunkte und Hintergründe.</p>
+    <nav class="breadcrumb" aria-label="Pfad">
+      <a href="index.html">Start</a> › <span>Geschichte</span>
+    </nav>
+
+    <header class="hist-header">
+      <span class="hist-tag">Weltgeschichte · 13 Themenwelten · 4 Epochen-Bereiche</span>
+      <h1>Geschichte: Von der Antike bis zur Gegenwart</h1>
+      <p>Die <strong>Geschichte</strong> erzählt, wie Menschen über Jahrtausende Gesellschaften, Reiche und Ideen geformt haben: von den frühen Hochkulturen am Nil und in der Ägäis über das Römische Reich, das europäische Mittelalter, Renaissance und Entdeckungsfahrten bis zu Revolutionen, Weltkriegen und dem Kalten Krieg.</p>
+      <p>Dieser Bereich führt durch <strong>13 Themenwelten</strong> mit zusammen <strong>84 Kapiteln</strong>. Die interaktive Zeitleiste zeigt, wann die Themen spielen; die Epochen-Filter ordnen sie in vier Bereiche, darunter zwei Längsschnitte durch die Geschichte Japans und der Piraterie.</p>
     </header>
 
-    <section class="cards" aria-label="Unterthemen Geschichte" style="margin-top: 0; margin-bottom: 1.5rem;">
-      <a class="card card-piraterie" href="piraterie.html">
-        <div class="card-icon" aria-hidden="true">🏴‍☠️</div>
-        <h2>Piraterie</h2>
-        <p>Seeräuberei: Timeline plus eigene Artikelseiten (zuerst Antike).</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-japan" href="japan.html">
-        <div class="card-icon" aria-hidden="true">🏯</div>
-        <h2>Japan</h2>
-        <p>Japanische Geschichte: chronologische Timeline mit Artikeln zu den großen Epochen.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-industrie" href="industrielle-revolution.html">
-        <div class="card-icon" aria-hidden="true">⚙️</div>
-        <h2>Industrielle Revolution</h2>
-        <p>Technik, Arbeit und Gesellschaft im Wandel von ca. 1760 bis 1914.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-rom" href="roemisches-reich.html">
-        <div class="card-icon" aria-hidden="true">🏛️</div>
-        <h2>Römisches Reich</h2>
-        <p>Königszeit, Republik, Kaiserzeit und Spätantike im chronologischen Überblick.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-aegypten" href="altes-aegypten.html">
-        <div class="card-icon" aria-hidden="true">🏺</div>
-        <h2>Altes Ägypten</h2>
-        <p>Drei Jahrtausende am Nil: Pharaonen, Pyramiden, Religion, Gesellschaft und Spätzeit.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-griechenland" href="antikes-griechenland.html">
-        <div class="card-icon" aria-hidden="true">🦉</div>
-        <h2>Antikes Griechenland</h2>
-        <p>Polis, Demokratie, Sparta, Perserkriege, Klassik, Peloponnesischer Krieg und Hellenismus.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-mittelalter" href="mittelalter.html">
-        <h2>Mittelalter in Europa</h2>
-        <p>Frankenreich, Feudalismus, Investiturstreit, Kreuzzüge, Hanse, Gotik, Schwarzer Tod und Weg in die Neuzeit.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-renaissance" href="renaissance-reformation.html">
-        <h2>Renaissance &amp; Reformation</h2>
-        <p>Humanismus, Florenz, Universalgenies, Buchdruck, Martin Luther, Gegenreformation und Dreißigjähriger Krieg.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-entdeckungen" href="zeitalter-der-entdeckungen.html">
-        <h2>Zeitalter der Entdeckungen</h2>
-        <p>Portugals Seeweg nach Indien, Kolumbus, Weltumsegelung, Konquista, Kolonialreiche, Columbian Exchange und Dreieckshandel.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-revolution" href="franzoesische-revolution-napoleon.html">
-        <h2>Französische Revolution &amp; Napoleon</h2>
-        <p>Sturm auf die Bastille, Menschenrechte, Republik und Terror, Napoleon, Code Civil, Waterloo und Wiener Kongress.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-wk1" href="erster-weltkrieg.html">
-        <h2>Der Erste Weltkrieg</h2>
-        <p>Julikrise 1914, Westfront und Verdun, globale Fronten, Seekrieg und Heimatfront, Wendejahr 1917, 1918 und Versailles.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-wk2" href="zweiter-weltkrieg.html">
-        <h2>Der Zweite Weltkrieg</h2>
-        <p>NS-Expansion 1939, Blitzkriege, Ostfront und Stalingrad, Holocaust (Shoah), Pazifikkrieg, Widerstand, D-Day und Nürnberg.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
-      <a class="card card-kk" href="kalter-krieg.html">
-        <h2>Der Kalte Krieg</h2>
-        <p>Blockbildung und Berlin, Wettrüsten und Kubakrise, Stellvertreterkriege, Dekolonisierung, Ostpolitik, Mauerfall 1989 und Ende der UdSSR.</p>
-        <span class="more">Zum Deckblatt →</span>
-      </a>
+    <section class="hist-fact-bar" aria-label="Geschichte in Zahlen">
+      <div class="hist-fact">
+        <span class="hist-fact-label">Themenwelten</span>
+        <span class="hist-fact-value">13</span>
+        <span class="hist-fact-note">jeweils mit eigenem Deckblatt</span>
+      </div>
+      <div class="hist-fact">
+        <span class="hist-fact-label">Zeitspanne</span>
+        <span class="hist-fact-value">Frühzeit bis heute</span>
+        <span class="hist-fact-note">Ägypten ab ca. 4000 v. Chr., Kalter Krieg bis 1991</span>
+      </div>
+      <div class="hist-fact">
+        <span class="hist-fact-label">Epochen-Bereiche</span>
+        <span class="hist-fact-value">4</span>
+        <span class="hist-fact-note">Antike, Mittelalter &amp; Frühe Neuzeit, Moderne, Längsschnitte</span>
+      </div>
+      <div class="hist-fact">
+        <span class="hist-fact-label">Kapitel</span>
+        <span class="hist-fact-value">84</span>
+        <span class="hist-fact-note">zusammen 97 Seiten inklusive Deckblätter</span>
+      </div>
     </section>
 
-    <article class="content-panel">
-      <div class="placeholder">
-        <p>Weitere Geschichts-Themen folgen. Aktuell im Fokus: <a href="piraterie.html" style="color: var(--accent); font-weight: 600;">Piraterie</a>, <a href="japan.html" style="color: var(--accent); font-weight: 600;">Japan</a>, <a href="industrielle-revolution.html" style="color: var(--accent); font-weight: 600;">die Industrielle Revolution</a> das <a href="roemisches-reich.html" style="color: var(--accent); font-weight: 600;">Römische Reich</a> das <a href="altes-aegypten.html" style="color: var(--accent); font-weight: 600;">Alte Ägypten</a> sowie neu das <a href="antikes-griechenland.html" style="color: var(--accent); font-weight: 600;">Antike Griechenland</a>.</p>
+    <section class="hist-timeline-section" id="zeitleiste" aria-labelledby="zeitleiste-titel">
+      <div class="hist-section-heading">
+        <h2 id="zeitleiste-titel">Interaktive Weltgeschichts-Zeitleiste</h2>
+        <p>Balken antippen oder mit Tab ansteuern zeigt die Vorschau, ein Klick öffnet das Thema.</p>
       </div>
-    </article>
+
+      <div class="hist-timeline" data-hist-timeline>
+        <div class="hist-tl-legend" aria-hidden="true">
+          <span class="hist-tl-key" data-epoch="antike"><i></i>Antike &amp; Hochkulturen</span>
+          <span class="hist-tl-key" data-epoch="mittelalter"><i></i>Mittelalter &amp; Frühe Neuzeit</span>
+          <span class="hist-tl-key" data-epoch="moderne"><i></i>Moderne &amp; Zeitgeschichte</span>
+          <span class="hist-tl-key" data-epoch="laengsschnitt"><i></i>Längsschnitte &amp; Weltkulturen</span>
+        </div>
+        <p class="hist-tl-scrollhint">Zeitleiste seitlich wischen, um alle Epochen zu sehen →</p>
+        <div class="hist-tl-scroll" tabindex="0" role="region" aria-label="Zeitleiste, seitlich scrollbar">
+          <div class="hist-tl-canvas">
+            <div class="hist-tl-axis" aria-hidden="true"><span class="hist-tl-axis-spacer"></span>
+              <span style="--p: 0">4000 v. Chr.</span>
+              <span style="--p: 0.14">2000 v. Chr.</span>
+              <span style="--p: 0.245">500 v. Chr.</span>
+              <span style="--p: 0.35">500</span>
+              <span style="--p: 0.47">1400</span>
+              <span style="--p: 0.545">1750</span>
+              <span style="--p: 0.62">1900</span>
+              <span style="--p: 0.745">1950</span>
+              <span style="--p: 0.92">2000</span>
+            </div>
+            <ol class="hist-tl-rows">
+              <li class="hist-tl-row" data-epoch="antike">
+                <span class="hist-tl-label" aria-hidden="true">Altes Ägypten</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="altes-aegypten.html" data-topic="aegypten" style="--s: 0; --e: 0.2783" aria-label="Altes Ägypten"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="antike">
+                <span class="hist-tl-label" aria-hidden="true">Antikes Griechenland</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="antikes-griechenland.html" data-topic="griechenland" style="--s: 0.14; --e: 0.2783" aria-label="Antikes Griechenland"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="antike">
+                <span class="hist-tl-label" aria-hidden="true">Römisches Reich</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="roemisches-reich.html" data-topic="rom" style="--s: 0.2273; --e: 0.4625" aria-label="Römisches Reich"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="mittelalter">
+                <span class="hist-tl-label" aria-hidden="true">Mittelalter in Europa</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="mittelalter.html" data-topic="mittelalter" style="--s: 0.35; --e: 0.4833" aria-label="Mittelalter in Europa"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="mittelalter">
+                <span class="hist-tl-label" aria-hidden="true">Renaissance &amp; Reformation</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="renaissance-reformation.html" data-topic="renaissance" style="--s: 0.47; --e: 0.5123" aria-label="Renaissance &amp; Reformation"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="mittelalter">
+                <span class="hist-tl-label" aria-hidden="true">Zeitalter der Entdeckungen</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="zeitalter-der-entdeckungen.html" data-topic="entdeckungen" style="--s: 0.4732; --e: 0.5268" aria-label="Zeitalter der Entdeckungen"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="mittelalter">
+                <span class="hist-tl-label" aria-hidden="true">Französische Revolution &amp; Napoleon</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="franzoesische-revolution-napoleon.html" data-topic="revolution" style="--s: 0.5645; --e: 0.5775" aria-label="Französische Revolution &amp; Napoleon"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="moderne">
+                <span class="hist-tl-label" aria-hidden="true">Industrielle Revolution</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="industrielle-revolution.html" data-topic="industrie" style="--s: 0.55; --e: 0.627" aria-label="Industrielle Revolution"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="moderne">
+                <span class="hist-tl-label" aria-hidden="true">Der Erste Weltkrieg</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="erster-weltkrieg.html" data-topic="wk1" style="--s: 0.655; --e: 0.665" aria-label="Der Erste Weltkrieg"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="moderne">
+                <span class="hist-tl-label" aria-hidden="true">Der Zweite Weltkrieg</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="zweiter-weltkrieg.html" data-topic="wk2" style="--s: 0.7175; --e: 0.7325" aria-label="Der Zweite Weltkrieg"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="moderne">
+                <span class="hist-tl-label" aria-hidden="true">Der Kalte Krieg</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="kalter-krieg.html" data-topic="kk" style="--s: 0.7325; --e: 0.8885" aria-label="Der Kalte Krieg"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="laengsschnitt">
+                <span class="hist-tl-label" aria-hidden="true">Japan</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar hist-tl-bar--early" href="japan.html" data-topic="japan" style="--s: 0; --e: 1" aria-label="Japan"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="laengsschnitt">
+                <span class="hist-tl-label" aria-hidden="true">Piraterie</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="piraterie.html" data-topic="piraterie" style="--s: 0.196; --e: 1" aria-label="Piraterie"></a></div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="hist-tl-preview" data-hist-preview aria-live="polite">
+          <div class="hist-tl-preview-text">
+            <span class="hist-tl-preview-epoch">Vorschau</span>
+            <h3 class="hist-tl-preview-title">Ein Thema auswählen</h3>
+            <p class="hist-tl-preview-period"></p>
+            <p class="hist-tl-preview-desc">Fahre mit der Maus über einen Zeitbalken, tippe ihn an oder steuere ihn mit der Tab-Taste an. Hier erscheinen dann Zeitraum, Einordnung und Kurzinfo.</p>
+          </div>
+          <a class="hist-tl-preview-link" href="#themen" hidden>Thema öffnen →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hist-topics" id="themen" aria-labelledby="themen-titel">
+      <div class="hist-section-heading">
+        <h2 id="themen-titel">Die 13 Themenwelten</h2>
+        <p>Nach Epochen geordnet, mit Schnellfilter.</p>
+      </div>
+
+      <div class="hist-filters" role="group" aria-label="Themen nach Epoche filtern" data-hist-filters>
+        <button type="button" class="hist-filter" data-filter="alle" aria-pressed="true">Alle <span class="hist-filter-count">(13)</span></button>
+        <button type="button" class="hist-filter" data-filter="antike" aria-pressed="false">Antike &amp; Hochkulturen <span class="hist-filter-count">(3)</span></button>
+        <button type="button" class="hist-filter" data-filter="mittelalter" aria-pressed="false">Mittelalter &amp; Frühe Neuzeit <span class="hist-filter-count">(4)</span></button>
+        <button type="button" class="hist-filter" data-filter="moderne" aria-pressed="false">Moderne &amp; Zeitgeschichte <span class="hist-filter-count">(4)</span></button>
+        <button type="button" class="hist-filter" data-filter="laengsschnitt" aria-pressed="false">Längsschnitte &amp; Weltkulturen <span class="hist-filter-count">(2)</span></button>
+      </div>
+      <p class="hist-filter-status" data-hist-status aria-live="polite">Alle 13 Themen werden angezeigt.</p>
+
+      <section class="hist-epoch" data-epoch="antike" aria-labelledby="epoche-antike">
+        <div class="hist-epoch-heading">
+          <h3 id="epoche-antike">Antike &amp; frühe Hochkulturen</h3>
+          <span class="hist-epoch-range">ca. 4000 v. Chr. – 1453 n. Chr.</span>
+        </div>
+        <div class="hist-card-grid">
+          <a class="hist-card hist-card-aegypten" href="altes-aegypten.html">
+            <span class="hist-card-badge">ca. 4000–30 v. Chr.</span>
+            <div class="hist-card-body">
+              <h4>Altes Ägypten</h4>
+              <p>Drei Jahrtausende am Nil: Pharaonen, Pyramiden, Religion, Gesellschaft und Spätzeit.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-griechenland" href="antikes-griechenland.html">
+            <span class="hist-card-badge">ca. 2000–30 v. Chr.</span>
+            <div class="hist-card-body">
+              <h4>Antikes Griechenland</h4>
+              <p>Polis, Demokratie, Sparta, Perserkriege, Klassik, Peloponnesischer Krieg und Hellenismus.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-rom" href="roemisches-reich.html">
+            <span class="hist-card-badge">ca. 753 v. Chr. – 1453</span>
+            <div class="hist-card-body">
+              <h4>Römisches Reich</h4>
+              <p>Königszeit, Republik, Kaiserzeit und Spätantike bis zum Ende Ostroms 1453 im chronologischen Überblick.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="hist-epoch" data-epoch="mittelalter" aria-labelledby="epoche-mittelalter">
+        <div class="hist-epoch-heading">
+          <h3 id="epoche-mittelalter">Mittelalter &amp; Frühe Neuzeit</h3>
+          <span class="hist-epoch-range">ca. 500–1815</span>
+        </div>
+        <div class="hist-card-grid">
+          <a class="hist-card hist-card-mittelalter" href="mittelalter.html">
+            <span class="hist-card-badge">ca. 500–1500</span>
+            <div class="hist-card-body">
+              <h4>Mittelalter in Europa</h4>
+              <p>Frankenreich, Feudalismus, Investiturstreit, Kreuzzüge, Hanse, Gotik, Schwarzer Tod und Weg in die Neuzeit.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-renaissance" href="renaissance-reformation.html">
+            <span class="hist-card-badge">ca. 1400–1648</span>
+            <div class="hist-card-body">
+              <h4>Renaissance &amp; Reformation</h4>
+              <p>Humanismus, Florenz, Universalgenies, Buchdruck, Martin Luther, Gegenreformation und Dreißigjähriger Krieg.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-entdeckungen" href="zeitalter-der-entdeckungen.html">
+            <span class="hist-card-badge">ca. 1415–1700</span>
+            <div class="hist-card-body">
+              <h4>Zeitalter der Entdeckungen</h4>
+              <p>Portugals Seeweg nach Indien, Kolumbus, Weltumsegelung, Konquista, Kolonialreiche, Columbian Exchange und Dreieckshandel.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-revolution" href="franzoesische-revolution-napoleon.html">
+            <span class="hist-card-badge">1789–1815</span>
+            <div class="hist-card-body">
+              <h4>Französische Revolution &amp; Napoleon</h4>
+              <p>Sturm auf die Bastille, Menschenrechte, Republik und Terror, Napoleon, Code Civil, Waterloo und Wiener Kongress.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="hist-epoch" data-epoch="moderne" aria-labelledby="epoche-moderne">
+        <div class="hist-epoch-heading">
+          <h3 id="epoche-moderne">Moderne &amp; Zeitgeschichte</h3>
+          <span class="hist-epoch-range">ca. 1760–1991</span>
+        </div>
+        <div class="hist-card-grid">
+          <a class="hist-card hist-card-industrie" href="industrielle-revolution.html">
+            <span class="hist-card-badge">ca. 1760–1914</span>
+            <div class="hist-card-body">
+              <h4>Industrielle Revolution</h4>
+              <p>Dampfkraft, Fabriken und Eisenbahnen: Technik, Arbeit und Gesellschaft im Wandel von ca. 1760 bis 1914.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-wk1" href="erster-weltkrieg.html">
+            <span class="hist-card-badge">1914–1918</span>
+            <div class="hist-card-body">
+              <h4>Der Erste Weltkrieg</h4>
+              <p>Julikrise 1914, Westfront und Verdun, globale Fronten, Seekrieg und Heimatfront, Wendejahr 1917, 1918 und Versailles.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-wk2" href="zweiter-weltkrieg.html">
+            <span class="hist-card-badge">1939–1945</span>
+            <div class="hist-card-body">
+              <h4>Der Zweite Weltkrieg</h4>
+              <p>NS-Expansion 1939, Blitzkriege, Ostfront und Stalingrad, Holocaust (Shoah), Pazifikkrieg, Widerstand, D-Day und Nürnberg.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-kk" href="kalter-krieg.html">
+            <span class="hist-card-badge">1945–1991</span>
+            <div class="hist-card-body">
+              <h4>Der Kalte Krieg</h4>
+              <p>Blockbildung und Berlin, Wettrüsten und Kubakrise, Stellvertreterkriege, Dekolonisierung, Ostpolitik, Mauerfall 1989 und Ende der UdSSR.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="hist-epoch" data-epoch="laengsschnitt" aria-labelledby="epoche-laengsschnitt">
+        <div class="hist-epoch-heading">
+          <h3 id="epoche-laengsschnitt">Längsschnitte &amp; Weltkulturen</h3>
+          <span class="hist-epoch-range">über viele Epochen hinweg</span>
+        </div>
+        <div class="hist-card-grid">
+          <a class="hist-card hist-card-japan" href="japan.html">
+            <span class="hist-card-badge">Frühzeit bis 21. Jh.</span>
+            <div class="hist-card-body">
+              <h4>Japan</h4>
+              <p>Von Jōmon, Heian-Hofkultur und Samurai über die Abschottung der Edo-Zeit und die Meiji-Reform bis zu Krieg, Nachkriegswunder und Gegenwart.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-piraterie" href="piraterie.html">
+            <span class="hist-card-badge">Antike bis 21. Jh.</span>
+            <div class="hist-card-body">
+              <h4>Piraterie</h4>
+              <p>Weltgeschichte des Seeraubs: antike Kilikier, Wikinger und Vitalienbrüder, Korsaren, das Goldene Zeitalter der Karibik und moderne Piraterie bis heute.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+        </div>
+      </section>
+    </section>
   </main>
 
   <footer class="footer">
     <p>Allwissende Webseite · Bereich Geschichte</p>
   </footer>
+  <script src="js/history-timeline.js?v=hist1" defer></script>
   <script src="js/site-search.js?v=search2" defer></script>
 </body>
 </html>
