@@ -1,0 +1,641 @@
+/* Die Habsburger & Mitteleuropa – Kaisergold-Ocker / Habsburger-Schwarz / Tief-Purpur / Schönbrunn-Elfenbein
+   Eigene Theme-Datei (css/theme-habsburger.css), damit css/styles.css unberührt bleibt. */
+
+body.theme-habsburger {
+  --bg: #12100e;
+  --surface: #1b1714;
+  --surface-2: #241a28;
+  --text: #f1e8d2;
+  --muted: #bdb3a3;
+  --accent: #c9a24a;          /* Ischtar-Gold */
+  --accent-soft: rgba(201, 162, 74, 0.16);
+  --habs-purpur: #b48ac9;        /* Lapislazuli-Blau, aufgehellt */
+  --habs-purpur-deep: #2a1530;
+  --habs-gold: #c9a24a;        /* Ischtar-Gold */
+  --habs-gold-soft: rgba(201, 162, 74, 0.18);
+  --habs-ochre: #8a6a2f;       /* Lehmziegel-Ocker */
+  --habs-ochre-soft: rgba(138, 106, 47, 0.2);
+  --border: rgba(201, 162, 74, 0.24);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 900px 520px at 8% -8%, rgba(96, 40, 110, 0.26), transparent 60%),
+    radial-gradient(ellipse 800px 480px at 95% 4%, rgba(201, 162, 74, 0.10), transparent 60%),
+    linear-gradient(180deg, #12100e 0%, #1b1714 55%, #221528 100%);
+  background-attachment: fixed;
+  color: var(--text);
+}
+
+body.theme-habsburger .topbar {
+  background: rgba(18, 16, 14, 0.93);
+  border-bottom: 1px solid rgba(201, 162, 74, 0.28);
+}
+body.theme-habsburger .brand-mark {
+  background: linear-gradient(135deg, #c9a24a, #e0c27a);
+  color: #12100e;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+body.theme-habsburger .nav a:hover,
+body.theme-habsburger .nav a.active {
+  background: var(--accent-soft);
+  color: var(--habs-gold);
+}
+body.theme-habsburger .breadcrumb a { color: var(--habs-gold); }
+body.theme-habsburger a { overflow-wrap: anywhere; }
+
+/* Zeitraum- / Kapitel-Badge */
+body.theme-habsburger .habs-badge {
+  display: inline-flex;
+  align-items: center;
+  width: auto;
+  white-space: nowrap;
+  padding: 0.3rem 0.95rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--habs-gold);
+  background: linear-gradient(90deg, rgba(201, 162, 74, 0.18), rgba(201, 162, 74, 0.16));
+  color: #ecd9a6;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Deckblatt-Kopf mit Foto */
+body.theme-habsburger .habs-masthead {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid rgba(201, 162, 74, 0.38);
+  border-top: 4px solid var(--habs-gold);
+  background: #17130f;
+  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.5);
+  margin-bottom: 1.6rem;
+}
+body.theme-habsburger .habs-masthead-media img {
+  display: block;
+  width: 100%;
+  height: clamp(220px, 36vw, 440px);
+  object-fit: cover;
+  object-position: center 55%;
+}
+body.theme-habsburger .habs-masthead-body {
+  padding: 1.5rem 1.8rem 1.7rem;
+  background:
+    linear-gradient(135deg, rgba(27, 23, 20, 0.98), rgba(20, 16, 14, 0.98));
+  border-top: 1px solid rgba(201, 162, 74, 0.28);
+}
+body.theme-habsburger .habs-masthead h1 {
+  margin: 0.75rem 0 0.6rem;
+  font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+  line-height: 1.2;
+  color: #f3e3b6;
+}
+body.theme-habsburger .habs-masthead .habs-caption,
+body.theme-habsburger .article-hero .caption {
+  color: var(--muted);
+}
+body.theme-habsburger .habs-masthead .habs-caption {
+  margin-top: 0.9rem;
+  font-size: 0.82rem;
+}
+
+/* Kapitelkopf */
+body.theme-habsburger .habs-chapter-head {
+  padding: 1.6rem 1.8rem;
+  border-radius: 14px;
+  border: 1px solid rgba(201, 162, 74, 0.32);
+  border-left: 5px solid var(--habs-gold);
+  background: linear-gradient(135deg, rgba(36, 28, 34, 0.95), rgba(18, 15, 13, 0.96));
+  margin-bottom: 1.3rem;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.42);
+}
+body.theme-habsburger .habs-chapter-head h1 {
+  margin: 0.7rem 0 0.55rem;
+  font-size: clamp(1.55rem, 3.2vw, 2.3rem);
+  line-height: 1.22;
+  color: #f3e3b6;
+}
+body.theme-habsburger .habs-chapter-head p {
+  color: #d6cfbf;
+  max-width: 78ch;
+}
+body.theme-habsburger .article-hero {
+  border-color: rgba(201, 162, 74, 0.3);
+  background: #100d0b;
+}
+body.theme-habsburger .article-hero img {
+  max-height: 460px;
+  object-position: center 45%;
+}
+body.theme-habsburger .article-hero .caption {
+  background: rgba(27, 23, 20, 0.96);
+  border-top: 1px solid rgba(201, 162, 74, 0.2);
+}
+
+/* Abschnittsüberschriften */
+body.theme-habsburger .habs-section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 1.3rem;
+  color: #ecd9a6;
+  margin: 2rem 0 0.95rem;
+}
+body.theme-habsburger .habs-section-title::before {
+  content: "";
+  width: 0.7rem;
+  height: 0.7rem;
+  flex: none;
+  transform: rotate(45deg);
+  background: var(--habs-gold);
+  box-shadow: 0 0 0 3px rgba(201, 162, 74, 0.35);
+}
+
+/* Faktenband: Desktop max. 4 Spalten, mobil max. 2, sehr schmal 1 */
+body.theme-habsburger .habs-fact-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+body.theme-habsburger .habs-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.95rem 1rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(201, 162, 74, 0.28);
+  border-top: 3px solid var(--habs-gold);
+  background: linear-gradient(180deg, rgba(36, 28, 34, 0.95), rgba(13, 20, 44, 0.96));
+  min-width: 0;
+}
+body.theme-habsburger .habs-fact:nth-child(4n+3),
+body.theme-habsburger .habs-fact:nth-child(4n+4) {
+  border-top-color: var(--habs-gold);
+}
+body.theme-habsburger .habs-fact-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--habs-gold);
+}
+body.theme-habsburger .habs-fact-value {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #f1e8d2;
+  line-height: 1.35;
+}
+body.theme-habsburger .habs-fact-note {
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+@media (max-width: 780px) {
+  body.theme-habsburger .habs-fact-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 360px) {
+  body.theme-habsburger .habs-fact-bar { grid-template-columns: 1fr; }
+}
+
+/* Überblickstext */
+body.theme-habsburger .habs-intro {
+  margin-top: 1.8rem;
+  padding: 1.5rem 1.7rem;
+  border-radius: 14px;
+  background: rgba(27, 23, 20, 0.92);
+  border: 1px solid rgba(201, 162, 74, 0.24);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+body.theme-habsburger .habs-intro p + p { margin-top: 0.9rem; }
+body.theme-habsburger .habs-intro p { color: #ddd5c4; }
+body.theme-habsburger strong { color: #f7f0e2; }
+
+/* Tabellen */
+body.theme-habsburger .habs-table-wrap {
+  overflow-x: auto;
+  margin: 1.15rem 0 1.35rem;
+  border-radius: 10px;
+  border: 1px solid rgba(201, 162, 74, 0.32);
+  background: rgba(20, 16, 14, 0.92);
+  -webkit-overflow-scrolling: touch;
+}
+body.theme-habsburger .habs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+body.theme-habsburger .habs-table th {
+  text-align: left;
+  padding: 0.7rem 0.9rem;
+  background: linear-gradient(90deg, rgba(201, 162, 74, 0.2), rgba(201, 162, 74, 0.12));
+  color: #efdca8;
+  border-bottom: 2px solid rgba(201, 162, 74, 0.45);
+  font-weight: 700;
+  vertical-align: bottom;
+}
+body.theme-habsburger .habs-table td {
+  padding: 0.62rem 0.9rem;
+  color: #d0c8b8;
+  border-top: 1px solid rgba(201, 162, 74, 0.14);
+  vertical-align: top;
+}
+body.theme-habsburger .habs-table td:first-child { color: #efe7d6; font-weight: 600; }
+body.theme-habsburger .habs-table tbody tr:nth-child(even) td { background: rgba(201, 162, 74, 0.04); }
+body.theme-habsburger .habs-table tr:hover td { background: rgba(201, 162, 74, 0.07); }
+body.theme-habsburger .habs-zeittafel td:first-child { color: var(--habs-gold); white-space: nowrap; }
+body.theme-habsburger .habs-zeittafel th:nth-child(2) { color: #d3b3e3; }
+body.theme-habsburger .habs-zeittafel th:nth-child(3) { color: #efdca8; }
+body.theme-habsburger .habs-zeittafel th:nth-child(4) { color: #d8b46a; }
+
+/* Kapitelkarten */
+body.theme-habsburger .habs-chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+body.theme-habsburger .habs-chapter-card {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid rgba(201, 162, 74, 0.28);
+  background: linear-gradient(180deg, rgba(36, 28, 34, 0.96), rgba(18, 15, 13, 0.97));
+  color: var(--text);
+  text-decoration: none;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.38);
+  transition: transform 0.18s ease, border-color 0.18s ease;
+  min-width: 0;
+}
+body.theme-habsburger .habs-chapter-card:nth-child(4),
+body.theme-habsburger .habs-chapter-card:nth-child(5) { grid-column: span 3; }
+body.theme-habsburger .habs-chapter-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--habs-gold);
+}
+body.theme-habsburger .habs-chapter-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 45%;
+  border-bottom: 1px solid rgba(201, 162, 74, 0.25);
+}
+body.theme-habsburger .habs-chapter-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1rem 1.15rem 1.15rem;
+  flex: 1;
+}
+body.theme-habsburger .habs-chapter-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+body.theme-habsburger .habs-chapter-idx {
+  display: inline-block;
+  width: auto;
+  white-space: nowrap;
+  padding: 0.18rem 0.7rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(201, 162, 74, 0.5);
+  color: #d3b3e3;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+body.theme-habsburger .habs-chapter-kicker {
+  font-size: 0.78rem;
+  color: var(--habs-gold);
+  letter-spacing: 0.03em;
+}
+body.theme-habsburger .habs-chapter-card h3 {
+  font-size: 1.08rem;
+  line-height: 1.35;
+  color: #f3e3b6;
+}
+body.theme-habsburger .habs-chapter-card p {
+  color: #cbc3b3;
+  font-size: 0.92rem;
+  flex: 1;
+}
+body.theme-habsburger .habs-chapter-more {
+  color: var(--habs-gold);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+@media (max-width: 980px) {
+  body.theme-habsburger .habs-chapter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  body.theme-habsburger .habs-chapter-card,
+  body.theme-habsburger .habs-chapter-card:nth-child(4),
+  body.theme-habsburger .habs-chapter-card:nth-child(5) { grid-column: span 1; }
+  body.theme-habsburger .habs-chapter-card:nth-child(5) { grid-column: span 2; }
+}
+@media (max-width: 640px) {
+  body.theme-habsburger .habs-chapter-grid { grid-template-columns: 1fr; }
+  body.theme-habsburger .habs-chapter-card:nth-child(5) { grid-column: span 1; }
+}
+
+/* Querverweise */
+body.theme-habsburger .habs-related {
+  margin-top: 1.8rem;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  border: 1px dashed rgba(138, 106, 47, 0.55);
+  background: rgba(138, 106, 47, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.7rem;
+  align-items: center;
+}
+body.theme-habsburger .habs-related strong { color: #d8b46a; margin-right: 0.3rem; }
+body.theme-habsburger .habs-related a {
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(27, 23, 20, 0.9);
+  border: 1px solid rgba(138, 106, 47, 0.45);
+  color: #ecdcb8;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+body.theme-habsburger .habs-related a:hover { border-color: var(--habs-ochre); color: #fff; }
+
+/* Sprungnavigation */
+body.theme-habsburger .jump-nav a {
+  background: var(--accent-soft);
+  color: #d3b3e3;
+  border: 1px solid rgba(201, 162, 74, 0.25);
+}
+body.theme-habsburger .jump-nav a:hover { background: rgba(201, 162, 74, 0.22); color: #f3e3b6; }
+
+/* Artikel-Layout mit Randspalte */
+body.theme-habsburger .habs-article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 1.3rem;
+}
+@media (max-width: 900px) {
+  body.theme-habsburger .habs-article-layout { grid-template-columns: minmax(0, 1fr); }
+  body.theme-habsburger .habs-aside { position: static; order: -1; }
+}
+body.theme-habsburger .content-panel {
+  background: rgba(27, 23, 20, 0.93);
+  border-color: rgba(201, 162, 74, 0.24);
+  min-width: 0;
+}
+body.theme-habsburger .habs-prose { color: #d9d1c0; }
+body.theme-habsburger .habs-prose h2 {
+  color: #ecd9a6;
+  font-size: 1.32rem;
+  margin: 1.9rem 0 0.7rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(201, 162, 74, 0.28);
+  scroll-margin-top: 5rem;
+}
+body.theme-habsburger .habs-prose h2:first-child { margin-top: 0; }
+body.theme-habsburger .habs-prose h3 { color: #d3b3e3; margin: 1.3rem 0 0.5rem; }
+body.theme-habsburger .habs-prose p + p { margin-top: 0.85rem; }
+body.theme-habsburger .habs-prose ul,
+body.theme-habsburger .habs-prose ol { margin: 0.7rem 0 0.9rem 1.3rem; }
+body.theme-habsburger .habs-prose li + li { margin-top: 0.4rem; }
+body.theme-habsburger .habs-prose a { color: var(--habs-gold); text-decoration: underline; text-decoration-color: rgba(201, 162, 74, 0.4); text-underline-offset: 2px; }
+body.theme-habsburger .habs-prose a:hover { color: #f3e3b6; }
+body.theme-habsburger .habs-prose em { color: #ecd49a; }
+body.theme-habsburger .habs-sources { overflow-wrap: anywhere; }
+body.theme-habsburger .habs-sources li { overflow-wrap: anywhere; word-break: break-word; }
+body.theme-habsburger .habs-sources a { overflow-wrap: anywhere; word-break: break-word; }
+
+body.theme-habsburger .habs-aside {
+  position: sticky;
+  top: 5.2rem;
+  padding: 1.1rem 1.15rem;
+  border-radius: 12px;
+  border: 1px solid rgba(201, 162, 74, 0.32);
+  border-top: 3px solid var(--habs-gold);
+  background: linear-gradient(180deg, rgba(36, 28, 34, 0.96), rgba(18, 15, 13, 0.97));
+}
+body.theme-habsburger .habs-aside h2 {
+  font-size: 0.95rem;
+  color: var(--habs-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.6rem;
+}
+body.theme-habsburger .habs-aside dl { display: grid; gap: 0.55rem; font-size: 0.88rem; }
+body.theme-habsburger .habs-aside dt { color: #d3b3e3; font-weight: 700; }
+body.theme-habsburger .habs-aside dd { color: var(--muted); margin: 0.1rem 0 0; }
+body.theme-habsburger .habs-aside .habs-aside-nav {
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid rgba(201, 162, 74, 0.22);
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.86rem;
+}
+body.theme-habsburger .habs-aside .habs-aside-nav a { color: #d0c8b8; }
+body.theme-habsburger .habs-aside .habs-aside-nav a:hover { color: var(--habs-gold); }
+body.theme-habsburger .habs-aside .habs-aside-nav a[aria-current="page"] { color: var(--habs-gold); font-weight: 700; }
+
+/* Bilder */
+body.theme-habsburger .figure {
+  border-color: rgba(201, 162, 74, 0.3);
+  background: #100d0b;
+}
+body.theme-habsburger .figure figcaption {
+  background: rgba(27, 23, 20, 0.96);
+  color: var(--muted);
+  border-top: 1px solid rgba(201, 162, 74, 0.18);
+}
+body.theme-habsburger .figure.figure--portrait { max-width: 440px; }
+body.theme-habsburger .figure.figure--square { max-width: 560px; margin-left: auto; margin-right: auto; }
+body.theme-habsburger .figure.figure--square img { width: 100%; height: auto; object-fit: contain; }
+body.theme-habsburger .habs-media-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1.1rem 0 1.3rem;
+}
+body.theme-habsburger .habs-media-pair .figure { margin: 0; }
+
+/* Steckbriefe */
+body.theme-habsburger .habs-steckbrief {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  gap: 0;
+  margin: 1.6rem 0 2rem;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(138, 106, 47, 0.42);
+  border-top: 4px solid var(--habs-ochre);
+  background: linear-gradient(180deg, rgba(38, 28, 36, 0.97), rgba(18, 14, 16, 0.98));
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.42);
+  scroll-margin-top: 5rem;
+}
+body.theme-habsburger .habs-steckbrief--ort { border-top-color: var(--habs-gold); border-color: rgba(201, 162, 74, 0.38); }
+body.theme-habsburger .habs-steckbrief-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: #0d0a0c;
+  border-right: 1px solid rgba(138, 106, 47, 0.28);
+  min-width: 0;
+}
+body.theme-habsburger .habs-steckbrief--ort .habs-steckbrief-media { border-right-color: rgba(201, 162, 74, 0.25); }
+body.theme-habsburger .habs-steckbrief-media figure { margin: 0; width: 100%; }
+body.theme-habsburger .habs-steckbrief-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+body.theme-habsburger .habs-steckbrief-media figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+body.theme-habsburger .habs-steckbrief-body { padding: 1.2rem 1.35rem 1.35rem; min-width: 0; }
+body.theme-habsburger .habs-steckbrief-kind {
+  display: inline-block;
+  width: auto;
+  white-space: nowrap;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #d8b46a;
+  margin-bottom: 0.35rem;
+}
+body.theme-habsburger .habs-steckbrief--ort .habs-steckbrief-kind { color: var(--habs-gold); }
+body.theme-habsburger .habs-prose .habs-steckbrief h2,
+body.theme-habsburger .habs-steckbrief h2 {
+  margin: 0 0 0.8rem;
+  padding: 0;
+  border: 0;
+  color: #f3e3b6;
+  font-size: 1.35rem;
+}
+body.theme-habsburger .habs-steckbrief .habs-table-wrap { margin: 0 0 1rem; }
+body.theme-habsburger .habs-steckbrief .habs-table td:first-child { white-space: nowrap; color: #d8b46a; }
+body.theme-habsburger .habs-steckbrief--ort .habs-table td:first-child { color: var(--habs-gold); }
+body.theme-habsburger .habs-steckbrief-body > p + p { margin-top: 0.8rem; }
+@media (max-width: 760px) {
+  body.theme-habsburger .habs-steckbrief { grid-template-columns: minmax(0, 1fr); }
+  body.theme-habsburger .habs-steckbrief-media { border-right: 0; border-bottom: 1px solid rgba(138, 106, 47, 0.28); }
+  body.theme-habsburger .habs-steckbrief-media img { max-height: 420px; width: auto; max-width: 100%; margin: 0 auto; }
+}
+
+/* Kapitel-Pager */
+body.theme-habsburger .chapter-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(201, 162, 74, 0.28);
+}
+body.theme-habsburger .chapter-pager a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: rgba(27, 23, 20, 0.94);
+  border: 1px solid rgba(201, 162, 74, 0.38);
+  color: #f1e2b8;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+body.theme-habsburger .chapter-pager a:hover {
+  border-color: var(--habs-gold);
+  background: rgba(201, 162, 74, 0.14);
+}
+body.theme-habsburger .footer { border-top: 1px solid rgba(201, 162, 74, 0.18); padding-top: 1.2rem; }
+
+@media (max-width: 640px) {
+  body.theme-habsburger .habs-masthead-body,
+  body.theme-habsburger .habs-chapter-head,
+  body.theme-habsburger .habs-intro { padding: 1.15rem 1.1rem 1.25rem; }
+  body.theme-habsburger .content-panel { padding: 1.15rem 1rem; }
+  body.theme-habsburger .habs-table { font-size: 0.84rem; }
+  body.theme-habsburger .habs-table th,
+  body.theme-habsburger .habs-table td { padding: 0.5rem 0.6rem; }
+  body.theme-habsburger .habs-zeittafel td:first-child { white-space: normal; }
+}
+
+.habs-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
+/* Lapislazuli-Akzente */
+body.theme-habsburger .habs-fact:nth-child(4n+1),
+body.theme-habsburger .habs-fact:nth-child(4n+2) { border-top-color: var(--habs-purpur); }
+body.theme-habsburger .habs-fact:nth-child(4n+3),
+body.theme-habsburger .habs-fact:nth-child(4n+4) { border-top-color: var(--habs-gold); }
+body.theme-habsburger .habs-section-title::before { background: var(--habs-purpur); }
+body.theme-habsburger .breadcrumb a { color: #e0c27a; }
+body.theme-habsburger .habs-prose h3 { color: #e0b870; }
+body.theme-habsburger .habs-chapter-head { border-left-color: var(--habs-purpur); }
+body.theme-habsburger .habs-masthead { border-top-color: var(--habs-purpur); }
+body.theme-habsburger .habs-masthead-media img { object-position: center 50%; }
+body.theme-habsburger .habs-zeittafel td:first-child { color: #e0c27a; }
+body.theme-habsburger .habs-chapter-card:hover { border-color: var(--habs-gold); }
+body.theme-habsburger .habs-chapter-more { color: #e0c27a; }
+body.theme-habsburger .habs-chapter-idx { color: #efdca8; border-color: rgba(201, 162, 74, 0.5); }
+body.theme-habsburger .jump-nav a { color: #efdca8; }
+body.theme-habsburger .habs-aside dt { color: #e0b870; }
+body.theme-habsburger .habs-steckbrief { border-top-color: var(--habs-ochre); }
+body.theme-habsburger .habs-steckbrief--ort { border-top-color: var(--habs-purpur); border-color: rgba(180, 138, 201, 0.42); }
+body.theme-habsburger .habs-steckbrief--ort .habs-steckbrief-kind { color: #d3b3e3; }
+body.theme-habsburger .habs-steckbrief--ort .habs-table td:first-child { color: #d3b3e3; }
+body.theme-habsburger .habs-steckbrief--ort .habs-steckbrief-media { border-right-color: rgba(180, 138, 201, 0.3); }
+body.theme-habsburger .habs-group-title {
+  margin: 2rem 0 0.4rem;
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #d3b3e3;
+}
+body.theme-habsburger .figure.figure--portrait img,
+body.theme-habsburger .figure img { object-fit: contain; }
+body.theme-habsburger .habs-sources,
+body.theme-habsburger .habs-sources li,
+body.theme-habsburger .habs-sources a { overflow-wrap: anywhere; }
+body.theme-habsburger .habs-table td,
+body.theme-habsburger .habs-table th { overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+  body.theme-habsburger .habs-steckbrief .habs-table td:first-child { white-space: normal; }
+}
+
+/* Mobil: lange Badges dürfen umbrechen, damit nichts über den Rand ragt */
+@media (max-width: 640px) {
+  body.theme-habsburger .habs-badge {
+    white-space: normal;
+    max-width: 100%;
+    border-radius: 14px;
+    line-height: 1.35;
+  }
+  body.theme-habsburger .habs-chapter-head h1,
+  body.theme-habsburger .habs-masthead h1 { overflow-wrap: anywhere; }
+}
+
+/* Habsburger: Jahr-Spalte der Zeittafeln bleibt auch mobil ungebrochen */
+body.theme-habsburger .habs-zeittafel td:first-child,
+body.theme-habsburger .habs-zeittafel th:first-child {
+  white-space: nowrap !important;
+  overflow-wrap: normal !important;
+  word-break: keep-all !important;
+  width: 1%;
+  min-width: 4.6em;
+}
+/* Steckbriefe: Bild oben ausrichten statt vertikal zentriert */
+body.theme-habsburger .habs-steckbrief-media { align-items: flex-start; }
+body.theme-habsburger .habs-steckbrief-media figure { align-self: flex-start; }
