@@ -22,7 +22,7 @@
     [1900, 0.62],
     [1950, 0.745],
     [2000, 0.92],
-    [2026, 1]
+    [2030, 1]
   ];
 
   var TOPICS = {
@@ -48,6 +48,26 @@
       desc: "NS-Expansion, Weltkrieg in Europa und im Pazifik, Holocaust, Widerstand und die Neuordnung nach 1945." },
     kk: { epoch: "moderne", period: "1945–1991", start: 1945, end: 1991,
       desc: "Blockbildung, Wettrüsten und Kubakrise, Stellvertreterkriege, Mauerfall 1989 und das Ende der UdSSR 1991." },
+    mesopotamien: { epoch: "antike", period: "ca. 3500–539 v. Chr.", start: -3500, end: -539,
+      desc: "Sumerische Stadtstaaten, Keilschrift, Sargon von Akkad, Hammurapis Codex, Assyrer und Babylon im Zweistromland." },
+    maya: { epoch: "antike", period: "ca. 2000 v. Chr.–1533", start: -2000, end: 1533,
+      desc: "Maya-Stadtstaaten, Tenochtitlan der Azteken, das Inkareich Tawantinsuyu und die spanische Conquista." },
+    china: { epoch: "antike", period: "ca. 1600 v. Chr.–1644", start: -1600, end: 1644,
+      desc: "Von Shang und Zhou über Qin und Han bis Tang, Song und Ming: Philosophie, Kaiserreich, Erfindungen und Seidenstraße." },
+    wikinger: { epoch: "mittelalter", period: "ca. 793–1066", start: 793, end: 1066,
+      desc: "Langschiffe und Raubzüge, Fernhandel auf dem Ostweg, Fahrten über den Nordatlantik und die Reiche des Nordens." },
+    mongolen: { epoch: "mittelalter", period: "1206–1368", start: 1206, end: 1368,
+      desc: "Dschingis Khan eint die Steppe, Eroberung Eurasiens, Teilkhanate, Kublai Khan und die Pax Mongolica." },
+    habsburger: { epoch: "mittelalter", period: "1273–1918", start: 1273, end: 1918,
+      desc: "Aufstieg durch Heiratspolitik, Karl V. und das Weltreich, Maria Theresia, Wiener Kongress und das Ende 1918." },
+    osmanen: { epoch: "mittelalter", period: "1299–1922", start: 1299, end: 1922,
+      desc: "Aufstieg in Anatolien, Konstantinopel 1453, Süleyman, Millet-System, Belagerungen Wiens, Tanzimat und Zerfall." },
+    usa: { epoch: "moderne", period: "1775–1918", start: 1775, end: 1918,
+      desc: "Unabhängigkeitskrieg und Verfassung, Westexpansion, Sklaverei und Bürgerkrieg, Gilded Age und Aufstieg zur Weltmacht." },
+    kolonialismus: { epoch: "moderne", period: "ca. 1800–1975", start: 1800, end: 1975,
+      desc: "Hochimperialismus und Wettlauf um Afrika, koloniale Herrschaft und Widerstand, Indien, Bandung und die Unabhängigkeit Afrikas." },
+    welt1990: { epoch: "moderne", period: "1990–heute", start: 1990, end: 2026,
+      desc: "Wiedervereinigung und Ende der Sowjetunion, Globalisierung, digitale Revolution und KI, Klimakrise, Pandemie und multipolare Welt." },
     japan: { epoch: "laengsschnitt", period: "Frühzeit (ab ca. 14.000 v. Chr.) bis 21. Jahrhundert", start: -4000, end: 2026,
       desc: "Längsschnitt von Jōmon und Heian über Samurai und Edo-Zeit bis zu Meiji, Krieg, Nachkriegswunder und Gegenwart." },
     piraterie: { epoch: "laengsschnitt", period: "Antike (ab ca. 1200 v. Chr.) bis 21. Jahrhundert", start: -1200, end: 2026,

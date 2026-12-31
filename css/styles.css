@@ -7662,6 +7662,18 @@ body.theme-geschichte-hub .footer {
 .hist-card-japan { --hist-card-accent: #e58a8a; --hist-card-img: url("../images/japan/card-himeji.jpg"); }
 .hist-card-piraterie { --hist-card-accent: #e0c28a; --hist-card-img: url("../images/piraterie/card-seekarte.jpg"); }
 
+/* Karten-Hintergrundbilder der 10 Themen aus Nachtplan Geschichte 2 */
+.hist-card-mesopotamien { --hist-card-accent: #d4b05a; --hist-card-img: url("../images/mesopotamien/ischtar-tor-pergamonmuseum.jpg"); --hist-card-pos: center 40%; }
+.hist-card-maya { --hist-card-accent: #6fcf97; --hist-card-img: url("../images/maya-azteken-inka/tikal-tempel-regenwald.jpg"); --hist-card-pos: center 45%; }
+.hist-card-china { --hist-card-accent: #e0705a; --hist-card-img: url("../images/altes-china/terrakotta-grube1.jpg"); --hist-card-pos: center 55%; }
+.hist-card-wikinger { --hist-card-accent: #d9a05b; --hist-card-img: url("../images/wikingerzeit/gokstad-schiff.jpg"); --hist-card-pos: center 60%; }
+.hist-card-mongolen { --hist-card-accent: #c8a24a; --hist-card-img: url("../images/mongolisches-weltreich/dschingis-khan-reiterstandbild.jpg"); --hist-card-pos: 18% 42%; }
+.hist-card-habsburger { --hist-card-accent: #e3c36a; --hist-card-img: url("../images/habsburger/schoenbrunn-gartenfassade.jpg"); --hist-card-pos: center 45%; }
+.hist-card-osmanen { --hist-card-accent: #5fc2c7; --hist-card-img: url("../images/osmanisches-reich/topkapi-vom-galataturm.jpg"); --hist-card-pos: center 45%; }
+.hist-card-usa { --hist-card-accent: #d98a8a; --hist-card-img: url("../images/aufstieg-der-usa/independence-hall.jpg"); --hist-card-pos: center 40%; }
+.hist-card-kolonialismus { --hist-card-accent: #c99a6a; --hist-card-img: url("../images/kolonialismus-dekolonisierung/suezkanal-eroeffnung-1869.jpg"); --hist-card-pos: center 45%; }
+.hist-card-welt1990 { --hist-card-accent: #6fd3e6; --hist-card-img: url("../images/welt-seit-1990/vereinigung-reichstag.jpg"); --hist-card-pos: center 40%; }
+
 @media (prefers-reduced-motion: reduce) {
   .hist-card, .hist-card::before, .hist-tl-bar, .hist-tl-row { transition: none; }
 }
