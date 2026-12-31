@@ -1,0 +1,206 @@
+Bildnachweise – Die Welt seit 1990 (Wikimedia-Commons-Bilder)
+========================================================================
+
+Bestandsbilder aus Nachbarthemen (nicht neu heruntergeladen):
+
+- images/kalter-krieg/augustputsch-1991-hero.jpg
+  Quelle: File:Boris Yeltsin 22 August 1991-1.jpg (https://commons.wikimedia.org/wiki/File:Boris_Yeltsin_22_August_1991-1.jpg)
+  Urheber: ITAR-TASS
+  Lizenz: CC BY 4.0
+  Verwendung: Kapitel 1 und Kapitel 5, Hero
+
+- images/kalter-krieg/udssr-nachfolgestaaten.png
+  Quelle: File:USSR Republics numbered by alphabet.svg (https://commons.wikimedia.org/wiki/File:USSR_Republics_numbered_by_alphabet.svg)
+  Urheber: Aris Katsaris; Saul ip; derivative work: Master Uegly
+  Lizenz: Public domain
+  Verwendung: Kapitel 1, Abschnitt „Die Auflösung der Sowjetunion 1991“
+
+- images/geografie/asien-singapur-hafen.jpg
+  Quelle: File:Port of Singapore.jpg (https://commons.wikimedia.org/wiki/File:Port_of_Singapore.jpg)
+  Urheber: Aaaatu
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Deckblatt Kapitelkarte 2; Kapitel 2, Hero
+
+- images/geografie/europa-rotterdam.jpg
+  Quelle: File:Haven van Rotterdam 01.jpg (https://commons.wikimedia.org/wiki/File:Haven_van_Rotterdam_01.jpg)
+  Urheber: FrDr
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 2, Abschnitt „Globale Lieferketten und Containerlogistik“
+
+- images/geografie/asien-shanghai.jpg
+  Quelle: File:Pudong Shanghai November 2017.jpg (https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017.jpg)
+  Urheber: King of Hearts
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 2, Abschnitt „Der wirtschaftliche Aufstieg Chinas“
+
+- images/geografie/nordamerika-nyc.jpg
+  Quelle: File:Lower Manhattan from Jersey City November 2014 panorama 3.jpg (https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg)
+  Lizenz: CC BY-SA 3.0
+  Verwendung: Kapitel 2, Abschnitt „Die globale Finanzkrise 2008“
+
+- images/geografie/klima-gletscher.jpg
+  Quelle: File:Aletschgletscher-Eggishorn.jpg (https://commons.wikimedia.org/wiki/File:Aletschgletscher-Eggishorn.jpg)
+  Urheber: Tobias Alt, Tobi 87
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Deckblatt Kapitelkarte 4; Kapitel 4, Hero
+
+- images/geografie/klima-keeling.jpg
+  Quelle: File:Keeling Curve up-to-date - MLO record.png (https://commons.wikimedia.org/wiki/File:Keeling_Curve_up-to-date_-_MLO_record.png)
+  Urheber: Scripps Institution of Oceanography at UC San Diego
+  Lizenz: CC BY 4.0
+  Verwendung: Kapitel 4, Abschnitt „Die Klimakrise als globale Herausforderung“
+
+- images/geografie/suedamerika-lithium-atacama.jpg
+  Quelle: File:ISS-64 Salar de Atacama salt works, Chile.jpg (https://commons.wikimedia.org/wiki/File:ISS-64_Salar_de_Atacama_salt_works,_Chile.jpg)
+  Urheber: NASA
+  Lizenz: Public domain
+  Verwendung: Kapitel 4, Abschnitt „Rekordtemperaturen, Extremwetter und Energiewende“
+
+Neu von Wikimedia Commons heruntergeladene Bilder (auf max. 1920 px Breite skaliert):
+
+- blue-marble.png
+  Quelle: File:Blue Marble 2002.png (https://commons.wikimedia.org/wiki/File:Blue_Marble_2002.png)
+  Urheber: NASA’s Terra satellite for the MODIS imageries, combined by Meow. Credit: NASA Goddard Space Flight Center Image by Reto Stöckli (land surface, shallow water, clouds). Enhancements by Robert Simmon (ocean color, compositing, 3D globes, animation). Data and technical support: MODIS Land Group; MODIS Science Data Support Team; MODIS Atmosphere Group; MODIS Ocean Group Additional data: USGS EROS Data Center (topography); USGS Terrestrial Remote Sensing Flagstaff Field Center (Antarctica); Defense Meteorological Satellite Program (city lights).
+  Lizenz: Public domain
+  Auflösung: 1920x960 px
+  Verwendung: Deckblatt welt-seit-1990.html, Hero
+
+- vereinigung-reichstag.jpg
+  Quelle: File:Bundesarchiv Bild 183-1990-1003-400, Berlin, deutsche Vereinigung, vor dem Reichstag.jpg (https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-1003-400,_Berlin,_deutsche_Vereinigung,_vor_dem_Reichstag.jpg)
+  Urheber: Peer Grimm
+  Lizenz: CC BY-SA 3.0 de
+  Auflösung: 736x487 px
+  Verwendung: Deckblatt Kapitelkarte 1; Kapitel 1, Abschnitt „Die deutsche Wiedervereinigung 1990“
+
+- sept11-ground-zero.jpg
+  Quelle: File:FEMA - 5399 - Photograph by Andrea Booher taken on 09-28-2001 in New York.jpg (https://commons.wikimedia.org/wiki/File:FEMA_-_5399_-_Photograph_by_Andrea_Booher_taken_on_09-28-2001_in_New_York.jpg)
+  Urheber: Andrea Booher
+  Lizenz: Public domain
+  Auflösung: 1920x1251 px
+  Verwendung: Kapitel 1; Kapitel 5, Steckbrief „11. September 2001“
+
+- mandela-1994.jpg
+  Quelle: File:Nelson Mandela 1994.jpg (https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg)
+  Urheber: Kingkongphoto & www.celebrity-photos.com from Laurel
+  Lizenz: CC BY-SA 2.0
+  Auflösung: 1500x1940 px
+  Verwendung: Kapitel 1 (Hochformat); Kapitel 5, Steckbrief „Nelson Mandela“
+
+- sarajevo-garbage.jpg
+  Quelle: File:Sarajevo siege garbage.jpg (https://commons.wikimedia.org/wiki/File:Sarajevo_siege_garbage.jpg)
+  Urheber: Christian Maréchal
+  Lizenz: CC BY 3.0
+  Auflösung: 1920x1366 px
+  Verwendung: Kapitel 1, Abschnitt „Die Jugoslawienkriege“
+
+- srebrenica-memorial.jpg
+  Quelle: File:Srebrenica massacre memorial gravestones 2009 1.jpg (https://commons.wikimedia.org/wiki/File:Srebrenica_massacre_memorial_gravestones_2009_1.jpg)
+  Urheber: Michael Büker
+  Lizenz: CC BY-SA 3.0
+  Auflösung: 1920x1140 px
+  Verwendung: Kapitel 1, Abschnitt „Die Jugoslawienkriege“
+
+- maastricht-vertrag.jpg
+  Quelle: File:The Treaty of Maastricht on display in Rome, 1997 (clip 1).jpg (https://commons.wikimedia.org/wiki/File:The_Treaty_of_Maastricht_on_display_in_Rome,_1997_(clip_1).jpg)
+  Urheber: European Commission
+  Lizenz: CC BY 3.0
+  Auflösung: 1920x1080 px
+  Verwendung: Deckblatt Kapitelkarte 5; Kapitel 5, Steckbrief „Vertrag von Maastricht 1992“
+
+- euro-muenzen.jpg
+  Quelle: File:Euro coins and banknotes.jpg (https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes.jpg)
+  Urheber: Avij (talk · contribs)
+  Lizenz: Public domain
+  Auflösung: 1920x1440 px
+  Verwendung: Kapitel 1, Abschnitt „Die europäische Integration“
+
+- tahrir-2011.jpg
+  Quelle: File:Tahrir Square during 8 February 2011.jpg (https://commons.wikimedia.org/wiki/File:Tahrir_Square_during_8_February_2011.jpg)
+  Urheber: Mona
+  Lizenz: CC BY 2.0
+  Auflösung: 1600x1200 px
+  Verwendung: Kapitel 1, Abschnitt „Der Arabische Frühling 2011 und der Syrienkrieg“
+
+- altenwerder.jpg
+  Quelle: File:WP Ahoi, Container Terminal Altenwerder, Hamburg (P1080529).jpg (https://commons.wikimedia.org/wiki/File:WP_Ahoi,_Container_Terminal_Altenwerder,_Hamburg_(P1080529).jpg)
+  Urheber: Matti Blume
+  Lizenz: CC BY-SA 4.0
+  Auflösung: 1920x1280 px
+  Verwendung: Kapitel 2, Abschnitt „Globale Lieferketten und Containerlogistik“
+
+- lehman-quer.jpg
+  Quelle: File:Lehman Brothers-NYC-20080915.jpg (https://commons.wikimedia.org/wiki/File:Lehman_Brothers-NYC-20080915.jpg)
+  Urheber: Robert Scoble
+  Lizenz: CC BY 2.0
+  Auflösung: 1920x1280 px
+  Verwendung: Kapitel 2, Abschnitt „Die globale Finanzkrise 2008“
+
+- deng-carter.jpg
+  Quelle: File:Deng Xiaoping and Jimmy Carter at the arrival ceremony for the Vice Premier of China. - NARA - 183157-restored(cropped).jpg (https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored(cropped).jpg)
+  Urheber: Unknown authorUnknown author
+  Lizenz: Public domain
+  Auflösung: 956x1203 px
+  Verwendung: Kapitel 2, Abschnitt „Der wirtschaftliche Aufstieg Chinas“ (Hochformat)
+
+- cern-server.jpg
+  Quelle: File:CERN-first-server-p1030757.jpg (https://commons.wikimedia.org/wiki/File:CERN-first-server-p1030757.jpg)
+  Urheber: Rama
+  Lizenz: CC BY-SA 2.0 fr
+  Auflösung: 1920x1364 px
+  Verwendung: Deckblatt Kapitelkarte 3; Kapitel 3, Abschnitt „Das World Wide Web“
+
+- berners-lee-2012.jpg
+  Quelle: File:Tim Berners-Lee 2012.jpg (https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_2012.jpg)
+  Urheber: cellanr
+  Lizenz: CC BY-SA 2.0
+  Auflösung: 1304x1425 px
+  Verwendung: Kapitel 5, Steckbrief „Tim Berners-Lee“ (Hochformat)
+
+- iphone.jpg
+  Quelle: File:Apple iPhone.jpg (https://commons.wikimedia.org/wiki/File:Apple_iPhone.jpg)
+  Urheber: Pangkakit at Japanese Wikipedia
+  Lizenz: CC BY 2.5
+  Auflösung: 1920x1440 px
+  Verwendung: Kapitel 3, Abschnitt „Das Smartphone und das mobile Internet“
+
+- server-room.jpg
+  Quelle: File:Server Room (22397102849).jpg (https://commons.wikimedia.org/wiki/File:Server_Room_(22397102849).jpg)
+  Urheber: Carl Lender from Sunrise, USA
+  Lizenz: CC BY 2.0
+  Auflösung: 1920x1280 px
+  Verwendung: Kapitel 3, Hero
+
+- paris-cop21.jpg
+  Quelle: File:French Minister Royal Looks on as Secretary Kerry, With His Granddaughter, Walks Across the Stage to Signing the COP21 Climate Change Agreement on Earth Day in New York (26307463510).jpg (https://commons.wikimedia.org/wiki/File:French_Minister_Royal_Looks_on_as_Secretary_Kerry,_With_His_Granddaughter,_Walks_Across_the_Stage_to_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26307463510).jpg)
+  Urheber: U.S. Department of State from United States
+  Lizenz: Public domain
+  Auflösung: 1920x1280 px
+  Verwendung: Kapitel 4; Kapitel 5, Steckbrief „Pariser Klimaabkommen 2015“
+
+- covid-impfung.jpg
+  Quelle: File:Covid vaccination booths in Poitiers (France).jpg (https://commons.wikimedia.org/wiki/File:Covid_vaccination_booths_in_Poitiers_(France).jpg)
+  Urheber: Nacaru
+  Lizenz: CC BY-SA 4.0
+  Auflösung: 1920x1437 px
+  Verwendung: Kapitel 4, Abschnitt „Die COVID-19-Pandemie 2020–2023“
+
+- kyjiw-metro.jpg
+  Quelle: File:People on a metro station during Russian invasion, Kyiv, 2022.jpg (https://commons.wikimedia.org/wiki/File:People_on_a_metro_station_during_Russian_invasion,_Kyiv,_2022.jpg)
+  Urheber: Kyiv City Council
+  Lizenz: CC BY 4.0
+  Auflösung: 1292x654 px
+  Verwendung: Kapitel 4, Abschnitt „Russlands Großinvasion in der Ukraine ab 2022“; Kapitel 5, Steckbrief „24. Februar 2022“
+
+- merkel-2019.jpg
+  Quelle: File:Angela Merkel 2019 (cropped).jpg (https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_(cropped).jpg)
+  Urheber: Raimond Spekking
+  Lizenz: CC BY-SA 4.0
+  Auflösung: 1554x2209 px
+  Verwendung: Kapitel 5, Steckbrief „Angela Merkel“ (Hochformat)
+
+- kariko-1.jpg
+  Quelle: File:Katalin Karikó by Michel 3662809-16-24.jpg (https://commons.wikimedia.org/wiki/File:Katalin_Karik%C3%B3_by_Michel_3662809-16-24.jpg)
+  Urheber: Christopher Michel
+  Lizenz: CC BY-SA 4.0
+  Auflösung: 1920x2688 px
+  Verwendung: Kapitel 5, Steckbrief „Katalin Karikó“ (Hochformat)
