@@ -691,3 +691,8 @@ body.theme-wikingerzeit {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
+
+/* Mobil: Randspalte steht im normalen Seitenfluss und verdeckt den Artikel nicht */
+@media (max-width: 900px) {
+  body.theme-wikingerzeit .wik-aside { position: static; top: auto; }
+}

@@ -577,8 +577,14 @@ body.theme-maya-azteken-inka .footer { border-top: 1px solid rgba(227, 185, 85, 
 
 /* Mobile: breite Tabellen (Zeittafel, Vergleiche) horizontal scrollbar statt gequetscht */
 @media (max-width: 780px) {
-  body.theme-maya-azteken-inka .mai-zeittafel { min-width: 680px; }
-  body.theme-maya-azteken-inka .mai-table-wrap { max-width: 100%; }
+  body.theme-maya-azteken-inka table.mai-zeittafel { min-width: 680px; }
+  body.theme-maya-azteken-inka .mai-table-wrap {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }
 
 /* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Motiv wie bei den älteren Themen
@@ -591,4 +597,21 @@ body.theme-maya-azteken-inka {
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
+}
+
+/* Mobil: lange Badges dürfen umbrechen, damit nichts über den Rand ragt */
+@media (max-width: 780px) {
+  body.theme-maya-azteken-inka .mai-badge {
+    white-space: normal;
+    max-width: 100%;
+    box-sizing: border-box;
+    border-radius: 14px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Mobil: Randspalte steht im normalen Seitenfluss und verdeckt den Artikel nicht */
+@media (max-width: 900px) {
+  body.theme-maya-azteken-inka .mai-aside { position: static; top: auto; }
 }

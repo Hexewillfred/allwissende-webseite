@@ -736,3 +736,8 @@ body.theme-welt-seit-1990 {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
+
+/* Mobil: Randspalte steht im normalen Seitenfluss und verdeckt den Artikel nicht */
+@media (max-width: 900px) {
+  body.theme-welt-seit-1990 .w90-aside { position: static; top: auto; }
+}

@@ -718,3 +718,8 @@ body.theme-aufstieg-der-usa {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
+
+/* Mobil: Randspalte steht im normalen Seitenfluss und verdeckt den Artikel nicht */
+@media (max-width: 900px) {
+  body.theme-aufstieg-der-usa .usa-aside { position: static; top: auto; }
+}

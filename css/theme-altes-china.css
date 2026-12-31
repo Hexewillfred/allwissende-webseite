@@ -644,3 +644,20 @@ body.theme-altes-china {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
+
+/* Mobil: lange Badges dürfen umbrechen, damit nichts über den Rand ragt */
+@media (max-width: 780px) {
+  body.theme-altes-china .ac-badge {
+    white-space: normal;
+    max-width: 100%;
+    box-sizing: border-box;
+    border-radius: 14px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Mobil: Randspalte steht im normalen Seitenfluss und verdeckt den Artikel nicht */
+@media (max-width: 900px) {
+  body.theme-altes-china .ac-aside { position: static; top: auto; }
+}

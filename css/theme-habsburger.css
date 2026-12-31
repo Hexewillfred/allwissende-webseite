@@ -651,3 +651,8 @@ body.theme-habsburger {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
+
+/* Mobil: Randspalte steht im normalen Seitenfluss und verdeckt den Artikel nicht */
+@media (max-width: 900px) {
+  body.theme-habsburger .habs-aside { position: static; top: auto; }
+}
