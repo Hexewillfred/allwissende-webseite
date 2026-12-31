@@ -639,3 +639,15 @@ body.theme-habsburger .habs-zeittafel th:first-child {
 /* Steckbriefe: Bild oben ausrichten statt vertikal zentriert */
 body.theme-habsburger .habs-steckbrief-media { align-items: flex-start; }
 body.theme-habsburger .habs-steckbrief-media figure { align-self: flex-start; }
+
+/* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Motiv wie bei den älteren Themen
+   (Gradient-Overlay über url(...), center / cover, fixed). */
+body.theme-habsburger {
+  background-image:
+    linear-gradient(180deg, rgba(18, 16, 14, 0.84) 0%, rgba(18, 16, 14, 0.88) 45%, rgba(12, 10, 12, 0.93) 100%),
+    url("../images/habsburger/schloss-belvedere.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

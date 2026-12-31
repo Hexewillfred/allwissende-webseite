@@ -626,3 +626,15 @@ body.theme-mesopotamien .meso-table th { overflow-wrap: anywhere; }
   body.theme-mesopotamien .meso-chapter-head h1,
   body.theme-mesopotamien .meso-masthead h1 { overflow-wrap: anywhere; }
 }
+
+/* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Motiv wie bei den älteren Themen
+   (Gradient-Overlay über url(...), center / cover, fixed). */
+body.theme-mesopotamien {
+  background-image:
+    linear-gradient(180deg, rgba(10, 16, 36, 0.84) 0%, rgba(10, 16, 36, 0.88) 45%, rgba(8, 12, 28, 0.93) 100%),
+    url("../images/mesopotamien/babylon-ruinen.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

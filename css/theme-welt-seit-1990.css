@@ -724,3 +724,15 @@ body.theme-welt-seit-1990 .article-hero img { object-fit: cover; }
   body.theme-welt-seit-1990 .w90-steckbrief .w90-table td,
   body.theme-welt-seit-1990 .w90-steckbrief .w90-table th { overflow-wrap: break-word; }
 }
+
+/* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Motiv wie bei den älteren Themen
+   (Gradient-Overlay über url(...), center / cover, fixed). */
+body.theme-welt-seit-1990 {
+  background-image:
+    linear-gradient(180deg, rgba(20, 24, 29, 0.84) 0%, rgba(20, 24, 29, 0.88) 45%, rgba(13, 16, 21, 0.93) 100%),
+    url("../images/welt-seit-1990/altenwerder.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

@@ -632,3 +632,15 @@ body.theme-altes-china .ac-sources a, body.theme-altes-china .ac-sources li { ov
 
 /* Steckbrief-Bilder oben ausrichten */
 body.theme-altes-china .ac-steckbrief-media { align-items: flex-start; }
+
+/* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Motiv wie bei den älteren Themen
+   (Gradient-Overlay über url(...), center / cover, fixed). */
+body.theme-altes-china {
+  background-image:
+    linear-gradient(180deg, rgba(16, 17, 20, 0.84) 0%, rgba(16, 17, 20, 0.88) 45%, rgba(10, 11, 13, 0.93) 100%),
+    url("../images/altes-china/suzhou.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

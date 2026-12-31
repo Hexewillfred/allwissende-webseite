@@ -706,3 +706,15 @@ body.theme-aufstieg-der-usa .usa-steckbrief-media { align-items: flex-start; }
   }
   body.theme-aufstieg-der-usa .usa-steckbrief .usa-table td { overflow-wrap: break-word; }
 }
+
+/* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Motiv wie bei den älteren Themen
+   (Gradient-Overlay über url(...), center / cover, fixed). */
+body.theme-aufstieg-der-usa {
+  background-image:
+    linear-gradient(180deg, rgba(7, 12, 26, 0.84) 0%, rgba(7, 12, 26, 0.88) 45%, rgba(5, 9, 20, 0.93) 100%),
+    url("../images/aufstieg-der-usa/gettysburg-cemetery2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

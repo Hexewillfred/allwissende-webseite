@@ -671,3 +671,15 @@ body.theme-mongolisches-weltreich .mong-steckbrief--ort { border-top-color: #c49
 body.theme-mongolisches-weltreich .mong-zeittafel td:first-child { color: #dcb86a; }
 body.theme-mongolisches-weltreich .mong-fact:nth-child(4n+3),
 body.theme-mongolisches-weltreich .mong-fact:nth-child(4n+4) { border-top-color: #5b86b8; }
+
+/* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Motiv wie bei den älteren Themen
+   (Gradient-Overlay über url(...), center / cover, fixed). */
+body.theme-mongolisches-weltreich {
+  background-image:
+    linear-gradient(180deg, rgba(21, 24, 29, 0.84) 0%, rgba(21, 24, 29, 0.88) 45%, rgba(14, 16, 22, 0.93) 100%),
+    url("../images/mongolisches-weltreich/soltaniyeh-mausoleum-oeldscheitu.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
