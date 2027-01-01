@@ -1,0 +1,683 @@
+/* Afrikanische Reiche – Sahel-Ocker / Lehm-Terrakotta / Gold von Mali / Savannen-Olive
+   Eigene Theme-Datei (css/theme-afrikanische-reiche.css), damit css/styles.css unberührt bleibt. */
+
+body.theme-afrikanische-reiche {
+  --bg: #14100b;
+  --surface: #221a12;
+  --surface-2: #2c2218;
+  --text: #efe4d2;
+  --muted: #c4b59f;
+  --accent: #d9ad45;
+  --accent-soft: rgba(217, 173, 69, 0.16);
+  --ar-nacht: #14100b;
+  --ar-lehm: #2a1f15;
+  --ar-gold: #d9ad45;
+  --ar-gold-hell: #f1d58a;
+  --ar-terrakotta: #a4502f;
+  --ar-terrakotta-hell: #e3a077;
+  --ar-olive: #7d8440;
+  --ar-olive-hell: #bcc47a;
+  --border: rgba(217, 173, 69, 0.3);
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+body.theme-afrikanische-reiche .topbar {
+  background: rgba(20, 15, 10, 0.94);
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(90deg, var(--ar-terrakotta), var(--ar-gold), var(--ar-olive)) 1;
+}
+body.theme-afrikanische-reiche .brand-mark {
+  background: linear-gradient(135deg, #b8862e, #f1d58a);
+  color: #1d140b;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+body.theme-afrikanische-reiche .nav a:hover,
+body.theme-afrikanische-reiche .nav a.active {
+  background: var(--accent-soft);
+  color: var(--ar-gold-hell);
+}
+body.theme-afrikanische-reiche .breadcrumb a { color: var(--ar-gold-hell); }
+body.theme-afrikanische-reiche a { overflow-wrap: anywhere; }
+body.theme-afrikanische-reiche strong { color: #f8efdc; }
+body.theme-afrikanische-reiche .ar-prose em { color: #e2c99a; }
+
+/* Badges: Kapitel 1 … Kapitel 6, umbrechend bei Bedarf, Label einzeilig */
+body.theme-afrikanische-reiche .ar-badge {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  white-space: nowrap;
+  padding: 0.3rem 0.95rem;
+  border-radius: 4px;
+  border: 1px solid var(--ar-gold);
+  background: linear-gradient(180deg, rgba(164, 80, 47, 0.85), rgba(164, 80, 47, 0.9));
+  color: var(--ar-gold-hell);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.45;
+  box-shadow: inset 0 0 0 2px rgba(20, 15, 10, 0.55), inset 0 0 0 3px rgba(217, 173, 69, 0.45);
+}
+
+/* Deckblatt: Titeltafel über dem unbeschnittenen Querformat-Hero, gerahmt wie eine Lehmfassade */
+body.theme-afrikanische-reiche .ar-cover-head {
+  margin-top: 0.6rem;
+  padding: 1.6rem 2rem 1.5rem;
+  border-radius: 14px 14px 4px 4px;
+  border: 1px solid rgba(217, 173, 69, 0.45);
+  border-top: 6px solid var(--ar-terrakotta);
+  background:
+    linear-gradient(135deg, rgba(74, 46, 26, 0.95), rgba(34, 26, 18, 0.96) 60%, rgba(20, 15, 10, 0.97));
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+}
+body.theme-afrikanische-reiche .ar-cover-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.8rem;
+  margin-bottom: 0.8rem;
+}
+body.theme-afrikanische-reiche .ar-cover-epoch {
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ar-olive-hell);
+}
+body.theme-afrikanische-reiche .ar-cover-head h1 {
+  margin: 0;
+  max-width: 30ch;
+  font-size: clamp(1.65rem, 3.3vw, 2.75rem);
+  line-height: 1.14;
+  color: #fbf3e2;
+}
+body.theme-afrikanische-reiche .ar-cover-lead {
+  margin: 0.8rem 0 0;
+  max-width: 70ch;
+  color: #e2c99a;
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+body.theme-afrikanische-reiche .ar-hero-cover {
+  margin: 0.9rem 0 0;
+  border-radius: 4px 4px 14px 14px;
+  overflow: hidden;
+  border: 1px solid rgba(217, 173, 69, 0.5);
+  border-bottom: 6px solid var(--ar-gold);
+  background: #0d0a07;
+  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.55);
+}
+body.theme-afrikanische-reiche .ar-hero-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+body.theme-afrikanische-reiche .ar-hero-cover figcaption {
+  padding: 0.65rem 1.1rem 0.75rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--muted);
+  background: rgba(34, 26, 18, 0.97);
+}
+@media (max-width: 700px) {
+  body.theme-afrikanische-reiche .ar-cover-head { padding: 1.15rem 1.1rem 1.2rem; }
+  body.theme-afrikanische-reiche .ar-cover-head h1 { max-width: none; }
+}
+
+/* Kapitelkopf: Lehmtafel mit Terrakotta-Sockel */
+body.theme-afrikanische-reiche .ar-chapter-head {
+  position: relative;
+  margin-top: 0.4rem;
+  padding: 1.5rem 1.8rem 1.5rem 2.2rem;
+  border-radius: 12px 12px 4px 4px;
+  border: 1px solid rgba(217, 173, 69, 0.45);
+  border-bottom: 5px solid var(--ar-terrakotta);
+  background:
+    linear-gradient(90deg, rgba(164, 80, 47, 0.42), rgba(44, 34, 24, 0.94) 55%, rgba(20, 15, 10, 0.96)),
+    #14100b;
+  box-shadow: inset 0 0 0 3px rgba(20, 15, 10, 0.6), inset 0 0 0 4px rgba(217, 173, 69, 0.25);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 0.9rem;
+}
+body.theme-afrikanische-reiche .ar-chapter-topic {
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ar-olive-hell);
+  font-weight: 700;
+}
+body.theme-afrikanische-reiche .ar-chapter-head h1 {
+  flex-basis: 100%;
+  margin: 0.2rem 0 0;
+  font-size: clamp(1.45rem, 2.5vw, 2.15rem);
+  color: #fbf3e2;
+  line-height: 1.22;
+}
+@media (max-width: 600px) {
+  body.theme-afrikanische-reiche .ar-chapter-head { padding: 1.1rem 1rem 1.1rem 1.2rem; border-left-width: 6px; }
+}
+
+/* Kapitel-Hero: Bild vollständig zeigen, nichts beschneiden */
+body.theme-afrikanische-reiche .article-hero.ar-hero {
+  border: 1px solid rgba(217, 173, 69, 0.45);
+  background: #0d0a07;
+  margin-top: 1.3rem;
+  border-radius: 6px;
+  overflow: hidden;
+}
+body.theme-afrikanische-reiche .article-hero.ar-hero img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 560px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+body.theme-afrikanische-reiche .article-hero.ar-hero .caption {
+  background: rgba(44, 34, 24, 0.97);
+  border-top: 1px solid rgba(217, 173, 69, 0.3);
+  color: var(--muted);
+}
+
+/* Abschnittsüberschriften: keine Rauten, kein Deko-Symbol */
+body.theme-afrikanische-reiche .ar-section-title {
+  font-size: 1.34rem;
+  color: var(--ar-gold-hell);
+  margin: 2.1rem 0 0.95rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(217, 173, 69, 0.35);
+}
+body.theme-afrikanische-reiche .ar-section-title::before,
+body.theme-afrikanische-reiche .ar-prose h2::before,
+body.theme-afrikanische-reiche h2::before,
+body.theme-afrikanische-reiche h3::before { content: none; }
+
+/* Faktenband: Desktop max. 4 Spalten, mobil max. 2; Farben streng abwechselnd */
+body.theme-afrikanische-reiche .ar-fact-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+body.theme-afrikanische-reiche .ar-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.95rem 1rem 1rem;
+  border-radius: 4px;
+  border: 1px solid rgba(217, 173, 69, 0.32);
+  min-width: 0;
+}
+body.theme-afrikanische-reiche .ar-fact:nth-child(odd) {
+  background: linear-gradient(180deg, rgba(52, 40, 28, 0.96), rgba(34, 26, 18, 0.97));
+  border-top: 4px solid var(--ar-gold);
+}
+body.theme-afrikanische-reiche .ar-fact:nth-child(even) {
+  background: linear-gradient(180deg, rgba(164, 80, 47, 0.96), rgba(44, 34, 24, 0.97));
+  border-top: 4px solid var(--ar-olive-hell);
+}
+body.theme-afrikanische-reiche .ar-fact-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ar-gold-hell);
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+body.theme-afrikanische-reiche .ar-fact:nth-child(even) .ar-fact-label { color: var(--ar-terrakotta-hell); }
+body.theme-afrikanische-reiche .ar-fact-value {
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #fbf3e2;
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+body.theme-afrikanische-reiche .ar-fact-note {
+  font-size: 0.83rem;
+  color: var(--muted);
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+@media (max-width: 900px) {
+  body.theme-afrikanische-reiche .ar-fact-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 340px) {
+  body.theme-afrikanische-reiche .ar-fact-bar { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Überblickstext */
+body.theme-afrikanische-reiche .ar-intro {
+  margin-top: 1.8rem;
+  padding: 1.5rem 1.8rem;
+  border-radius: 6px;
+  background: rgba(44, 34, 24, 0.93);
+  border: 1px solid rgba(217, 173, 69, 0.3);
+  border-top: 3px solid var(--ar-gold);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+body.theme-afrikanische-reiche .ar-intro p + p { margin-top: 0.9rem; }
+body.theme-afrikanische-reiche .ar-intro p { color: #e8dcc6; }
+
+/* Tabellen */
+body.theme-afrikanische-reiche .ar-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 1.15rem 0 1.35rem;
+  border-radius: 6px;
+  border: 1px solid rgba(217, 173, 69, 0.38);
+  background: rgba(20, 15, 10, 0.93);
+  -webkit-overflow-scrolling: touch;
+}
+body.theme-afrikanische-reiche .ar-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #e9dfcc;
+}
+body.theme-afrikanische-reiche .ar-table th,
+body.theme-afrikanische-reiche .ar-table td {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(164, 80, 47, 0.6);
+}
+body.theme-afrikanische-reiche .ar-table th {
+  background: linear-gradient(180deg, rgba(164, 80, 47, 0.75), rgba(164, 80, 47, 0.8));
+  color: var(--ar-gold-hell);
+  font-weight: 700;
+  border-bottom: 2px solid rgba(217, 173, 69, 0.55);
+}
+body.theme-afrikanische-reiche .ar-table tbody tr:nth-child(even) td { background: rgba(217, 173, 69, 0.05); }
+body.theme-afrikanische-reiche .ar-zeittafel td:first-child {
+  white-space: nowrap;
+  color: var(--ar-gold-hell);
+  font-weight: 700;
+}
+
+/* Kapitelkarten: zwei Spalten mit breiten Zeilenkarten, Bild links, Text rechts */
+body.theme-afrikanische-reiche .ar-chapter-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+body.theme-afrikanische-reiche .ar-chapter-item { min-width: 0; }
+body.theme-afrikanische-reiche .ar-chapter-card {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+  height: 100%;
+  overflow: hidden;
+  border-radius: 12px 4px 12px 4px;
+  border: 1px solid rgba(217, 173, 69, 0.4);
+  border-left: 5px solid var(--ar-terrakotta);
+  background: linear-gradient(135deg, rgba(52, 40, 28, 0.96), rgba(24, 18, 12, 0.97));
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+body.theme-afrikanische-reiche .ar-chapter-item:nth-child(even) .ar-chapter-card { border-left-color: var(--ar-olive); }
+body.theme-afrikanische-reiche .ar-chapter-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--ar-gold-hell);
+}
+body.theme-afrikanische-reiche .ar-chapter-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 0.6rem;
+  background: #0d0a07;
+  border-right: 2px solid rgba(217, 173, 69, 0.45);
+}
+body.theme-afrikanische-reiche .ar-chapter-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+body.theme-afrikanische-reiche .ar-chapter-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.95rem 1.05rem 1.05rem;
+  min-width: 0;
+}
+body.theme-afrikanische-reiche .ar-chapter-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+body.theme-afrikanische-reiche .ar-chapter-idx {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  white-space: nowrap;
+  padding: 0.12rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(164, 80, 47, 0.55);
+  border: 1px solid rgba(217, 173, 69, 0.65);
+  color: var(--ar-gold-hell);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+body.theme-afrikanische-reiche .ar-chapter-kicker {
+  font-size: 0.78rem;
+  color: var(--ar-olive-hell);
+  font-weight: 600;
+}
+body.theme-afrikanische-reiche .ar-chapter-title {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: #fbf3e2;
+  line-height: 1.3;
+}
+body.theme-afrikanische-reiche .ar-chapter-desc {
+  font-size: 0.88rem;
+  color: #cfc2ad;
+  line-height: 1.5;
+}
+body.theme-afrikanische-reiche .ar-chapter-more {
+  margin-top: auto;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ar-gold-hell);
+}
+@media (max-width: 1080px) {
+  body.theme-afrikanische-reiche .ar-chapter-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 620px) {
+  body.theme-afrikanische-reiche .ar-chapter-card { grid-template-columns: minmax(0, 1fr); }
+  body.theme-afrikanische-reiche .ar-chapter-media { border-right: 0; border-bottom: 2px solid rgba(217, 173, 69, 0.45); }
+  body.theme-afrikanische-reiche .ar-chapter-media img { height: auto; min-height: 0; }
+}
+
+/* Querverweise */
+body.theme-afrikanische-reiche .ar-related {
+  margin-top: 1.8rem;
+  padding: 1rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(125, 132, 64, 0.6);
+  background: rgba(164, 80, 47, 0.2);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.7rem;
+  align-items: center;
+}
+body.theme-afrikanische-reiche .ar-related strong { color: var(--ar-olive-hell); margin-right: 0.3rem; }
+body.theme-afrikanische-reiche .ar-related a {
+  padding: 0.3rem 0.75rem;
+  border-radius: 4px;
+  background: rgba(44, 34, 24, 0.92);
+  border: 1px solid rgba(217, 173, 69, 0.5);
+  color: var(--ar-gold-hell);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+body.theme-afrikanische-reiche .ar-related a:hover { border-color: var(--ar-gold-hell); color: #fff; }
+
+/* Sprungnavigation */
+body.theme-afrikanische-reiche .jump-nav { flex-wrap: wrap; }
+body.theme-afrikanische-reiche .jump-nav a {
+  background: rgba(164, 80, 47, 0.32);
+  color: #e6d2a2;
+  border: 1px solid rgba(217, 173, 69, 0.32);
+  border-radius: 4px;
+}
+body.theme-afrikanische-reiche .jump-nav a:hover { background: rgba(217, 173, 69, 0.22); color: #fbf3e2; }
+
+/* Artikel-Layout mit Randspalte */
+body.theme-afrikanische-reiche .ar-article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 1.3rem;
+}
+body.theme-afrikanische-reiche .content-panel {
+  background: rgba(44, 34, 24, 0.94);
+  border-color: rgba(217, 173, 69, 0.3);
+  min-width: 0;
+}
+body.theme-afrikanische-reiche .ar-prose { color: #e8dcc6; }
+body.theme-afrikanische-reiche .ar-prose h2 {
+  color: var(--ar-gold-hell);
+  font-size: 1.32rem;
+  margin: 1.9rem 0 0.7rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(217, 173, 69, 0.32);
+  scroll-margin-top: 5rem;
+}
+body.theme-afrikanische-reiche .ar-prose h2:first-child { margin-top: 0; }
+body.theme-afrikanische-reiche .ar-prose h3 { color: var(--ar-olive-hell); margin: 1.3rem 0 0.5rem; }
+body.theme-afrikanische-reiche .ar-prose p + p { margin-top: 0.85rem; }
+body.theme-afrikanische-reiche .ar-prose ul,
+body.theme-afrikanische-reiche .ar-prose ol { margin: 0.7rem 0 0.9rem 1.3rem; }
+body.theme-afrikanische-reiche .ar-prose li + li { margin-top: 0.4rem; }
+body.theme-afrikanische-reiche .ar-prose a { color: var(--ar-gold-hell); text-decoration: underline; text-decoration-color: rgba(217, 173, 69, 0.45); text-underline-offset: 2px; }
+body.theme-afrikanische-reiche .ar-prose a:hover { color: #fbe9b4; }
+body.theme-afrikanische-reiche .ar-sources { overflow-wrap: anywhere; }
+body.theme-afrikanische-reiche .ar-sources li { overflow-wrap: anywhere; word-break: break-word; }
+body.theme-afrikanische-reiche .ar-sources a { overflow-wrap: anywhere; word-break: break-word; }
+
+body.theme-afrikanische-reiche .ar-aside {
+  position: sticky;
+  top: 5rem;
+  padding: 1.1rem 1.15rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(217, 173, 69, 0.38);
+  border-top: 4px solid var(--ar-terrakotta);
+  background: linear-gradient(180deg, rgba(52, 40, 28, 0.95), rgba(44, 34, 24, 0.95));
+  min-width: 0;
+}
+body.theme-afrikanische-reiche .ar-aside h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.05rem;
+  color: var(--ar-gold-hell);
+}
+body.theme-afrikanische-reiche .ar-aside dl { display: grid; gap: 0.55rem; font-size: 0.88rem; margin: 0; }
+body.theme-afrikanische-reiche .ar-aside dt { color: var(--ar-olive-hell); font-weight: 700; }
+body.theme-afrikanische-reiche .ar-aside dd { color: var(--muted); margin: 0.1rem 0 0; }
+body.theme-afrikanische-reiche .ar-aside .ar-aside-nav {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(217, 173, 69, 0.3);
+  font-size: 0.86rem;
+}
+body.theme-afrikanische-reiche .ar-aside .ar-aside-nav a { color: #cfc2ad; text-decoration: none; }
+body.theme-afrikanische-reiche .ar-aside .ar-aside-nav a:hover { color: var(--ar-gold-hell); }
+body.theme-afrikanische-reiche .ar-aside .ar-aside-nav a[aria-current="page"] { color: var(--ar-gold-hell); font-weight: 700; }
+
+/* Abbildungen */
+body.theme-afrikanische-reiche .figure {
+  margin: 1.2rem 0 1.4rem;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(217, 173, 69, 0.45);
+  background: #0d0a07;
+}
+body.theme-afrikanische-reiche .figure img { display: block; width: 100%; height: auto; }
+body.theme-afrikanische-reiche .figure figcaption {
+  padding: 0.6rem 0.9rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  background: rgba(44, 34, 24, 0.97);
+  color: var(--muted);
+  border-top: 1px solid rgba(217, 173, 69, 0.25);
+}
+body.theme-afrikanische-reiche .figure.figure--portrait { max-width: 420px; margin-left: auto; margin-right: auto; }
+body.theme-afrikanische-reiche .figure.figure--portrait img { width: 100%; height: auto; object-fit: contain; }
+body.theme-afrikanische-reiche .figure.figure--square { max-width: 600px; margin-left: auto; margin-right: auto; }
+body.theme-afrikanische-reiche .figure.figure--small { max-width: 420px; margin-left: auto; margin-right: auto; }
+
+/* Steckbriefe: Bild über dem Text wie eine Ikone im Rahmen */
+body.theme-afrikanische-reiche .ar-group-title {
+  margin-top: 1.6rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 4px;
+  border-bottom: 0;
+  background: linear-gradient(90deg, rgba(164, 80, 47, 0.8), rgba(164, 80, 47, 0.08));
+  color: #f1d58a;
+}
+body.theme-afrikanische-reiche .ar-steckbrief {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  margin: 1.6rem 0 2rem;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(217, 173, 69, 0.5);
+  border-left: 6px solid var(--ar-terrakotta);
+  background: linear-gradient(180deg, rgba(52, 40, 28, 0.97), rgba(34, 26, 18, 0.98));
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.42);
+  scroll-margin-top: 5rem;
+}
+body.theme-afrikanische-reiche .ar-steckbrief--ort {
+  border-left-color: var(--ar-olive);
+}
+body.theme-afrikanische-reiche .ar-steckbrief-media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: #0d0a07;
+  border-right: 1px solid rgba(217, 173, 69, 0.35);
+  min-width: 0;
+}
+body.theme-afrikanische-reiche .ar-steckbrief-media figure { margin: 0 0 0.9rem; width: 100%; }
+body.theme-afrikanische-reiche .ar-steckbrief-media figure:last-child { margin-bottom: 0; }
+body.theme-afrikanische-reiche .ar-steckbrief-media figure.figure--small { max-width: 300px; }
+body.theme-afrikanische-reiche .ar-steckbrief-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 3px;
+  border: 2px solid rgba(217, 173, 69, 0.55);
+}
+body.theme-afrikanische-reiche .ar-steckbrief-media figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+body.theme-afrikanische-reiche .ar-steckbrief-body { padding: 1.2rem 1.35rem 1.35rem; min-width: 0; }
+body.theme-afrikanische-reiche .ar-steckbrief-kind {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ar-gold-hell);
+  margin-bottom: 0.35rem;
+}
+body.theme-afrikanische-reiche .ar-steckbrief--ort .ar-steckbrief-kind { color: var(--ar-olive-hell); }
+body.theme-afrikanische-reiche .ar-prose .ar-steckbrief h2,
+body.theme-afrikanische-reiche .ar-steckbrief h2 {
+  margin: 0 0 0.8rem;
+  padding: 0;
+  border: 0;
+  color: #fbf3e2;
+  font-size: 1.35rem;
+}
+body.theme-afrikanische-reiche .ar-steckbrief .ar-table-wrap { margin: 0 0 1rem; }
+body.theme-afrikanische-reiche .ar-steckbrief .ar-table td:first-child { color: var(--ar-gold-hell); font-weight: 600; }
+body.theme-afrikanische-reiche .ar-steckbrief--ort .ar-table td:first-child { color: var(--ar-olive-hell); }
+body.theme-afrikanische-reiche .ar-steckbrief-body > p + p { margin-top: 0.8rem; }
+@media (max-width: 760px) {
+  body.theme-afrikanische-reiche .ar-steckbrief { grid-template-columns: minmax(0, 1fr); }
+  body.theme-afrikanische-reiche .ar-steckbrief-media { border-right: 0; border-bottom: 1px solid rgba(217, 173, 69, 0.35); flex-direction: column; align-items: center; }
+  body.theme-afrikanische-reiche .ar-steckbrief-media figure { max-width: 420px; }
+}
+@media (max-width: 520px) {
+  body.theme-afrikanische-reiche .ar-steckbrief .ar-table td:first-child,
+  body.theme-afrikanische-reiche .ar-steckbrief .ar-table th:first-child {
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    width: 36%;
+  }
+  body.theme-afrikanische-reiche .ar-steckbrief .ar-table td,
+  body.theme-afrikanische-reiche .ar-steckbrief .ar-table th { overflow-wrap: break-word; }
+}
+
+/* Kapitel-Pager */
+body.theme-afrikanische-reiche .chapter-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(217, 173, 69, 0.32);
+}
+body.theme-afrikanische-reiche .chapter-pager a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 100%;
+  padding: 0.65rem 1rem;
+  border-radius: 4px;
+  background: rgba(44, 34, 24, 0.94);
+  border: 1px solid rgba(217, 173, 69, 0.45);
+  color: var(--ar-gold-hell);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+body.theme-afrikanische-reiche .chapter-pager a:hover {
+  border-color: var(--ar-gold-hell);
+  background: rgba(217, 173, 69, 0.14);
+}
+body.theme-afrikanische-reiche .footer { border-top: 1px solid rgba(217, 173, 69, 0.25); padding-top: 1.2rem; }
+
+@media (max-width: 640px) {
+  body.theme-afrikanische-reiche .ar-intro { padding: 1.15rem 1.1rem 1.25rem; }
+  body.theme-afrikanische-reiche .content-panel { padding: 1.15rem 1rem; }
+  body.theme-afrikanische-reiche .ar-table { font-size: 0.84rem; }
+}
+
+/* Mobil: Randspalte steht im normalen Seitenfluss und verdeckt den Artikel nicht */
+@media (max-width: 900px) {
+  body.theme-afrikanische-reiche .ar-article-layout { grid-template-columns: minmax(0, 1fr); }
+  body.theme-afrikanische-reiche .ar-aside { position: static; top: auto; order: 2; }
+}
+
+/* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Trockenmauerwerk
+   der Grossen Umfriedung von Gross-Simbabwe. */
+body.theme-afrikanische-reiche {
+  background-image:
+    linear-gradient(180deg, rgba(20, 15, 10, 0.88) 0%, rgba(26, 19, 12, 0.9) 45%, rgba(13, 10, 7, 0.95) 100%),
+    url("../images/afrikanische-reiche/hintergrund-gross-simbabwe-mauerwerk.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Zeittafel nach Regionen: Kopfzeile in Savannen-Olive */
+body.theme-afrikanische-reiche .ar-zeittafel--regionen th {
+  background: linear-gradient(180deg, rgba(92, 98, 46, 0.85), rgba(58, 62, 30, 0.9));
+  color: #f3f0cf;
+}
+@media (max-width: 520px) {
+  body.theme-afrikanische-reiche .ar-zeittafel td:first-child { white-space: normal; }
+}
+
+/* Kapitel-Hero im Querformat: Bild vollstaendig, Rahmen bleibt sichtbar */
+body.theme-afrikanische-reiche .article-hero.ar-hero img { background: #0d0a07; }
