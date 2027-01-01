@@ -1,0 +1,153 @@
+Bildnachweise — Der Nahostkonflikt (images/nahostkonflikt/)
+Alle neuen Bilder stammen von Wikimedia Commons (Public Domain / CC BY / CC BY-SA).
+Zusätzlich wird in Kapitel 2 das bereits im Repository vorhandene Bild ../kalter-krieg/suezkrise-1956.jpg (Port Said 1956, Public Domain) referenziert.
+
+jerusalem-hintergrund.jpg
+  Titel:   File:2014-06 East Jerusalem 090 (14936890061).jpg
+  Urheber: Edmund Gall
+  Lizenz:  CC BY-SA 2.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:2014-06_East_Jerusalem_090_(14936890061).jpg
+
+jerusalem-altstadt-panorama.jpg
+  Titel:   File:Dome of the Rock seen from the Mount of Olives (12395649153) (cropped).jpg
+  Urheber: askii
+  Lizenz:  CC BY-SA 2.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg
+
+jerusalem-luftbild-altstadt.jpg
+  Titel:   File:Jerusalem-2013(2)-Aerial-Temple Mount-(south exposure).jpg
+  Urheber: Godot13
+  Lizenz:  CC BY-SA 4.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg
+
+jerusalem-um-1900.jpg
+  Titel:   File:Jerusalem um 1900.jpg
+  Urheber: unknown
+  Lizenz:  Public domain
+  Quelle:  https://commons.wikimedia.org/wiki/File:Jerusalem_um_1900.jpg
+
+balfour-erklaerung-1917.jpg
+  Titel:   File:Balfour declaration unmarked.jpg
+  Urheber: United Kingdom Government signed by Arthur Balfour
+  Lizenz:  Public domain
+  Quelle:  https://commons.wikimedia.org/wiki/File:Balfour_declaration_unmarked.jpg
+
+un-teilungsplan-1947.jpg
+  Titel:   File:UN Palestine Partition Versions 1947.jpg
+  Urheber: Zero0000A/RES/181(II)
+  Lizenz:  Public domain
+  Quelle:  https://commons.wikimedia.org/wiki/File:UN_Palestine_Partition_Versions_1947.jpg
+
+unabhaengigkeitserklaerung-1948.jpg
+  Titel:   File:Declaration of State of Israel 1948.jpg
+  Urheber: Rudi Weissenstein
+  Lizenz:  Public domain
+  Quelle:  https://commons.wikimedia.org/wiki/File:Declaration_of_State_of_Israel_1948.jpg
+
+sechstagekrieg-1967-karte.png
+  Titel:   File:Six Day War Territories.svg
+  Urheber: User:Ling.Nut derivative work: Rafy
+  Lizenz:  CC BY-SA 3.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Six_Day_War_Territories.svg
+
+camp-david-1978.jpg
+  Titel:   File:Begin, Carter and Sadat at Camp David 1978.jpg
+  Urheber: Fitz-Patrick, Bill, photographer
+  Lizenz:  Public domain
+  Quelle:  https://commons.wikimedia.org/wiki/File:Begin,_Carter_and_Sadat_at_Camp_David_1978.jpg
+
+friedensvertrag-aegypten-israel-1979.jpg
+  Titel:   File:Flickr - Government Press Office (GPO) - THE TRIPLE HANDSHAKE IN THE PEACE TREATY SIGNING BETWEEN ISRAEL AND EGYPT.jpg
+  Urheber: Yaakov Saar
+  Lizenz:  CC BY-SA 3.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_THE_TRIPLE_HANDSHAKE_IN_THE_PEACE_TREATY_SIGNING_BETWEEN_ISRAEL_AND_EGYPT.jpg
+
+madrider-konferenz-1991.jpg
+  Titel:   File:Middle-east-madrid-conference.jpg
+  Urheber: AinaraGS
+  Lizenz:  CC BY-SA 4.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Middle-east-madrid-conference.jpg
+
+oslo-abkommen-1993.jpg
+  Titel:   File:Bill Clinton, Yitzhak Rabin, Yasser Arafat at the White House 1993-09-13.jpg
+  Urheber: Vince Musi / The White House
+  Lizenz:  Public domain
+  Quelle:  https://commons.wikimedia.org/wiki/File:Bill_Clinton,_Yitzhak_Rabin,_Yasser_Arafat_at_the_White_House_1993-09-13.jpg
+
+oslo-ii-zonen-westjordanland.png
+  Titel:   File:Control status of the West Bank as per the Oslo Accords.svg
+  Urheber: SoWhAt249
+  Lizenz:  CC BY-SA 4.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Control_status_of_the_West_Bank_as_per_the_Oslo_Accords.svg
+
+friedensvertrag-israel-jordanien-1994.jpg
+  Titel:   File:Flickr - Government Press Office (GPO) - PM YITZHAK RABIN AND JORDAN'S KING HUSSEIN SIGN THE PEACE TREATY.jpg
+  Urheber: Yaakov Saar
+  Lizenz:  CC BY-SA 3.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_PM_YITZHAK_RABIN_AND_JORDAN%27S_KING_HUSSEIN_SIGN_THE_PEACE_TREATY.jpg
+
+friedenspalast-den-haag.jpg
+  Titel:   File:Friedenspalast Den Haag (100MP).jpg
+  Urheber: Thomas Wolf, www.foto-tw.de
+  Lizenz:  CC BY-SA 3.0 de
+  Quelle:  https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg
+
+abraham-abkommen-2020.jpg
+  Titel:   File:President Trump and The First Lady Participate in an Abraham Accords Signing Ceremony (cropped).jpg
+  Urheber: The White House from Washington, DC
+  Lizenz:  Public domain
+  Quelle:  https://commons.wikimedia.org/wiki/File:President_Trump_and_The_First_Lady_Participate_in_an_Abraham_Accords_Signing_Ceremony_(cropped).jpg
+
+un-sicherheitsrat-saal.jpg
+  Titel:   File:United Nations Headquarters - Security Council chamber, angled view.jpg
+  Urheber: Jdforrester
+  Lizenz:  CC BY 4.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_angled_view.jpg
+
+naher-osten-topografie-karte.jpg
+  Titel:   File:Middle East topographic map-blank.svg
+  Urheber: Sémhur (talk)
+  Lizenz:  CC BY-SA 4.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Middle_East_topographic_map-blank.svg
+
+david-ben-gurion.jpg
+  Titel:   File:David Ben-Gurion (D597-087).jpg
+  Urheber: Fritz Cohen
+  Lizenz:  Public domain
+  Quelle:  https://commons.wikimedia.org/wiki/File:David_Ben-Gurion_(D597-087).jpg
+
+jassir-arafat.jpg
+  Titel:   File:Leader of the PLO, Yasser Arafat, 1996 Dan Hadani Archive.jpg
+  Urheber: Gideon Markowiz
+  Lizenz:  CC BY 4.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Leader_of_the_PLO,_Yasser_Arafat,_1996_Dan_Hadani_Archive.jpg
+
+jitzchak-rabin.jpg
+  Titel:   File:Yitzhak Rabin 1994 Portrait (3x4 cropped).jpg
+  Urheber: Yaakov Saar
+  Lizenz:  CC BY-SA 3.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Yitzhak_Rabin_1994_Portrait_(3x4_cropped).jpg
+
+anwar-as-sadat.jpg
+  Titel:   File:Anwar Sadat cropped (cropped)(2).jpg
+  Urheber: Unknown authorUnknown author
+  Lizenz:  Public domain
+  Quelle:  https://commons.wikimedia.org/wiki/File:Anwar_Sadat_cropped_(cropped)(2).jpg
+
+gazastreifen-satellit-nasa.jpg
+  Titel:   File:Gaza Strip NASA.PNG
+  Urheber: NASA
+  Lizenz:  Public domain
+  Quelle:  https://commons.wikimedia.org/wiki/File:Gaza_Strip_NASA.PNG
+
+westjordanland-huegel-ramallah.jpg
+  Titel:   File:Judean Hills from Ramallah.jpg
+  Urheber: Anthony Baratier
+  Lizenz:  CC BY-SA 3.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Judean_Hills_from_Ramallah.jpg
+
+golanhoehen-see-genezareth.jpg
+  Titel:   File:Kinneret cropped.jpg
+  Urheber: Zachi Evenor and User:MathKnight
+  Lizenz:  CC BY 2.0
+  Quelle:  https://commons.wikimedia.org/wiki/File:Kinneret_cropped.jpg

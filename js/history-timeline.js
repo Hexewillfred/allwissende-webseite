@@ -68,6 +68,8 @@
       desc: "Hochimperialismus und Wettlauf um Afrika, koloniale Herrschaft und Widerstand, Indien, Bandung und die Unabhängigkeit Afrikas." },
     welt1990: { epoch: "moderne", period: "1990–heute", start: 1990, end: 2026,
       desc: "Wiedervereinigung und Ende der Sowjetunion, Globalisierung, digitale Revolution und KI, Klimakrise, Pandemie und multipolare Welt." },
+    nahostkonflikt: { epoch: "moderne", period: "1917–heute", start: 1917, end: 2026,
+      desc: "Von der Balfour-Erklärung und Mandatszeit über Staatsgründung, Nakba, Kriege und Oslo-Prozess bis zur Gegenwart und den sechs Kernfragen." },
     japan: { epoch: "laengsschnitt", period: "Frühzeit (ab ca. 14.000 v. Chr.) bis 21. Jahrhundert", start: -4000, end: 2026,
       desc: "Längsschnitt von Jōmon und Heian über Samurai und Edo-Zeit bis zu Meiji, Krieg, Nachkriegswunder und Gegenwart." },
     piraterie: { epoch: "laengsschnitt", period: "Antike (ab ca. 1200 v. Chr.) bis 21. Jahrhundert", start: -1200, end: 2026,

@@ -1,0 +1,789 @@
+/* ==========================================================================
+   Theme: Der Nahostkonflikt (body.theme-nahostkonflikt)
+   Sachliches, neutrales Dossier-Layout in Tiefem Schiefer, Kalkstein,
+   Gedämpftem Sand/Ocker und Olivgrau.
+   ========================================================================== */
+
+body.theme-nahostkonflikt {
+  --nk-bg: #14171b;
+  --nk-surface: rgba(24, 28, 34, 0.90);
+  --nk-surface-2: rgba(31, 37, 44, 0.94);
+  --nk-surface-soft: rgba(24, 28, 34, 0.78);
+  --nk-border: rgba(210, 196, 168, 0.22);
+  --nk-border-strong: rgba(210, 196, 168, 0.42);
+  --nk-text: #e8e3d9;
+  --nk-muted: #b6b0a4;
+  --nk-heading: #f5efe3;
+  --nk-sand: #c6a168;
+  --nk-sand-soft: rgba(198, 161, 104, 0.14);
+  --nk-olive: #8ea085;
+  --nk-olive-soft: rgba(142, 160, 133, 0.15);
+  --nk-stone: #d2c4a8;
+
+  /* Basisfarben für globale Komponenten (Topbar, Suche, Footer) */
+  --bg: var(--nk-bg);
+  --surface: #1b2026;
+  --surface-2: #232a32;
+  --text: var(--nk-text);
+  --muted: var(--nk-muted);
+  --accent: var(--nk-sand);
+  --accent-soft: var(--nk-sand-soft);
+  --border: var(--nk-border);
+
+  background-color: var(--nk-bg);
+  background-image:
+    linear-gradient(180deg, rgba(18, 21, 26, 0.85) 0%, rgba(18, 21, 26, 0.89) 48%, rgba(13, 16, 20, 0.94) 100%),
+    url("../images/nahostkonflikt/jerusalem-hintergrund.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: var(--nk-text);
+}
+
+body.theme-nahostkonflikt .topbar {
+  background: rgba(16, 19, 23, 0.90);
+  border-bottom: 1px solid var(--nk-border);
+  backdrop-filter: blur(10px);
+}
+
+body.theme-nahostkonflikt .nav a.active,
+body.theme-nahostkonflikt .nav a:hover {
+  color: var(--nk-stone);
+  border-color: var(--nk-sand);
+}
+
+body.theme-nahostkonflikt main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3.5rem;
+}
+
+body.theme-nahostkonflikt .breadcrumb {
+  margin: 0 0 1.2rem;
+  font-size: 0.9rem;
+  color: var(--nk-muted);
+}
+
+body.theme-nahostkonflikt .breadcrumb a {
+  color: var(--nk-stone);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(210, 196, 168, 0.35);
+}
+
+body.theme-nahostkonflikt .breadcrumb a:hover {
+  color: #ffffff;
+  border-bottom-color: var(--nk-sand);
+}
+
+body.theme-nahostkonflikt a {
+  color: #d9be8e;
+}
+
+body.theme-nahostkonflikt a:hover {
+  color: #f3e4c6;
+}
+
+/* ---------- Deckblatt: Dossier-Masthead ---------- */
+body.theme-nahostkonflikt .nk-cover-hero {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--nk-border-strong);
+  background: #101317;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55);
+  margin-bottom: 1.75rem;
+}
+
+body.theme-nahostkonflikt .nk-cover-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  min-height: 240px;
+  max-height: 440px;
+  overflow: hidden;
+}
+
+body.theme-nahostkonflikt .nk-cover-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  display: block;
+}
+
+body.theme-nahostkonflikt .nk-cover-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16, 19, 23, 0.08) 0%, rgba(16, 19, 23, 0.35) 55%, rgba(16, 19, 23, 0.92) 100%);
+}
+
+body.theme-nahostkonflikt .nk-cover-body {
+  padding: 1.5rem 1.75rem 1.65rem;
+  border-top: 2px solid var(--nk-sand);
+  background: linear-gradient(180deg, rgba(22, 26, 31, 0.96), rgba(18, 22, 27, 0.98));
+}
+
+body.theme-nahostkonflikt .nk-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.75rem;
+}
+
+body.theme-nahostkonflikt .nk-pill {
+  display: inline-block;
+  width: auto;
+  white-space: nowrap;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.7rem;
+  border-radius: 4px;
+  background: var(--nk-sand-soft);
+  color: var(--nk-stone);
+  border: 1px solid rgba(198, 161, 104, 0.45);
+}
+
+body.theme-nahostkonflikt .nk-pill--olive {
+  background: var(--nk-olive-soft);
+  color: #cddbc6;
+  border-color: rgba(142, 160, 133, 0.48);
+}
+
+body.theme-nahostkonflikt .nk-cover-body h1 {
+  margin: 0 0 0.55rem;
+  font-size: clamp(1.85rem, 3.6vw, 2.65rem);
+  line-height: 1.15;
+  color: var(--nk-heading);
+  letter-spacing: -0.01em;
+}
+
+body.theme-nahostkonflikt .nk-cover-sub {
+  margin: 0 0 0.75rem;
+  font-size: 1.04rem;
+  line-height: 1.55;
+  color: var(--nk-stone);
+  max-width: 72ch;
+}
+
+body.theme-nahostkonflikt .nk-cover-caption {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--nk-muted);
+}
+
+/* ---------- Abschnitts-Container & Überschriften (KEINE Rauten!) ---------- */
+body.theme-nahostkonflikt .nk-section {
+  background: var(--nk-surface);
+  border: 1px solid var(--nk-border);
+  border-radius: 12px;
+  padding: 1.65rem 1.75rem;
+  margin-bottom: 1.65rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+}
+
+body.theme-nahostkonflikt .nk-section h2,
+body.theme-nahostkonflikt .nk-article h2 {
+  margin: 0 0 0.95rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--nk-border);
+  font-size: clamp(1.28rem, 2.2vw, 1.55rem);
+  line-height: 1.28;
+  color: var(--nk-heading);
+}
+
+body.theme-nahostkonflikt .nk-article h2 {
+  margin-top: 2.1rem;
+}
+
+body.theme-nahostkonflikt .nk-article h2:first-of-type {
+  margin-top: 0.5rem;
+}
+
+body.theme-nahostkonflikt .nk-prose p {
+  margin: 0 0 1.05rem;
+  line-height: 1.74;
+  color: var(--nk-text);
+  font-size: 1rem;
+}
+
+body.theme-nahostkonflikt .nk-prose p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Faktenband (max. 4 Spalten Desktop / 2 mobil, streng odd/even) ---------- */
+body.theme-nahostkonflikt .nk-facts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.95rem;
+}
+
+body.theme-nahostkonflikt .nk-fact {
+  background: var(--nk-surface-2);
+  border: 1px solid var(--nk-border);
+  border-radius: 9px;
+  padding: 1rem 1.05rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+  min-width: 0;
+}
+
+/* Streng abwechselnde Farbcodierung per :nth-child(odd) / :nth-child(even) */
+body.theme-nahostkonflikt .nk-facts-grid > .nk-fact:nth-child(odd) {
+  border-top: 3px solid var(--nk-sand);
+  background: linear-gradient(180deg, rgba(198, 161, 104, 0.09), rgba(31, 37, 44, 0.94) 55%);
+}
+
+body.theme-nahostkonflikt .nk-facts-grid > .nk-fact:nth-child(even) {
+  border-top: 3px solid var(--nk-olive);
+  background: linear-gradient(180deg, rgba(142, 160, 133, 0.11), rgba(31, 37, 44, 0.94) 55%);
+}
+
+body.theme-nahostkonflikt .nk-facts-grid > .nk-fact:nth-child(odd) .nk-fact-label {
+  color: #dfc08d;
+}
+
+body.theme-nahostkonflikt .nk-facts-grid > .nk-fact:nth-child(even) .nk-fact-label {
+  color: #b4c8aa;
+}
+
+body.theme-nahostkonflikt .nk-fact-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+body.theme-nahostkonflikt .nk-fact-value {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--nk-heading);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+body.theme-nahostkonflikt .nk-fact-source {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--nk-muted);
+  border-top: 1px solid rgba(210, 196, 168, 0.12);
+}
+
+/* ---------- Tabellen-Wrapper (mobil seitlich scrollbar, kein Seitenüberlauf) ---------- */
+body.theme-nahostkonflikt .nk-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--nk-border);
+  border-radius: 9px;
+  background: rgba(18, 22, 27, 0.85);
+  margin: 1.15rem 0 1.35rem;
+}
+
+body.theme-nahostkonflikt .nk-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.52;
+  min-width: 560px;
+}
+
+body.theme-nahostkonflikt .nk-table--wide {
+  min-width: 720px;
+}
+
+body.theme-nahostkonflikt .nk-table th,
+body.theme-nahostkonflikt .nk-table td {
+  padding: 0.72rem 0.85rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(210, 196, 168, 0.14);
+}
+
+body.theme-nahostkonflikt .nk-table thead th {
+  background: rgba(34, 41, 49, 0.96);
+  color: var(--nk-stone);
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--nk-sand);
+}
+
+body.theme-nahostkonflikt .nk-table tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+body.theme-nahostkonflikt .nk-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+body.theme-nahostkonflikt .nk-table td:first-child {
+  font-weight: 600;
+  color: var(--nk-heading);
+}
+
+body.theme-nahostkonflikt .nk-table--timeline td:first-child {
+  white-space: nowrap;
+  color: #dfc08d;
+  width: 96px;
+}
+
+/* ---------- Kapitel-Karten auf dem Deckblatt (Dossier-Liste, keine verschachtelten <a>) ---------- */
+body.theme-nahostkonflikt .nk-chapter-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+body.theme-nahostkonflikt .nk-chapter-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.15rem 1.25rem;
+  border-radius: 10px;
+  background: var(--nk-surface-2);
+  border: 1px solid var(--nk-border);
+  border-left: 4px solid var(--nk-sand);
+  text-decoration: none;
+  color: var(--nk-text);
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+
+body.theme-nahostkonflikt .nk-chapter-card:nth-child(even) {
+  border-left-color: var(--nk-olive);
+}
+
+body.theme-nahostkonflikt .nk-chapter-card:hover,
+body.theme-nahostkonflikt .nk-chapter-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--nk-sand);
+  background: rgba(38, 46, 55, 0.96);
+}
+
+body.theme-nahostkonflikt .nk-chapter-badge {
+  display: inline-block;
+  align-self: flex-start;
+  width: auto;
+  white-space: nowrap;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  background: var(--nk-sand-soft);
+  color: var(--nk-stone);
+  border: 1px solid rgba(198, 161, 104, 0.42);
+}
+
+body.theme-nahostkonflikt .nk-chapter-card:nth-child(even) .nk-chapter-badge {
+  background: var(--nk-olive-soft);
+  color: #cddbc6;
+  border-color: rgba(142, 160, 133, 0.45);
+}
+
+body.theme-nahostkonflikt .nk-chapter-card h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.32;
+  color: var(--nk-heading);
+}
+
+body.theme-nahostkonflikt .nk-chapter-card p {
+  margin: 0;
+  font-size: 0.89rem;
+  line-height: 1.52;
+  color: var(--nk-muted);
+}
+
+body.theme-nahostkonflikt .nk-chapter-more {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--nk-sand);
+}
+
+/* ---------- Kapitelseiten: Zweispaltiges Layout + Randspalte ---------- */
+body.theme-nahostkonflikt .nk-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 268px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+body.theme-nahostkonflikt .nk-article {
+  background: var(--nk-surface);
+  border: 1px solid var(--nk-border);
+  border-radius: 12px;
+  padding: 1.75rem 1.85rem;
+  min-width: 0;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.36);
+}
+
+body.theme-nahostkonflikt .nk-article-header {
+  margin-bottom: 1.35rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--nk-border);
+}
+
+body.theme-nahostkonflikt .nk-article-header h1 {
+  margin: 0.65rem 0 0;
+  font-size: clamp(1.55rem, 3vw, 2.15rem);
+  line-height: 1.2;
+  color: var(--nk-heading);
+}
+
+body.theme-nahostkonflikt .nk-aside {
+  position: sticky;
+  top: 5.2rem;
+  background: var(--nk-surface);
+  border: 1px solid var(--nk-border);
+  border-top: 3px solid var(--nk-olive);
+  border-radius: 12px;
+  padding: 1.2rem 1.15rem;
+  font-size: 0.88rem;
+}
+
+body.theme-nahostkonflikt .nk-aside h2 {
+  margin: 0 0 0.7rem;
+  font-size: 0.92rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--nk-stone);
+  border-bottom: 1px solid var(--nk-border);
+  padding-bottom: 0.45rem;
+}
+
+body.theme-nahostkonflikt .nk-aside dl {
+  margin: 0 0 1rem;
+}
+
+body.theme-nahostkonflikt .nk-aside dt {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #b4c8aa;
+  margin-top: 0.6rem;
+  font-weight: 700;
+}
+
+body.theme-nahostkonflikt .nk-aside dt:first-child {
+  margin-top: 0;
+}
+
+body.theme-nahostkonflikt .nk-aside dd {
+  margin: 0.15rem 0 0;
+  color: var(--nk-text);
+  line-height: 1.45;
+}
+
+body.theme-nahostkonflikt .nk-aside-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  border-top: 1px solid var(--nk-border);
+  padding-top: 0.8rem;
+}
+
+body.theme-nahostkonflikt .nk-aside-nav a {
+  display: block;
+  padding: 0.42rem 0.6rem;
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--nk-muted);
+  line-height: 1.35;
+  font-size: 0.84rem;
+  border: 1px solid transparent;
+}
+
+body.theme-nahostkonflikt .nk-aside-nav a:hover {
+  color: var(--nk-heading);
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--nk-border);
+}
+
+body.theme-nahostkonflikt .nk-aside-nav a[aria-current="page"] {
+  color: var(--nk-heading);
+  background: var(--nk-sand-soft);
+  border-color: rgba(198, 161, 104, 0.45);
+  font-weight: 700;
+}
+
+/* ---------- Abbildungen: Hero (Querformat), Inline & .figure--portrait ---------- */
+body.theme-nahostkonflikt .nk-hero-figure {
+  margin: 0 0 1.5rem;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--nk-border);
+  background: #101317;
+}
+
+body.theme-nahostkonflikt .nk-hero-figure img {
+  width: 100%;
+  height: auto;
+  max-height: 430px;
+  object-fit: cover;
+  object-position: center 25%;
+  display: block;
+}
+
+body.theme-nahostkonflikt .nk-hero-figure figcaption,
+body.theme-nahostkonflikt .nk-figure figcaption {
+  padding: 0.65rem 0.9rem;
+  font-size: 0.82rem;
+  line-height: 1.48;
+  color: var(--nk-muted);
+  background: rgba(16, 19, 23, 0.92);
+  border-top: 1px solid rgba(210, 196, 168, 0.14);
+}
+
+body.theme-nahostkonflikt .nk-figure {
+  margin: 1.4rem 0 1.55rem;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--nk-border);
+  background: #101317;
+}
+
+body.theme-nahostkonflikt .nk-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+body.theme-nahostkonflikt .figure--portrait {
+  max-width: 440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body.theme-nahostkonflikt .figure--portrait img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* ---------- Steckbriefe in Kapitel 6 ---------- */
+body.theme-nahostkonflikt .nk-steckbrief {
+  margin: 1.85rem 0;
+  padding: 1.35rem 1.4rem;
+  border-radius: 11px;
+  background: var(--nk-surface-2);
+  border: 1px solid var(--nk-border);
+  border-left: 4px solid var(--nk-sand);
+}
+
+body.theme-nahostkonflikt .nk-steckbrief--ort {
+  border-left-color: var(--nk-olive);
+}
+
+body.theme-nahostkonflikt .nk-steckbrief h2 {
+  margin-top: 0 !important;
+  margin-bottom: 0.9rem;
+}
+
+body.theme-nahostkonflikt .nk-steckbrief-top {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 1.2rem;
+  align-items: start;
+  margin-bottom: 1.05rem;
+}
+
+body.theme-nahostkonflikt .nk-steckbrief--ort .nk-steckbrief-top {
+  grid-template-columns: 260px minmax(0, 1fr);
+}
+
+body.theme-nahostkonflikt .nk-steckbrief-media {
+  margin: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--nk-border);
+  background: #101317;
+}
+
+body.theme-nahostkonflikt .nk-steckbrief-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+body.theme-nahostkonflikt .nk-steckbrief-media figcaption {
+  padding: 0.45rem 0.6rem;
+  font-size: 0.74rem;
+  line-height: 1.4;
+  color: var(--nk-muted);
+  background: rgba(14, 17, 21, 0.94);
+}
+
+body.theme-nahostkonflikt .nk-eckdaten {
+  margin: 0;
+  background: rgba(18, 22, 27, 0.72);
+  border: 1px solid rgba(210, 196, 168, 0.16);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+}
+
+body.theme-nahostkonflikt .nk-eckdaten-row {
+  display: grid;
+  grid-template-columns: 135px minmax(0, 1fr);
+  gap: 0.45rem 0.8rem;
+  padding: 0.42rem 0;
+  border-bottom: 1px solid rgba(210, 196, 168, 0.11);
+  font-size: 0.9rem;
+  line-height: 1.48;
+}
+
+body.theme-nahostkonflikt .nk-eckdaten-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+body.theme-nahostkonflikt .nk-eckdaten-row:first-child {
+  padding-top: 0;
+}
+
+body.theme-nahostkonflikt .nk-eckdaten dt {
+  font-weight: 700;
+  color: var(--nk-stone);
+  margin: 0;
+}
+
+body.theme-nahostkonflikt .nk-eckdaten dd {
+  margin: 0;
+  color: var(--nk-text);
+  overflow-wrap: break-word;
+}
+
+/* ---------- Quellenliste & Pager ---------- */
+body.theme-nahostkonflikt .nk-sources {
+  margin: 0.8rem 0 0;
+  padding-left: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--nk-muted);
+}
+
+body.theme-nahostkonflikt .nk-sources a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+body.theme-nahostkonflikt .nk-pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--nk-border);
+}
+
+body.theme-nahostkonflikt .nk-pager a {
+  display: inline-block;
+  padding: 0.55rem 0.95rem;
+  border-radius: 7px;
+  border: 1px solid var(--nk-border-strong);
+  background: var(--nk-surface-2);
+  color: var(--nk-stone);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+body.theme-nahostkonflikt .nk-pager a:hover {
+  border-color: var(--nk-sand);
+  background: var(--nk-sand-soft);
+  color: #ffffff;
+}
+
+body.theme-nahostkonflikt .footer {
+  border-top: 1px solid var(--nk-border);
+  background: rgba(14, 17, 21, 0.88);
+  color: var(--nk-muted);
+}
+
+/* ---------- Responsive (Tablet & Mobil 390 px: 0 Überlauf!) ---------- */
+@media (max-width: 900px) {
+  body.theme-nahostkonflikt .nk-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.theme-nahostkonflikt .nk-aside {
+    position: static;
+    top: auto;
+  }
+  body.theme-nahostkonflikt .nk-facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  body.theme-nahostkonflikt .nk-chapter-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  body.theme-nahostkonflikt main {
+    padding: 1rem 0.85rem 2.5rem;
+  }
+  body.theme-nahostkonflikt .nk-section,
+  body.theme-nahostkonflikt .nk-article {
+    padding: 1.15rem 1rem;
+  }
+  body.theme-nahostkonflikt .nk-cover-body {
+    padding: 1.15rem 1rem 1.25rem;
+  }
+  body.theme-nahostkonflikt .nk-steckbrief {
+    padding: 1rem 0.95rem;
+  }
+  body.theme-nahostkonflikt .nk-steckbrief-top,
+  body.theme-nahostkonflikt .nk-steckbrief--ort .nk-steckbrief-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.theme-nahostkonflikt .nk-steckbrief-media {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+  body.theme-nahostkonflikt .nk-steckbrief--ort .nk-steckbrief-media {
+    max-width: 100%;
+  }
+  body.theme-nahostkonflikt .nk-eckdaten-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.15rem;
+  }
+  body.theme-nahostkonflikt .nk-facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  body.theme-nahostkonflikt .nk-fact {
+    padding: 0.8rem 0.75rem;
+  }
+  body.theme-nahostkonflikt .nk-fact-label {
+    font-size: 0.74rem;
+    text-transform: none;
+    letter-spacing: 0.01em;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+  body.theme-nahostkonflikt .nk-fact-value {
+    font-size: 0.86rem;
+  }
+}

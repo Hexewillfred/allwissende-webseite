@@ -7674,6 +7674,9 @@ body.theme-geschichte-hub .footer {
 .hist-card-kolonialismus { --hist-card-accent: #c99a6a; --hist-card-img: url("../images/kolonialismus-dekolonisierung/suezkanal-eroeffnung-1869.jpg"); --hist-card-pos: center 45%; }
 .hist-card-welt1990 { --hist-card-accent: #6fd3e6; --hist-card-img: url("../images/welt-seit-1990/vereinigung-reichstag.jpg"); --hist-card-pos: center 40%; }
 
+/* Karten-Hintergrundbilder der Themen aus Geschichte Plan 3 */
+.hist-card-nahostkonflikt { --hist-card-accent: #c6a168; --hist-card-img: url("../images/nahostkonflikt/jerusalem-luftbild-altstadt.jpg"); --hist-card-pos: center 45%; }
+
 @media (prefers-reduced-motion: reduce) {
   .hist-card, .hist-card::before, .hist-tl-bar, .hist-tl-row { transition: none; }
 }
