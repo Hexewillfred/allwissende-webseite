@@ -1,0 +1,695 @@
+/* Byzanz – Mosaik-Gold / Kaiserpurpur / Ikonen-Tiefblau / Porphyr-Rot
+   Eigene Theme-Datei (css/theme-byzanz.css), damit css/styles.css unberührt bleibt. */
+
+body.theme-byzanz {
+  --bg: #0b0d1c;
+  --surface: #141733;
+  --surface-2: #1b1e40;
+  --text: #ece6da;
+  --muted: #b9b3c6;
+  --accent: #d4af4a;
+  --accent-soft: rgba(212, 175, 74, 0.16);
+  --byz-nacht: #0b0d1c;
+  --byz-ikonenblau: #141a3d;
+  --byz-gold: #d4af4a;
+  --byz-gold-hell: #f0d68a;
+  --byz-purpur: #5b2a6e;
+  --byz-purpur-hell: #c79ad8;
+  --byz-porphyr: #9c3b4e;
+  --byz-porphyr-hell: #e39aa6;
+  --border: rgba(212, 175, 74, 0.3);
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+body.theme-byzanz .topbar {
+  background: rgba(11, 13, 28, 0.94);
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(90deg, var(--byz-purpur), var(--byz-gold), var(--byz-porphyr)) 1;
+}
+body.theme-byzanz .brand-mark {
+  background: linear-gradient(135deg, #b8902f, #f0d68a);
+  color: #1a1230;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+body.theme-byzanz .nav a:hover,
+body.theme-byzanz .nav a.active {
+  background: var(--accent-soft);
+  color: var(--byz-gold-hell);
+}
+body.theme-byzanz .breadcrumb a { color: var(--byz-gold-hell); }
+body.theme-byzanz a { overflow-wrap: anywhere; }
+body.theme-byzanz strong { color: #f7f1e3; }
+body.theme-byzanz .byz-prose em { color: #dcc9a0; }
+
+/* Badges: Kapitel 1 … Kapitel 6, umbrechend bei Bedarf, Label einzeilig */
+body.theme-byzanz .byz-badge {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  white-space: nowrap;
+  padding: 0.3rem 0.95rem;
+  border-radius: 4px;
+  border: 1px solid var(--byz-gold);
+  background: linear-gradient(180deg, rgba(91, 42, 110, 0.85), rgba(50, 22, 64, 0.9));
+  color: var(--byz-gold-hell);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.45;
+  box-shadow: inset 0 0 0 2px rgba(11, 13, 28, 0.55), inset 0 0 0 3px rgba(212, 175, 74, 0.45);
+}
+
+/* Deckblatt: breites Kuppelbild mit Titel im Verlauf am unteren Rand */
+body.theme-byzanz .byz-hero-cover {
+  position: relative;
+  margin-top: 0.6rem;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 74, 0.55);
+  outline: 4px solid rgba(91, 42, 110, 0.55);
+  outline-offset: 3px;
+  background: #07081a;
+  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.55);
+}
+body.theme-byzanz .byz-hero-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 21 / 10;
+  object-fit: cover;
+  object-position: center 30%;
+}
+body.theme-byzanz .byz-hero-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 4.5rem 2.2rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.8rem;
+  background: linear-gradient(180deg, rgba(11, 13, 28, 0) 0%, rgba(11, 13, 28, 0.78) 45%, rgba(11, 13, 28, 0.95) 100%);
+}
+body.theme-byzanz .byz-hero-overlay h1 {
+  margin: 0;
+  max-width: 26ch;
+  font-size: clamp(1.6rem, 3.2vw, 2.7rem);
+  line-height: 1.15;
+  color: #fbf5e6;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+body.theme-byzanz .byz-caption {
+  margin: 0.9rem 0 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+@media (max-width: 700px) {
+  body.theme-byzanz .byz-hero-cover img { aspect-ratio: 4 / 3; object-position: center 35%; }
+  body.theme-byzanz .byz-hero-overlay { position: static; padding: 1.1rem 1.1rem 1.2rem; background: linear-gradient(180deg, rgba(27, 20, 52, 0.98), rgba(11, 13, 28, 0.98)); }
+  body.theme-byzanz .byz-hero-overlay h1 { max-width: none; }
+}
+
+/* Kapitelkopf: Tafel mit goldener Doppellinie und Purpurfeld links */
+body.theme-byzanz .byz-chapter-head {
+  position: relative;
+  margin-top: 0.4rem;
+  padding: 1.5rem 1.8rem 1.5rem 2.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(212, 175, 74, 0.45);
+  border-left: 8px solid var(--byz-purpur);
+  background:
+    linear-gradient(90deg, rgba(91, 42, 110, 0.42), rgba(20, 26, 61, 0.94) 55%, rgba(11, 13, 28, 0.96)),
+    #0b0d1c;
+  box-shadow: inset 0 0 0 3px rgba(11, 13, 28, 0.6), inset 0 0 0 4px rgba(212, 175, 74, 0.25);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 0.9rem;
+}
+body.theme-byzanz .byz-chapter-topic {
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--byz-porphyr-hell);
+  font-weight: 700;
+}
+body.theme-byzanz .byz-chapter-head h1 {
+  flex-basis: 100%;
+  margin: 0.2rem 0 0;
+  font-size: clamp(1.45rem, 2.5vw, 2.15rem);
+  color: #fbf5e6;
+  line-height: 1.22;
+}
+@media (max-width: 600px) {
+  body.theme-byzanz .byz-chapter-head { padding: 1.1rem 1rem 1.1rem 1.2rem; border-left-width: 6px; }
+}
+
+/* Kapitel-Hero: Bild vollständig zeigen, nichts beschneiden */
+body.theme-byzanz .article-hero.byz-hero {
+  border: 1px solid rgba(212, 175, 74, 0.45);
+  background: #07081a;
+  margin-top: 1.3rem;
+  border-radius: 6px;
+  overflow: hidden;
+}
+body.theme-byzanz .article-hero.byz-hero img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 560px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+body.theme-byzanz .article-hero.byz-hero .caption {
+  background: rgba(20, 23, 51, 0.97);
+  border-top: 1px solid rgba(212, 175, 74, 0.3);
+  color: var(--muted);
+}
+
+/* Abschnittsüberschriften: keine Rauten, kein Deko-Symbol */
+body.theme-byzanz .byz-section-title {
+  font-size: 1.34rem;
+  color: var(--byz-gold-hell);
+  margin: 2.1rem 0 0.95rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(212, 175, 74, 0.35);
+}
+body.theme-byzanz .byz-section-title::before,
+body.theme-byzanz .byz-prose h2::before,
+body.theme-byzanz h2::before,
+body.theme-byzanz h3::before { content: none; }
+
+/* Faktenband: Desktop max. 4 Spalten, mobil max. 2; Farben streng abwechselnd */
+body.theme-byzanz .byz-fact-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+body.theme-byzanz .byz-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.95rem 1rem 1rem;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 74, 0.32);
+  min-width: 0;
+}
+body.theme-byzanz .byz-fact:nth-child(odd) {
+  background: linear-gradient(180deg, rgba(27, 30, 64, 0.96), rgba(13, 15, 36, 0.97));
+  border-top: 4px solid var(--byz-gold);
+}
+body.theme-byzanz .byz-fact:nth-child(even) {
+  background: linear-gradient(180deg, rgba(78, 34, 92, 0.96), rgba(38, 17, 50, 0.97));
+  border-top: 4px solid var(--byz-porphyr-hell);
+}
+body.theme-byzanz .byz-fact-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--byz-gold-hell);
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+body.theme-byzanz .byz-fact:nth-child(even) .byz-fact-label { color: var(--byz-purpur-hell); }
+body.theme-byzanz .byz-fact-value {
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #fbf5e6;
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+body.theme-byzanz .byz-fact-note {
+  font-size: 0.83rem;
+  color: var(--muted);
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+@media (max-width: 900px) {
+  body.theme-byzanz .byz-fact-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 340px) {
+  body.theme-byzanz .byz-fact-bar { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Überblickstext */
+body.theme-byzanz .byz-intro {
+  margin-top: 1.8rem;
+  padding: 1.5rem 1.8rem;
+  border-radius: 6px;
+  background: rgba(20, 23, 51, 0.93);
+  border: 1px solid rgba(212, 175, 74, 0.3);
+  border-top: 3px solid var(--byz-gold);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+body.theme-byzanz .byz-intro p + p { margin-top: 0.9rem; }
+body.theme-byzanz .byz-intro p { color: #e2dccc; }
+
+/* Dynastien-Leiste */
+body.theme-byzanz .byz-dynasties {
+  list-style: none;
+  margin: 0 0 1.1rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+body.theme-byzanz .byz-dyn {
+  min-width: 0;
+  padding: 0.6rem 0.55rem 0.65rem;
+  border-radius: 4px;
+  text-align: center;
+  border: 1px solid rgba(212, 175, 74, 0.3);
+  border-bottom: 3px solid var(--byz-gold);
+  background: linear-gradient(180deg, rgba(27, 30, 64, 0.92), rgba(20, 23, 51, 0.94));
+}
+body.theme-byzanz .byz-dyn:nth-child(3n+2) { border-bottom-color: var(--byz-purpur-hell); }
+body.theme-byzanz .byz-dyn:nth-child(3n) { border-bottom-color: var(--byz-porphyr); }
+body.theme-byzanz .byz-dyn-years {
+  display: block;
+  font-weight: 800;
+  color: var(--byz-gold-hell);
+  font-size: 0.9rem;
+}
+body.theme-byzanz .byz-dyn-name {
+  display: block;
+  font-size: 0.8rem;
+  color: #d8d2c4;
+  margin-top: 0.15rem;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+@media (max-width: 1000px) {
+  body.theme-byzanz .byz-dynasties { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  body.theme-byzanz .byz-dynasties { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Tabellen */
+body.theme-byzanz .byz-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 1.15rem 0 1.35rem;
+  border-radius: 6px;
+  border: 1px solid rgba(212, 175, 74, 0.38);
+  background: rgba(8, 10, 24, 0.93);
+  -webkit-overflow-scrolling: touch;
+}
+body.theme-byzanz .byz-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #e6e0d2;
+}
+body.theme-byzanz .byz-table th,
+body.theme-byzanz .byz-table td {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(91, 42, 110, 0.6);
+}
+body.theme-byzanz .byz-table th {
+  background: linear-gradient(180deg, rgba(91, 42, 110, 0.75), rgba(60, 28, 74, 0.8));
+  color: var(--byz-gold-hell);
+  font-weight: 700;
+  border-bottom: 2px solid rgba(212, 175, 74, 0.55);
+}
+body.theme-byzanz .byz-table tbody tr:nth-child(even) td { background: rgba(212, 175, 74, 0.05); }
+body.theme-byzanz .byz-zeittafel td:first-child {
+  white-space: nowrap;
+  color: var(--byz-gold-hell);
+  font-weight: 700;
+}
+
+/* Kapitelkarten: Bild oben, Text darunter, drei Spalten am Desktop */
+body.theme-byzanz .byz-chapter-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+body.theme-byzanz .byz-chapter-item { min-width: 0; }
+body.theme-byzanz .byz-chapter-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid rgba(212, 175, 74, 0.4);
+  background: linear-gradient(180deg, rgba(27, 30, 64, 0.96), rgba(13, 15, 36, 0.97));
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+body.theme-byzanz .byz-chapter-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--byz-gold-hell);
+}
+body.theme-byzanz .byz-chapter-media {
+  display: block;
+  min-width: 0;
+  background: #07081a;
+  border-bottom: 3px solid var(--byz-gold);
+}
+body.theme-byzanz .byz-chapter-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 35%;
+}
+body.theme-byzanz .byz-chapter-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.95rem 1.05rem 1.05rem;
+  min-width: 0;
+  flex: 1;
+}
+body.theme-byzanz .byz-chapter-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+body.theme-byzanz .byz-chapter-idx {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  white-space: nowrap;
+  padding: 0.12rem 0.6rem;
+  border-radius: 3px;
+  background: rgba(91, 42, 110, 0.7);
+  border: 1px solid rgba(212, 175, 74, 0.65);
+  color: var(--byz-gold-hell);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+body.theme-byzanz .byz-chapter-kicker {
+  font-size: 0.78rem;
+  color: var(--byz-porphyr-hell);
+  font-weight: 600;
+}
+body.theme-byzanz .byz-chapter-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #fbf5e6;
+  line-height: 1.3;
+}
+body.theme-byzanz .byz-chapter-desc {
+  font-size: 0.88rem;
+  color: #cbc5d4;
+  line-height: 1.5;
+}
+body.theme-byzanz .byz-chapter-more {
+  margin-top: auto;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--byz-gold-hell);
+}
+@media (max-width: 1000px) {
+  body.theme-byzanz .byz-chapter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  body.theme-byzanz .byz-chapter-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Querverweise */
+body.theme-byzanz .byz-related {
+  margin-top: 1.8rem;
+  padding: 1rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(156, 59, 78, 0.6);
+  background: rgba(91, 42, 110, 0.2);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.7rem;
+  align-items: center;
+}
+body.theme-byzanz .byz-related strong { color: var(--byz-porphyr-hell); margin-right: 0.3rem; }
+body.theme-byzanz .byz-related a {
+  padding: 0.3rem 0.75rem;
+  border-radius: 4px;
+  background: rgba(20, 23, 51, 0.92);
+  border: 1px solid rgba(212, 175, 74, 0.5);
+  color: var(--byz-gold-hell);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+body.theme-byzanz .byz-related a:hover { border-color: var(--byz-gold-hell); color: #fff; }
+
+/* Sprungnavigation */
+body.theme-byzanz .jump-nav { flex-wrap: wrap; }
+body.theme-byzanz .jump-nav a {
+  background: rgba(91, 42, 110, 0.32);
+  color: #e3d3a8;
+  border: 1px solid rgba(212, 175, 74, 0.32);
+  border-radius: 4px;
+}
+body.theme-byzanz .jump-nav a:hover { background: rgba(212, 175, 74, 0.22); color: #fbf5e6; }
+
+/* Artikel-Layout mit Randspalte */
+body.theme-byzanz .byz-article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 1.3rem;
+}
+body.theme-byzanz .content-panel {
+  background: rgba(18, 21, 46, 0.94);
+  border-color: rgba(212, 175, 74, 0.3);
+  min-width: 0;
+}
+body.theme-byzanz .byz-prose { color: #e2dccc; }
+body.theme-byzanz .byz-prose h2 {
+  color: var(--byz-gold-hell);
+  font-size: 1.32rem;
+  margin: 1.9rem 0 0.7rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(212, 175, 74, 0.32);
+  scroll-margin-top: 5rem;
+}
+body.theme-byzanz .byz-prose h2:first-child { margin-top: 0; }
+body.theme-byzanz .byz-prose h3 { color: var(--byz-porphyr-hell); margin: 1.3rem 0 0.5rem; }
+body.theme-byzanz .byz-prose p + p { margin-top: 0.85rem; }
+body.theme-byzanz .byz-prose ul,
+body.theme-byzanz .byz-prose ol { margin: 0.7rem 0 0.9rem 1.3rem; }
+body.theme-byzanz .byz-prose li + li { margin-top: 0.4rem; }
+body.theme-byzanz .byz-prose a { color: var(--byz-gold-hell); text-decoration: underline; text-decoration-color: rgba(212, 175, 74, 0.45); text-underline-offset: 2px; }
+body.theme-byzanz .byz-prose a:hover { color: #fbeab8; }
+body.theme-byzanz .byz-sources { overflow-wrap: anywhere; }
+body.theme-byzanz .byz-sources li { overflow-wrap: anywhere; word-break: break-word; }
+body.theme-byzanz .byz-sources a { overflow-wrap: anywhere; word-break: break-word; }
+
+body.theme-byzanz .byz-aside {
+  position: sticky;
+  top: 5rem;
+  padding: 1.1rem 1.15rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(212, 175, 74, 0.38);
+  border-top: 4px solid var(--byz-purpur);
+  background: linear-gradient(180deg, rgba(40, 24, 60, 0.95), rgba(20, 23, 51, 0.95));
+  min-width: 0;
+}
+body.theme-byzanz .byz-aside h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.05rem;
+  color: var(--byz-gold-hell);
+}
+body.theme-byzanz .byz-aside dl { display: grid; gap: 0.55rem; font-size: 0.88rem; margin: 0; }
+body.theme-byzanz .byz-aside dt { color: var(--byz-porphyr-hell); font-weight: 700; }
+body.theme-byzanz .byz-aside dd { color: var(--muted); margin: 0.1rem 0 0; }
+body.theme-byzanz .byz-aside .byz-aside-nav {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(212, 175, 74, 0.3);
+  font-size: 0.86rem;
+}
+body.theme-byzanz .byz-aside .byz-aside-nav a { color: #cbc5d4; text-decoration: none; }
+body.theme-byzanz .byz-aside .byz-aside-nav a:hover { color: var(--byz-gold-hell); }
+body.theme-byzanz .byz-aside .byz-aside-nav a[aria-current="page"] { color: var(--byz-gold-hell); font-weight: 700; }
+
+/* Abbildungen */
+body.theme-byzanz .figure {
+  margin: 1.2rem 0 1.4rem;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 74, 0.45);
+  background: #07081a;
+}
+body.theme-byzanz .figure img { display: block; width: 100%; height: auto; }
+body.theme-byzanz .figure figcaption {
+  padding: 0.6rem 0.9rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  background: rgba(20, 23, 51, 0.97);
+  color: var(--muted);
+  border-top: 1px solid rgba(212, 175, 74, 0.25);
+}
+body.theme-byzanz .figure.figure--portrait { max-width: 420px; margin-left: auto; margin-right: auto; }
+body.theme-byzanz .figure.figure--portrait img { width: 100%; height: auto; object-fit: contain; }
+body.theme-byzanz .figure.figure--square { max-width: 600px; margin-left: auto; margin-right: auto; }
+body.theme-byzanz .figure.figure--small { max-width: 420px; margin-left: auto; margin-right: auto; }
+
+/* Steckbriefe: Bild über dem Text wie eine Ikone im Rahmen */
+body.theme-byzanz .byz-group-title {
+  margin-top: 1.6rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 4px;
+  border-bottom: 0;
+  background: linear-gradient(90deg, rgba(91, 42, 110, 0.8), rgba(91, 42, 110, 0.08));
+  color: #f0d68a;
+}
+body.theme-byzanz .byz-steckbrief {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  margin: 1.6rem 0 2rem;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 74, 0.5);
+  border-left: 6px solid var(--byz-purpur);
+  background: linear-gradient(180deg, rgba(30, 26, 62, 0.97), rgba(12, 14, 32, 0.98));
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.42);
+  scroll-margin-top: 5rem;
+}
+body.theme-byzanz .byz-steckbrief--ort {
+  border-left-color: var(--byz-porphyr);
+}
+body.theme-byzanz .byz-steckbrief-media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: #07081a;
+  border-right: 1px solid rgba(212, 175, 74, 0.35);
+  min-width: 0;
+}
+body.theme-byzanz .byz-steckbrief-media figure { margin: 0 0 0.9rem; width: 100%; }
+body.theme-byzanz .byz-steckbrief-media figure:last-child { margin-bottom: 0; }
+body.theme-byzanz .byz-steckbrief-media figure.figure--small { max-width: 300px; }
+body.theme-byzanz .byz-steckbrief-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 3px;
+  border: 2px solid rgba(212, 175, 74, 0.55);
+}
+body.theme-byzanz .byz-steckbrief-media figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+body.theme-byzanz .byz-steckbrief-body { padding: 1.2rem 1.35rem 1.35rem; min-width: 0; }
+body.theme-byzanz .byz-steckbrief-kind {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--byz-gold-hell);
+  margin-bottom: 0.35rem;
+}
+body.theme-byzanz .byz-steckbrief--ort .byz-steckbrief-kind { color: var(--byz-porphyr-hell); }
+body.theme-byzanz .byz-prose .byz-steckbrief h2,
+body.theme-byzanz .byz-steckbrief h2 {
+  margin: 0 0 0.8rem;
+  padding: 0;
+  border: 0;
+  color: #fbf5e6;
+  font-size: 1.35rem;
+}
+body.theme-byzanz .byz-steckbrief .byz-table-wrap { margin: 0 0 1rem; }
+body.theme-byzanz .byz-steckbrief .byz-table td:first-child { color: var(--byz-gold-hell); font-weight: 600; }
+body.theme-byzanz .byz-steckbrief--ort .byz-table td:first-child { color: var(--byz-porphyr-hell); }
+body.theme-byzanz .byz-steckbrief-body > p + p { margin-top: 0.8rem; }
+@media (max-width: 760px) {
+  body.theme-byzanz .byz-steckbrief { grid-template-columns: minmax(0, 1fr); }
+  body.theme-byzanz .byz-steckbrief-media { border-right: 0; border-bottom: 1px solid rgba(212, 175, 74, 0.35); flex-direction: column; align-items: center; }
+  body.theme-byzanz .byz-steckbrief-media figure { max-width: 420px; }
+}
+@media (max-width: 520px) {
+  body.theme-byzanz .byz-steckbrief .byz-table td:first-child,
+  body.theme-byzanz .byz-steckbrief .byz-table th:first-child {
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    width: 36%;
+  }
+  body.theme-byzanz .byz-steckbrief .byz-table td,
+  body.theme-byzanz .byz-steckbrief .byz-table th { overflow-wrap: break-word; }
+}
+
+/* Kapitel-Pager */
+body.theme-byzanz .chapter-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(212, 175, 74, 0.32);
+}
+body.theme-byzanz .chapter-pager a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 100%;
+  padding: 0.65rem 1rem;
+  border-radius: 4px;
+  background: rgba(20, 23, 51, 0.94);
+  border: 1px solid rgba(212, 175, 74, 0.45);
+  color: var(--byz-gold-hell);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+body.theme-byzanz .chapter-pager a:hover {
+  border-color: var(--byz-gold-hell);
+  background: rgba(212, 175, 74, 0.14);
+}
+body.theme-byzanz .footer { border-top: 1px solid rgba(212, 175, 74, 0.25); padding-top: 1.2rem; }
+
+@media (max-width: 640px) {
+  body.theme-byzanz .byz-intro { padding: 1.15rem 1.1rem 1.25rem; }
+  body.theme-byzanz .content-panel { padding: 1.15rem 1rem; }
+  body.theme-byzanz .byz-table { font-size: 0.84rem; }
+}
+
+/* Mobil: Randspalte steht im normalen Seitenfluss und verdeckt den Artikel nicht */
+@media (max-width: 900px) {
+  body.theme-byzanz .byz-article-layout { grid-template-columns: minmax(0, 1fr); }
+  body.theme-byzanz .byz-aside { position: static; top: auto; order: 2; }
+}
+
+/* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Goldmosaik
+   aus der Basilika Sant’Apollinare Nuovo in Ravenna (Prozession der Heiligen). */
+body.theme-byzanz {
+  background-image:
+    linear-gradient(180deg, rgba(11, 13, 28, 0.87) 0%, rgba(16, 14, 38, 0.9) 45%, rgba(7, 8, 20, 0.95) 100%),
+    url("../images/byzanz/hintergrund-goldmosaik-ravenna.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
