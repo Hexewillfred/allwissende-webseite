@@ -40,6 +40,8 @@
       desc: "Portugals Seeweg nach Indien, Kolumbus, Weltumsegelung, Konquista, Kolonialreiche und Dreieckshandel." },
     revolution: { epoch: "mittelalter", period: "1789–1815", start: 1789, end: 1815,
       desc: "Bastillesturm, Menschenrechte, Republik und Terror, Napoleon, Waterloo und Wiener Kongress." },
+    "russland-zarenreich": { epoch: "moderne", period: "862–1917", start: 862, end: 1917,
+      desc: "Von der Kiewer Rus und der Taufe 988 über die Mongolenherrschaft und den Aufstieg Moskaus bis zum Zarenreich, den Reformen und dem Ende der Monarchie 1917." },
     industrie: { epoch: "moderne", period: "ca. 1760–1914", start: 1760, end: 1914,
       desc: "Dampfkraft, Fabriken, Eisenbahnen und die zweite industrielle Welle verändern Arbeit und Gesellschaft." },
     wk1: { epoch: "moderne", period: "1914–1918", start: 1914, end: 1918,

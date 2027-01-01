@@ -4,8 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Geschichte · Allwissende Webseite</title>
-  <meta name="description" content="Geschichts-Hub der Allwissenden Webseite: 27 Themenwelten von der Antike bis zur Gegenwart, geordnet nach vier Epochen-Bereichen, mit interaktiver Weltgeschichts-Zeitleiste und Epochen-Filter." />
+  <meta name="description" content="Geschichts-Hub der Allwissenden Webseite: 28 Themenwelten von der Antike bis zur Gegenwart, geordnet nach vier Epochen-Bereichen, mit interaktiver Weltgeschichts-Zeitleiste und Epochen-Filter." />
   <link rel="stylesheet" href="css/styles.css?v=hist3" />
+  <style>
+    /* Panoramamotiv der Russland-Karte: gesamter Roter Platz statt engem Himmelsausschnitt */
+    body.theme-geschichte-hub .hist-card-russland-zarenreich { padding-top: 150px; }
+    body.theme-geschichte-hub .hist-card-russland-zarenreich::before {
+      bottom: auto;
+      height: 205px;
+      background: var(--hist-card-img) center top / 100% auto no-repeat;
+      -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 72%, transparent 100%);
+      mask-image: linear-gradient(180deg, #000 0%, #000 72%, transparent 100%);
+    }
+    body.theme-geschichte-hub .hist-card-russland-zarenreich::after {
+      background: linear-gradient(180deg, rgba(8, 6, 4, 0.05) 0%, rgba(8, 6, 4, 0.12) 35%, rgba(8, 6, 4, 0.88) 55%, rgba(8, 6, 4, 0.96) 100%);
+    }
+  </style>
 </head>
 <body class="theme-geschichte-hub">
   <header class="topbar">
@@ -30,16 +44,16 @@
     </nav>
 
     <header class="hist-header">
-      <span class="hist-tag">Weltgeschichte · 27 Themenwelten · 4 Epochen-Bereiche</span>
+      <span class="hist-tag">Weltgeschichte · 28 Themenwelten · 4 Epochen-Bereiche</span>
       <h1>Geschichte: Von der Antike bis zur Gegenwart</h1>
       <p>Die <strong>Geschichte</strong> erzählt, wie Menschen über Jahrtausende Gesellschaften, Reiche und Ideen geformt haben: von den frühen Hochkulturen am Nil und in der Ägäis über das Römische Reich, das europäische Mittelalter, Renaissance und Entdeckungsfahrten bis zu Revolutionen, Weltkriegen und dem Kalten Krieg.</p>
-      <p>Dieser Bereich führt durch <strong>27 Themenwelten</strong> mit zusammen <strong>159 Kapiteln</strong>. Die interaktive Zeitleiste zeigt, wann die Themen spielen; die Epochen-Filter ordnen sie in vier Bereiche, darunter drei Längsschnitte durch die Geschichte Indiens, Japans und der Piraterie.</p>
+      <p>Dieser Bereich führt durch <strong>28 Themenwelten</strong> mit zusammen <strong>165 Kapiteln</strong>. Die interaktive Zeitleiste zeigt, wann die Themen spielen; die Epochen-Filter ordnen sie in vier Bereiche, darunter drei Längsschnitte durch die Geschichte Indiens, Japans und der Piraterie.</p>
     </header>
 
     <section class="hist-fact-bar" aria-label="Geschichte in Zahlen">
       <div class="hist-fact">
         <span class="hist-fact-label">Themenwelten</span>
-        <span class="hist-fact-value">27</span>
+        <span class="hist-fact-value">28</span>
         <span class="hist-fact-note">jeweils mit eigenem Deckblatt</span>
       </div>
       <div class="hist-fact">
@@ -54,8 +68,8 @@
       </div>
       <div class="hist-fact">
         <span class="hist-fact-label">Kapitel</span>
-        <span class="hist-fact-value">159</span>
-        <span class="hist-fact-note">zusammen 186 Seiten inklusive Deckblätter</span>
+        <span class="hist-fact-value">165</span>
+        <span class="hist-fact-note">zusammen 193 Seiten inklusive Deckblätter</span>
       </div>
     </section>
 
@@ -152,6 +166,10 @@
                 <div class="hist-tl-track"><a class="hist-tl-bar" href="franzoesische-revolution-napoleon.html" data-topic="revolution" style="--s: 0.5645; --e: 0.5775" aria-label="Französische Revolution &amp; Napoleon"></a></div>
               </li>
               <li class="hist-tl-row" data-epoch="moderne">
+                <span class="hist-tl-label" aria-hidden="true">Russland &amp; das Zarenreich</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="russland-zarenreich.html" data-topic="russland-zarenreich" style="--s: 0.3983; --e: 0.6625" aria-label="Russland &amp; das Zarenreich"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="moderne">
                 <span class="hist-tl-label" aria-hidden="true">Industrielle Revolution</span>
                 <div class="hist-tl-track"><a class="hist-tl-bar" href="industrielle-revolution.html" data-topic="industrie" style="--s: 0.5500; --e: 0.6550" aria-label="Industrielle Revolution"></a></div>
               </li>
@@ -213,18 +231,18 @@
 
     <section class="hist-topics" id="themen" aria-labelledby="themen-titel">
       <div class="hist-section-heading">
-        <h2 id="themen-titel">Die 27 Themenwelten</h2>
+        <h2 id="themen-titel">Die 28 Themenwelten</h2>
         <p>Nach Epochen geordnet, mit Schnellfilter.</p>
       </div>
 
       <div class="hist-filters" role="group" aria-label="Themen nach Epoche filtern" data-hist-filters>
-        <button type="button" class="hist-filter" data-filter="alle" aria-pressed="true">Alle <span class="hist-filter-count">(27)</span></button>
+        <button type="button" class="hist-filter" data-filter="alle" aria-pressed="true">Alle <span class="hist-filter-count">(28)</span></button>
         <button type="button" class="hist-filter" data-filter="antike" aria-pressed="false">Antike &amp; Hochkulturen <span class="hist-filter-count">(6)</span></button>
         <button type="button" class="hist-filter" data-filter="mittelalter" aria-pressed="false">Mittelalter &amp; Frühe Neuzeit <span class="hist-filter-count">(10)</span></button>
-        <button type="button" class="hist-filter" data-filter="moderne" aria-pressed="false">Moderne &amp; Zeitgeschichte <span class="hist-filter-count">(8)</span></button>
+        <button type="button" class="hist-filter" data-filter="moderne" aria-pressed="false">Moderne &amp; Zeitgeschichte <span class="hist-filter-count">(9)</span></button>
         <button type="button" class="hist-filter" data-filter="laengsschnitt" aria-pressed="false">Längsschnitte &amp; Weltkulturen <span class="hist-filter-count">(3)</span></button>
       </div>
-      <p class="hist-filter-status" data-hist-status aria-live="polite">Alle 27 Themen werden angezeigt.</p>
+      <p class="hist-filter-status" data-hist-status aria-live="polite">Alle 28 Themen werden angezeigt.</p>
 
       <section class="hist-epoch" data-epoch="antike" aria-labelledby="epoche-antike">
         <div class="hist-epoch-heading">
@@ -378,6 +396,14 @@
           <span class="hist-epoch-range">ca. 1760 bis heute</span>
         </div>
         <div class="hist-card-grid">
+          <a class="hist-card hist-card-russland-zarenreich" href="russland-zarenreich.html" style="--hist-card-accent: #d4af4a; --hist-card-img: url('../images/russland-zarenreich/basilius-roter-platz-hero.jpg'); --hist-card-pos: 78% center;">
+            <span class="hist-card-badge">862–1917</span>
+            <div class="hist-card-body">
+              <h4>Russland &amp; das Zarenreich</h4>
+              <p>Von der Kiewer Rus und der Taufe 988 über die Mongolenherrschaft und den Aufstieg Moskaus bis zum Zarenreich, den Reformen und dem Ende der Monarchie 1917.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
           <a class="hist-card hist-card-industrie" href="industrielle-revolution.html">
             <span class="hist-card-badge">ca. 1760–1914</span>
             <div class="hist-card-body">
@@ -483,7 +509,7 @@
   <footer class="footer">
     <p>Allwissende Webseite · Bereich Geschichte</p>
   </footer>
-  <script src="js/history-timeline.js?v=hist6" defer></script>
-  <script src="js/site-search.js?v=search7" defer></script>
+  <script src="js/history-timeline.js?v=hist7" defer></script>
+  <script src="js/site-search.js?v=search8" defer></script>
 </body>
 </html>
