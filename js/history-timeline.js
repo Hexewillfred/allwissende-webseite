@@ -50,6 +50,8 @@
       desc: "NS-Expansion, Weltkrieg in Europa und im Pazifik, Holocaust, Widerstand und die Neuordnung nach 1945." },
     kk: { epoch: "moderne", period: "1945–1991", start: 1945, end: 1991,
       desc: "Blockbildung, Wettrüsten und Kubakrise, Stellvertreterkriege, Mauerfall 1989 und das Ende der UdSSR 1991." },
+    "persisches-reich": { epoch: "antike", period: "550 v. Chr.–651", start: -550, end: 651,
+      desc: "Von Kyros dem Großen und den Achämeniden über die Perserkriege und Alexander bis zum Ende der Sasaniden 651." },
     mesopotamien: { epoch: "antike", period: "ca. 3500–539 v. Chr.", start: -3500, end: -539,
       desc: "Sumerische Stadtstaaten, Keilschrift, Sargon von Akkad, Hammurapis Codex, Assyrer und Babylon im Zweistromland." },
     maya: { epoch: "antike", period: "ca. 2000 v. Chr.–1533", start: -2000, end: 1533,

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Geschichte · Allwissende Webseite</title>
-  <meta name="description" content="Geschichts-Hub der Allwissenden Webseite: 28 Themenwelten von der Antike bis zur Gegenwart, geordnet nach vier Epochen-Bereichen, mit interaktiver Weltgeschichts-Zeitleiste und Epochen-Filter." />
+  <meta name="description" content="Geschichts-Hub der Allwissenden Webseite: 29 Themenwelten von der Antike bis zur Gegenwart, geordnet nach vier Epochen-Bereichen, mit interaktiver Weltgeschichts-Zeitleiste und Epochen-Filter." />
   <link rel="stylesheet" href="css/styles.css?v=hist3" />
   <style>
     /* Panoramamotiv der Russland-Karte: gesamter Roter Platz statt engem Himmelsausschnitt */
@@ -18,6 +18,21 @@
     }
     body.theme-geschichte-hub .hist-card-russland-zarenreich::after {
       background: linear-gradient(180deg, rgba(8, 6, 4, 0.05) 0%, rgba(8, 6, 4, 0.12) 35%, rgba(8, 6, 4, 0.88) 55%, rgba(8, 6, 4, 0.96) 100%);
+    }
+    /* Motiv der Persien-Karte: Palast des Dareios im oberen, sichtbaren Kartenbereich */
+    body.theme-geschichte-hub .hist-card-persisches-reich { padding-top: 110px; }
+    body.theme-geschichte-hub .hist-card-persisches-reich::before {
+      bottom: auto;
+      height: 165px;
+      background: var(--hist-card-img) center 100% / 100% auto no-repeat;
+      -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 75%, transparent 100%);
+      mask-image: linear-gradient(180deg, #000 0%, #000 75%, transparent 100%);
+    }
+    body.theme-geschichte-hub .hist-card-persisches-reich::after {
+      background: linear-gradient(180deg, rgba(8, 6, 4, 0.05) 0%, rgba(8, 6, 4, 0.10) 25%, rgba(8, 6, 4, 0.35) 34%, rgba(8, 6, 4, 0.88) 43%, rgba(8, 6, 4, 0.96) 100%);
+    }
+    @media (min-width: 521px) and (max-width: 600px) {
+      body.theme-geschichte-hub .hist-card-persisches-reich::before { background-position: center 80%; }
     }
   </style>
 </head>
@@ -44,16 +59,16 @@
     </nav>
 
     <header class="hist-header">
-      <span class="hist-tag">Weltgeschichte · 28 Themenwelten · 4 Epochen-Bereiche</span>
+      <span class="hist-tag">Weltgeschichte · 29 Themenwelten · 4 Epochen-Bereiche</span>
       <h1>Geschichte: Von der Antike bis zur Gegenwart</h1>
       <p>Die <strong>Geschichte</strong> erzählt, wie Menschen über Jahrtausende Gesellschaften, Reiche und Ideen geformt haben: von den frühen Hochkulturen am Nil und in der Ägäis über das Römische Reich, das europäische Mittelalter, Renaissance und Entdeckungsfahrten bis zu Revolutionen, Weltkriegen und dem Kalten Krieg.</p>
-      <p>Dieser Bereich führt durch <strong>28 Themenwelten</strong> mit zusammen <strong>165 Kapiteln</strong>. Die interaktive Zeitleiste zeigt, wann die Themen spielen; die Epochen-Filter ordnen sie in vier Bereiche, darunter drei Längsschnitte durch die Geschichte Indiens, Japans und der Piraterie.</p>
+      <p>Dieser Bereich führt durch <strong>29 Themenwelten</strong> mit zusammen <strong>171 Kapiteln</strong>. Die interaktive Zeitleiste zeigt, wann die Themen spielen; die Epochen-Filter ordnen sie in vier Bereiche, darunter drei Längsschnitte durch die Geschichte Indiens, Japans und der Piraterie.</p>
     </header>
 
     <section class="hist-fact-bar" aria-label="Geschichte in Zahlen">
       <div class="hist-fact">
         <span class="hist-fact-label">Themenwelten</span>
-        <span class="hist-fact-value">28</span>
+        <span class="hist-fact-value">29</span>
         <span class="hist-fact-note">jeweils mit eigenem Deckblatt</span>
       </div>
       <div class="hist-fact">
@@ -68,8 +83,8 @@
       </div>
       <div class="hist-fact">
         <span class="hist-fact-label">Kapitel</span>
-        <span class="hist-fact-value">165</span>
-        <span class="hist-fact-note">zusammen 193 Seiten inklusive Deckblätter</span>
+        <span class="hist-fact-value">171</span>
+        <span class="hist-fact-note">zusammen 200 Seiten inklusive Deckblätter</span>
       </div>
     </section>
 
@@ -124,6 +139,10 @@
               <li class="hist-tl-row" data-epoch="antike">
                 <span class="hist-tl-label" aria-hidden="true">Römisches Reich</span>
                 <div class="hist-tl-track"><a class="hist-tl-bar" href="roemisches-reich.html" data-topic="rom" style="--s: 0.2273; --e: 0.4814" aria-label="Römisches Reich"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="antike">
+                <span class="hist-tl-label" aria-hidden="true">Das Persische Reich</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="persisches-reich.html" data-topic="persisches-reich" style="--s: 0.2415; --e: 0.3701" aria-label="Das Persische Reich"></a></div>
               </li>
               <li class="hist-tl-row" data-epoch="mittelalter">
                 <span class="hist-tl-label" aria-hidden="true">Byzanz</span>
@@ -231,18 +250,18 @@
 
     <section class="hist-topics" id="themen" aria-labelledby="themen-titel">
       <div class="hist-section-heading">
-        <h2 id="themen-titel">Die 28 Themenwelten</h2>
+        <h2 id="themen-titel">Die 29 Themenwelten</h2>
         <p>Nach Epochen geordnet, mit Schnellfilter.</p>
       </div>
 
       <div class="hist-filters" role="group" aria-label="Themen nach Epoche filtern" data-hist-filters>
-        <button type="button" class="hist-filter" data-filter="alle" aria-pressed="true">Alle <span class="hist-filter-count">(28)</span></button>
-        <button type="button" class="hist-filter" data-filter="antike" aria-pressed="false">Antike &amp; Hochkulturen <span class="hist-filter-count">(6)</span></button>
+        <button type="button" class="hist-filter" data-filter="alle" aria-pressed="true">Alle <span class="hist-filter-count">(29)</span></button>
+        <button type="button" class="hist-filter" data-filter="antike" aria-pressed="false">Antike &amp; Hochkulturen <span class="hist-filter-count">(7)</span></button>
         <button type="button" class="hist-filter" data-filter="mittelalter" aria-pressed="false">Mittelalter &amp; Frühe Neuzeit <span class="hist-filter-count">(10)</span></button>
         <button type="button" class="hist-filter" data-filter="moderne" aria-pressed="false">Moderne &amp; Zeitgeschichte <span class="hist-filter-count">(9)</span></button>
         <button type="button" class="hist-filter" data-filter="laengsschnitt" aria-pressed="false">Längsschnitte &amp; Weltkulturen <span class="hist-filter-count">(3)</span></button>
       </div>
-      <p class="hist-filter-status" data-hist-status aria-live="polite">Alle 28 Themen werden angezeigt.</p>
+      <p class="hist-filter-status" data-hist-status aria-live="polite">Alle 29 Themen werden angezeigt.</p>
 
       <section class="hist-epoch" data-epoch="antike" aria-labelledby="epoche-antike">
         <div class="hist-epoch-heading">
@@ -295,6 +314,14 @@
             <div class="hist-card-body">
               <h4>Römisches Reich</h4>
               <p>Königszeit, Republik, Kaiserzeit und Spätantike bis zum Ende Ostroms 1453 im chronologischen Überblick.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-persisches-reich" href="persisches-reich.html" style="--hist-card-accent: #8fb0e6; --hist-card-img: url('../images/persisches-reich/tachara-dareios-palast.jpg'); --hist-card-pos: center 60%;">
+            <span class="hist-card-badge">550 v. Chr.–651</span>
+            <div class="hist-card-body">
+              <h4>Das Persische Reich</h4>
+              <p>Von Kyros dem Großen und den Achämeniden über die Perserkriege und Alexander bis zum Ende der Sasaniden 651.</p>
               <span class="hist-card-more">Zum Deckblatt →</span>
             </div>
           </a>
@@ -509,7 +536,7 @@
   <footer class="footer">
     <p>Allwissende Webseite · Bereich Geschichte</p>
   </footer>
-  <script src="js/history-timeline.js?v=hist7" defer></script>
-  <script src="js/site-search.js?v=search8" defer></script>
+  <script src="js/history-timeline.js?v=hist8" defer></script>
+  <script src="js/site-search.js?v=search9" defer></script>
 </body>
 </html>

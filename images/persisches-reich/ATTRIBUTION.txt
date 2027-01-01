@@ -1,0 +1,189 @@
+Bildnachweise – Das Persische Reich (550 v. Chr.–651)
+====================================================
+
+Bestandsbilder aus Nachbarthemen (referenziert, nicht kopiert):
+
+- images/mesopotamien/behistun-inschrift.jpg
+  Quelle: File:Behistun inscription.jpg (https://commons.wikimedia.org/wiki/File:Behistun_inscription.jpg)
+  Urheber: Mahdimanavimvi
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 1, Hero; Kapitel 6, Steckbrief Naqsch-e Rostam und Bisotun
+
+- images/antikes-griechenland/persepolis-soldaten.jpg
+  Quelle: File:Persepolis The Persian Soldiers-edit1.jpg (https://commons.wikimedia.org/wiki/File:Persepolis_The_Persian_Soldiers-edit1.jpg)
+  Urheber: User:Arad
+  Lizenz: CC BY-SA 3.0
+  Verwendung: Kapitel 2, Hero; Kapitel 6, Hero
+
+- images/mesopotamien/babylon-panorama.jpg
+  Quelle: File:Ancient city of Babylon in December 2016.jpg (https://commons.wikimedia.org/wiki/File:Ancient_city_of_Babylon_in_December_2016.jpg)
+  Urheber: MohammadHuzam
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 1, Nebenmotiv zu Babylon 539 v. Chr.
+
+Nicht verwendet: images/antikes-griechenland/alexandermosaik.jpg (Dareios III. am rechten Rand abgeschnitten). Stattdessen das vollständige File:Alexandermosaic.jpg.
+
+Neue Bilder von Wikimedia Commons:
+
+- hintergrund-naqsch-e-rostam.jpg
+  Quelle: File:Naqsh-e Rustam 01.jpg (https://commons.wikimedia.org/wiki/File:Naqsh-e_Rustam_01.jpg)
+  Urheber: Bernard Gagnon
+  Lizenz: CC BY-SA 4.0
+  Verwendung: abgedunkelter Bildhintergrund auf dem Deckblatt und allen Kapitelseiten
+
+- tachara-dareios-palast.jpg
+  Quelle: File:Persepolis - Tachara 01.jpg (https://commons.wikimedia.org/wiki/File:Persepolis_-_Tachara_01.jpg)
+  Urheber: Bernard Gagnon
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Deckblatt, Hero; Kapitel 6, Steckbrief Persepolis. Vorschlag für das Kartenbild auf geschichte.html.
+
+- kyros-zylinder.jpg
+  Quelle: File:Cyrus Cylinder.jpg (https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder.jpg)
+  Urheber: Mike Peel (www.mikepeel.net)
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Deckblatt, Kapitelkarte 1; Kapitel 1
+
+- kyros-grab-sternenhimmel.jpg
+  Quelle: File:Tomb of Cyrus the Great.jpg (https://commons.wikimedia.org/wiki/File:Tomb_of_Cyrus_the_Great.jpg)
+  Urheber: Mohammad Reza Domiri Ganji
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 1, Hochformat; Kapitel 6, Steckbrief Kyros II.
+
+- apadana-treppe-relief.jpg
+  Quelle: File:Persepolis stairs of the Apadana relief.jpg (https://commons.wikimedia.org/wiki/File:Persepolis_stairs_of_the_Apadana_relief.jpg)
+  Urheber: Phillip Maiwald
+  Lizenz: CC BY-SA 3.0
+  Verwendung: Deckblatt, Kapitelkarte 2; Kapitel 2
+
+- alexandermosaik-vollstaendig.jpg
+  Quelle: File:Alexandermosaic.jpg (https://commons.wikimedia.org/wiki/File:Alexandermosaic.jpg)
+  Urheber: Magrippa
+  Lizenz: CC BY-SA 3.0
+  Verwendung: Deckblatt, Kapitelkarte 3; Kapitel 3, Hero
+
+- taq-kasra.jpg
+  Quelle: File:Taq Kasra.jpg (https://commons.wikimedia.org/wiki/File:Taq_Kasra.jpg)
+  Urheber: Hassan Majed
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Deckblatt, Kapitelkarte 4; Kapitel 4, Hero; Kapitel 6, Steckbrief Ktesiphon
+
+- hundert-saeulen-saal.jpg
+  Quelle: File:Hall of Hundred Columns in Persepolis, Iran.jpg (https://commons.wikimedia.org/wiki/File:Hall_of_Hundred_Columns_in_Persepolis,_Iran.jpg)
+  Urheber: Carole Raddato
+  Lizenz: CC BY-SA 2.0
+  Verwendung: Deckblatt, Kapitelkarte 5; Kapitel 5, Hero
+
+- naqsch-e-rostam-dareios-grab.jpg
+  Quelle: File:Tomb of Darius the Great and relief of Shapur I at Naqsh-e Rostam, Iran (16279256871).jpg (https://commons.wikimedia.org/wiki/File:Tomb_of_Darius_the_Great_and_relief_of_Shapur_I_at_Naqsh-e_Rostam,_Iran_(16279256871).jpg)
+  Urheber: anmede
+  Lizenz: CC BY-SA 2.0
+  Verwendung: Deckblatt, Kapitelkarte 6
+
+- tributbringer-persepolis.jpg
+  Quelle: File:Bas Reliefs of Tribute Bearers, Persepolis, Iran (4693735854).jpg (https://commons.wikimedia.org/wiki/File:Bas_Reliefs_of_Tribute_Bearers,_Persepolis,_Iran_(4693735854).jpg)
+  Urheber: A.Davey
+  Lizenz: CC BY 2.0
+  Verwendung: Kapitel 2
+
+- dareikos.jpg
+  Quelle: File:Achaemenid coin daric 420BC front.jpg (https://commons.wikimedia.org/wiki/File:Achaemenid_coin_daric_420BC_front.jpg)
+  Urheber: Deflim
+  Lizenz: Public domain
+  Verwendung: Kapitel 2, klein
+
+- stierkapitell-susa-louvre.jpg
+  Quelle: File:Paris - Louvre - Bull Capital from Susa Palace (6859255399).jpg (https://commons.wikimedia.org/wiki/File:Paris_-_Louvre_-_Bull_Capital_from_Susa_Palace_(6859255399).jpg)
+  Urheber: Roger W.
+  Lizenz: CC BY-SA 2.0
+  Verwendung: Kapitel 2, Hochformat
+
+- stierkapitell-persepolis.jpg
+  Quelle: File:Bull capital in Persepolis.jpg (https://commons.wikimedia.org/wiki/File:Bull_capital_in_Persepolis.jpg)
+  Urheber: Carole Raddato
+  Lizenz: CC BY-SA 2.0
+  Verwendung: Kapitel 2
+
+- xerxes-relief-tuerrahmen.jpg
+  Quelle: File:Relief of Xerxes at Doorway of his Palace, Persepolis, Iran.jpg (https://commons.wikimedia.org/wiki/File:Relief_of_Xerxes_at_Doorway_of_his_Palace,_Persepolis,_Iran.jpg)
+  Urheber: nicht gesondert angegeben
+  Lizenz: CC BY-SA 3.0
+  Verwendung: Kapitel 3, Hochformat; Kapitel 6, Steckbrief Xerxes I.
+  Hinweis: File:Xerxes I at the Hadish Palace of Xerxes.jpg wurde nicht verwendet, weil die Krone am oberen Bildrand angeschnitten ist.
+
+- palast-des-xerxes.jpg
+  Quelle: File:Palace of Xerxes, Persepolis.jpg (https://commons.wikimedia.org/wiki/File:Palace_of_Xerxes,_Persepolis.jpg)
+  Urheber: Carole Raddato
+  Lizenz: CC BY-SA 2.0
+  Verwendung: Kapitel 3
+
+- parthische-goldmuenze.jpg
+  Quelle: File:Golden Coin Sinatruces.jpg (https://commons.wikimedia.org/wiki/File:Golden_Coin_Sinatruces.jpg)
+  Urheber: Saber Kohansal
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 4
+
+- schapur-relief-naqsch-e-rostam.jpg
+  Quelle: File:Naghsh-e rostam, Irán, 2016-09-24, DD 12.jpg (https://commons.wikimedia.org/wiki/File:Naghsh-e_rostam,_Ir%C3%A1n,_2016-09-24,_DD_12.jpg)
+  Urheber: Diego Delso
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 4; Kapitel 6, Steckbrief Schapur I.
+
+- ktesiphon-1932.jpg
+  Quelle: File:Ctesiphon, Iraq, 1932.jpg (https://commons.wikimedia.org/wiki/File:Ctesiphon,_Iraq,_1932.jpg)
+  Urheber: American Colony Photo Department
+  Lizenz: Public domain
+  Verwendung: Kapitel 4
+
+- naqsch-e-rajab.jpg
+  Quelle: File:Naqsh-e Rajab 01.jpg (https://commons.wikimedia.org/wiki/File:Naqsh-e_Rajab_01.jpg)
+  Urheber: Bernard Gagnon
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 4
+
+- bischapur-harfenspielerin.jpg
+  Quelle: File:Bishapur zan.jpg (https://commons.wikimedia.org/wiki/File:Bishapur_zan.jpg)
+  Urheber: unbekannt
+  Lizenz: Public domain
+  Verwendung: Kapitel 4, Hochformat, klein
+
+- doppelstier-kapitell-nationalmuseum.jpg
+  Quelle: File:Double Bull Column Capital from the Apadana in Persepolis – National Museum of Iran.jpg (https://commons.wikimedia.org/wiki/File:Double_Bull_Column_Capital_from_the_Apadana_in_Persepolis_%E2%80%93_National_Museum_of_Iran.jpg)
+  Urheber: Skot
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 5, Hochformat
+
+- sasanidische-silberschale-jagd.jpg
+  Quelle: File:Silver plate showing a Sasanian king killing a fallow deer, ca. 4th century.jpg (https://commons.wikimedia.org/wiki/File:Silver_plate_showing_a_Sasanian_king_killing_a_fallow_deer,_ca._4th_century.jpg)
+  Urheber: unbekannt
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 5. Der König wird nicht als Chosrau I. benannt.
+
+- fin-garten-kaschan.jpg
+  Quelle: File:Jardín de Fin, Kashan, Irán, 2016-09-19, DD 22.jpg (https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_de_Fin,_Kashan,_Ir%C3%A1n,_2016-09-19,_DD_22.jpg)
+  Urheber: Diego Delso
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 5
+
+- schahname-frontispiz.jpg
+  Quelle: File:Shahnama (Baysunghur) (Gulistan Museum Ms 716) Frontispiece.jpg (https://commons.wikimedia.org/wiki/File:Shahnama_(Baysunghur)_(Gulistan_Museum_Ms_716)_Frontispiece.jpg)
+  Urheber: Baysunghur-Schahname, um 1430
+  Lizenz: Public domain
+  Verwendung: Kapitel 5
+
+- dareios-relief-tachara.jpg
+  Quelle: File:Darius In Parse.JPG (https://commons.wikimedia.org/wiki/File:Darius_In_Parse.JPG)
+  Urheber: Derfash Kaviani
+  Lizenz: CC BY-SA 3.0
+  Verwendung: Kapitel 6, Steckbrief Dareios I., Hochformat
+
+- chosrau-muenze.jpg
+  Quelle: File:Drachma Khosrow I Anushirvan (5390188708).jpg (https://commons.wikimedia.org/wiki/File:Drachma_Khosrow_I_Anushirvan_(5390188708).jpg)
+  Urheber: dynamosquito
+  Lizenz: CC BY-SA 2.0
+  Verwendung: Kapitel 6, Steckbrief Chosrau I.
+
+- pasargadae-grab-kyros.jpg
+  Quelle: File:Pasargadae, Irán, 2016-09-24, DD 07.jpg (https://commons.wikimedia.org/wiki/File:Pasargadae,_Ir%C3%A1n,_2016-09-24,_DD_07.jpg)
+  Urheber: Diego Delso
+  Lizenz: CC BY-SA 4.0
+  Verwendung: Kapitel 6, Steckbrief Pasargadae

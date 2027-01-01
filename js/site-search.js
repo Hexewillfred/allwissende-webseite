@@ -4,7 +4,7 @@
 (function () {
   "use strict";
 
-  var INDEX_URL = "data/search-index.json?v=search8";
+  var INDEX_URL = "data/search-index.json?v=search9";
   var MOBILE_QUERY = "(max-width: 780px)";
   var MAX_RESULTS = 10;
 
