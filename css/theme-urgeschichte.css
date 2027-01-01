@@ -1,0 +1,897 @@
+/* ==========================================================================
+   Theme: Urgeschichte & Steinzeit (body.theme-urgeschichte)
+   Höhlen-Ocker / Holzkohle-Schwarz / Feuerstein-Grau / Rötel-Rot.
+   Eigenes Layout: Deckblatt als „Grabungsprofil“ mit Textfeld links und
+   Panorama rechts, Kapitel als geschichtete Erdschichten (Stratigrafie),
+   Kapitelseiten mit Randspalte rechts.
+   ========================================================================== */
+
+body.theme-urgeschichte {
+  --ug-bg: #121110;
+  --ug-surface: rgba(24, 22, 20, 0.90);
+  --ug-surface-2: rgba(33, 30, 27, 0.94);
+  --ug-flint: #2a2b2d;
+  --ug-border: rgba(192, 138, 62, 0.26);
+  --ug-border-strong: rgba(192, 138, 62, 0.5);
+  --ug-text: #ece4d6;
+  --ug-muted: #b9ad9b;
+  --ug-heading: #f4ecdd;
+  --ug-ochre: #c08a3e;
+  --ug-ochre-soft: rgba(192, 138, 62, 0.15);
+  --ug-red: #a8402f;
+  --ug-red-bright: #d9694f;
+  --ug-red-soft: rgba(168, 64, 47, 0.18);
+
+  --bg: var(--ug-bg);
+  --surface: #1b1917;
+  --surface-2: #24211e;
+  --text: var(--ug-text);
+  --muted: var(--ug-muted);
+  --accent: var(--ug-ochre);
+  --accent-soft: var(--ug-ochre-soft);
+  --border: var(--ug-border);
+
+  background-color: var(--ug-bg);
+  background-image:
+    linear-gradient(180deg, rgba(18, 17, 16, 0.82) 0%, rgba(18, 17, 16, 0.86) 50%, rgba(14, 13, 12, 0.93) 100%),
+    url("../images/urgeschichte/hintergrund-cueva-manos.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: var(--ug-text);
+}
+
+body.theme-urgeschichte .topbar {
+  background: rgba(16, 15, 14, 0.92);
+  border-bottom: 1px solid var(--ug-border);
+  backdrop-filter: blur(10px);
+}
+
+body.theme-urgeschichte .nav a.active,
+body.theme-urgeschichte .nav a:hover {
+  color: var(--ug-heading);
+  border-color: var(--ug-ochre);
+}
+
+body.theme-urgeschichte main {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3.5rem;
+}
+
+body.theme-urgeschichte .breadcrumb {
+  margin: 0 0 1.2rem;
+  font-size: 0.9rem;
+  color: var(--ug-muted);
+}
+
+body.theme-urgeschichte .breadcrumb a {
+  color: #e0b878;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(192, 138, 62, 0.4);
+}
+
+body.theme-urgeschichte .breadcrumb a:hover {
+  color: #ffffff;
+  border-bottom-color: var(--ug-red-bright);
+}
+
+body.theme-urgeschichte a {
+  color: #e2a08c;
+}
+
+body.theme-urgeschichte a:hover {
+  color: #f6c9ba;
+}
+
+/* ---------- Deckblatt: Grabungsprofil (Text links, Panorama rechts) ---------- */
+body.theme-urgeschichte .ug-cover {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.25fr);
+  border-radius: 6px 18px 6px 18px;
+  overflow: hidden;
+  border: 1px solid var(--ug-border-strong);
+  background: linear-gradient(160deg, rgba(30, 26, 22, 0.97), rgba(18, 17, 16, 0.98));
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.55);
+  margin-bottom: 1.75rem;
+}
+
+body.theme-urgeschichte .ug-cover-strata {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 14px;
+  background: repeating-linear-gradient(
+    180deg,
+    #3a2a1a 0 18px,
+    #c08a3e 18px 24px,
+    #2a2b2d 24px 46px,
+    #a8402f 46px 50px,
+    #4a3520 50px 72px
+  );
+  opacity: 0.9;
+}
+
+body.theme-urgeschichte .ug-cover-text {
+  padding: 2.2rem 1.9rem 2.2rem 2.6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+body.theme-urgeschichte .ug-kicker {
+  margin: 0 0 0.8rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #d8a860;
+}
+
+body.theme-urgeschichte .ug-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+body.theme-urgeschichte .ug-badge,
+body.theme-urgeschichte .ug-chapter-badge {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  white-space: nowrap;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.24rem 0.7rem;
+  border-radius: 3px;
+  background: var(--ug-red-soft);
+  color: #f1bfae;
+  border: 1px solid rgba(217, 105, 79, 0.5);
+}
+
+body.theme-urgeschichte .ug-badge--flint {
+  background: rgba(120, 124, 130, 0.18);
+  color: #d3d5d8;
+  border-color: rgba(170, 174, 180, 0.42);
+}
+
+body.theme-urgeschichte .ug-cover h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+  line-height: 1.1;
+  color: var(--ug-heading);
+  letter-spacing: -0.01em;
+}
+
+body.theme-urgeschichte .ug-cover-sub {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.5;
+  color: #e0b878;
+}
+
+body.theme-urgeschichte .ug-cover-media {
+  margin: 0;
+  position: relative;
+  min-height: 280px;
+  background: #0e0d0c;
+  border-left: 3px solid var(--ug-ochre);
+}
+
+body.theme-urgeschichte .ug-cover-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  object-position: center 55%;
+  display: block;
+}
+
+body.theme-urgeschichte .ug-cover-media figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.6rem 1rem 0.7rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: #e6dccb;
+  background: linear-gradient(180deg, rgba(14, 13, 12, 0) 0%, rgba(14, 13, 12, 0.88) 70%);
+}
+
+/* ---------- Abschnitte & Überschriften (keine Deko-Zeichen) ---------- */
+body.theme-urgeschichte .ug-section {
+  background: var(--ug-surface);
+  border: 1px solid var(--ug-border);
+  border-radius: 4px 14px 4px 14px;
+  padding: 1.65rem 1.75rem;
+  margin-bottom: 1.65rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.34);
+}
+
+body.theme-urgeschichte .ug-section h2,
+body.theme-urgeschichte .ug-article h2 {
+  margin: 0 0 0.95rem;
+  padding: 0 0 0.45rem 0.8rem;
+  border-left: 4px solid var(--ug-ochre);
+  border-bottom: 1px solid var(--ug-border);
+  font-size: clamp(1.28rem, 2.2vw, 1.55rem);
+  line-height: 1.28;
+  color: var(--ug-heading);
+}
+
+body.theme-urgeschichte .ug-article h2 {
+  margin-top: 2.1rem;
+}
+
+body.theme-urgeschichte .ug-article h2.ug-group-title {
+  margin-top: 2.2rem;
+  border-left-color: var(--ug-red);
+  color: #f1bfae;
+  font-size: clamp(1.15rem, 2vw, 1.35rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+body.theme-urgeschichte .ug-prose p {
+  margin: 0 0 1.05rem;
+  line-height: 1.76;
+  color: var(--ug-text);
+  font-size: 1rem;
+}
+
+body.theme-urgeschichte .ug-prose p:last-child {
+  margin-bottom: 0;
+}
+
+body.theme-urgeschichte .ug-prose--lead p:first-child::first-letter {
+  float: left;
+  font-size: 3.1rem;
+  line-height: 0.9;
+  padding: 0.2rem 0.5rem 0 0;
+  color: var(--ug-ochre);
+  font-weight: 700;
+}
+
+body.theme-urgeschichte .ug-prose strong {
+  color: #f3d7a6;
+}
+
+/* ---------- Faktenband (max. 4 Spalten Desktop / 2 mobil, streng odd/even) ---------- */
+body.theme-urgeschichte .ug-facts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+body.theme-urgeschichte .ug-fact {
+  border-radius: 3px 10px 3px 10px;
+  padding: 0.95rem 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+  min-width: 0;
+  border: 1px solid var(--ug-border);
+}
+
+body.theme-urgeschichte .ug-facts-grid > .ug-fact:nth-child(odd) {
+  background: linear-gradient(180deg, rgba(74, 53, 32, 0.92), rgba(40, 31, 22, 0.95));
+  border-top: 3px solid var(--ug-ochre);
+}
+
+body.theme-urgeschichte .ug-facts-grid > .ug-fact:nth-child(even) {
+  background: linear-gradient(180deg, rgba(27, 25, 23, 0.96), rgba(18, 17, 16, 0.96));
+  border-top: 3px solid var(--ug-red);
+}
+
+body.theme-urgeschichte .ug-facts-grid > .ug-fact:nth-child(odd) .ug-fact-label {
+  color: #e6b86e;
+}
+
+body.theme-urgeschichte .ug-facts-grid > .ug-fact:nth-child(even) .ug-fact-label {
+  color: #e58b74;
+}
+
+body.theme-urgeschichte .ug-fact-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+body.theme-urgeschichte .ug-fact-value {
+  font-size: 0.96rem;
+  line-height: 1.5;
+  color: var(--ug-heading);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+body.theme-urgeschichte .ug-fact-note {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  font-size: 0.78rem;
+  line-height: 1.42;
+  color: var(--ug-muted);
+  border-top: 1px dashed rgba(192, 138, 62, 0.25);
+}
+
+/* ---------- Tabellen (mobil seitlich scrollbar) ---------- */
+body.theme-urgeschichte .ug-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--ug-border);
+  border-radius: 4px 10px 4px 10px;
+  background: rgba(16, 15, 14, 0.86);
+  margin: 1.15rem 0 1.35rem;
+}
+
+body.theme-urgeschichte .ug-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.52;
+  min-width: 560px;
+}
+
+body.theme-urgeschichte .ug-table--wide {
+  min-width: 720px;
+}
+
+body.theme-urgeschichte .ug-table th,
+body.theme-urgeschichte .ug-table td {
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(192, 138, 62, 0.18);
+}
+
+body.theme-urgeschichte .ug-table thead th {
+  background: rgba(42, 43, 45, 0.96);
+  color: #e6c48c;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--ug-ochre);
+}
+
+body.theme-urgeschichte .ug-table tbody tr:nth-child(even) {
+  background: rgba(192, 138, 62, 0.05);
+}
+
+body.theme-urgeschichte .ug-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+body.theme-urgeschichte .ug-table td:first-child {
+  font-weight: 600;
+  color: var(--ug-heading);
+}
+
+body.theme-urgeschichte .ug-table--timeline td:first-child {
+  white-space: nowrap;
+  color: #e6b86e;
+}
+
+/* ---------- Kapitel als Erdschichten (Stratigrafie) ---------- */
+body.theme-urgeschichte .ug-strata {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  position: relative;
+}
+
+body.theme-urgeschichte .ug-stratum-card {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 1.2rem;
+  align-items: stretch;
+  text-decoration: none;
+  color: var(--ug-text);
+  border: 1px solid var(--ug-border);
+  border-radius: 3px 12px 3px 12px;
+  overflow: hidden;
+  background: var(--ug-surface-2);
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+body.theme-urgeschichte .ug-stratum:nth-child(even) .ug-stratum-card {
+  grid-template-columns: minmax(0, 1fr) 230px;
+}
+
+body.theme-urgeschichte .ug-stratum:nth-child(even) .ug-stratum-media {
+  order: 2;
+}
+
+body.theme-urgeschichte .ug-stratum:nth-child(odd) .ug-stratum-card {
+  border-left: 6px solid var(--ug-ochre);
+}
+
+body.theme-urgeschichte .ug-stratum:nth-child(even) .ug-stratum-card {
+  border-right: 6px solid var(--ug-red);
+  background: rgba(27, 25, 23, 0.95);
+}
+
+body.theme-urgeschichte .ug-stratum-card:hover,
+body.theme-urgeschichte .ug-stratum-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--ug-ochre);
+}
+
+body.theme-urgeschichte .ug-stratum-media {
+  display: block;
+  background: #0e0d0c;
+  min-height: 150px;
+}
+
+body.theme-urgeschichte .ug-stratum-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+body.theme-urgeschichte .ug-stratum-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1rem 1.2rem 1.05rem;
+  min-width: 0;
+}
+
+body.theme-urgeschichte .ug-stratum-body .ug-chapter-badge {
+  align-self: flex-start;
+}
+
+body.theme-urgeschichte .ug-stratum-title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.32;
+  color: var(--ug-heading);
+}
+
+body.theme-urgeschichte .ug-stratum-desc {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ug-muted);
+}
+
+body.theme-urgeschichte .ug-stratum-more {
+  margin-top: auto;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #e0b878;
+}
+
+body.theme-urgeschichte .ug-crosslinks {
+  margin: 1.2rem 0 0;
+  padding: 0.8rem 1rem;
+  border-left: 4px solid var(--ug-red);
+  background: rgba(168, 64, 47, 0.10);
+  font-size: 0.93rem;
+  line-height: 1.5;
+  color: var(--ug-text);
+}
+
+/* ---------- Kapitelseiten ---------- */
+body.theme-urgeschichte .ug-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+body.theme-urgeschichte .ug-article {
+  background: var(--ug-surface);
+  border: 1px solid var(--ug-border);
+  border-radius: 4px 14px 4px 14px;
+  padding: 1.75rem 1.85rem;
+  min-width: 0;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.36);
+}
+
+body.theme-urgeschichte .ug-article-header {
+  margin-bottom: 1.35rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--ug-border);
+}
+
+body.theme-urgeschichte .ug-article-header h1 {
+  margin: 0.7rem 0 0;
+  font-size: clamp(1.55rem, 3vw, 2.15rem);
+  line-height: 1.2;
+  color: var(--ug-heading);
+}
+
+body.theme-urgeschichte .ug-aside {
+  position: sticky;
+  top: 5.2rem;
+  background: var(--ug-surface);
+  border: 1px solid var(--ug-border);
+  border-top: 4px solid var(--ug-ochre);
+  border-radius: 4px 12px 4px 12px;
+  padding: 1.2rem 1.15rem;
+  font-size: 0.88rem;
+}
+
+body.theme-urgeschichte .ug-aside h2 {
+  margin: 0 0 0.7rem;
+  font-size: 0.92rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #e6c48c;
+  border-bottom: 1px solid var(--ug-border);
+  padding-bottom: 0.45rem;
+}
+
+body.theme-urgeschichte .ug-aside dl {
+  margin: 0 0 1rem;
+}
+
+body.theme-urgeschichte .ug-aside dt {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #e58b74;
+  margin-top: 0.6rem;
+  font-weight: 700;
+}
+
+body.theme-urgeschichte .ug-aside dt:first-child {
+  margin-top: 0;
+}
+
+body.theme-urgeschichte .ug-aside dd {
+  margin: 0.15rem 0 0;
+  color: var(--ug-text);
+  line-height: 1.45;
+}
+
+body.theme-urgeschichte .ug-aside-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  border-top: 1px solid var(--ug-border);
+  padding-top: 0.8rem;
+}
+
+body.theme-urgeschichte .ug-aside-nav a {
+  display: block;
+  padding: 0.42rem 0.6rem;
+  border-radius: 4px;
+  text-decoration: none;
+  color: var(--ug-muted);
+  line-height: 1.35;
+  font-size: 0.84rem;
+  border: 1px solid transparent;
+}
+
+body.theme-urgeschichte .ug-aside-nav a:hover {
+  color: var(--ug-heading);
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--ug-border);
+}
+
+body.theme-urgeschichte .ug-aside-nav a[aria-current="page"] {
+  color: var(--ug-heading);
+  background: var(--ug-ochre-soft);
+  border-color: rgba(192, 138, 62, 0.5);
+  font-weight: 700;
+}
+
+/* ---------- Abbildungen ---------- */
+body.theme-urgeschichte .ug-hero-figure {
+  margin: 0 0 1.5rem;
+  border-radius: 3px 12px 3px 12px;
+  overflow: hidden;
+  border: 1px solid var(--ug-border);
+  background: #0e0d0c;
+}
+
+body.theme-urgeschichte .ug-hero-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+body.theme-urgeschichte .ug-hero-figure figcaption,
+body.theme-urgeschichte .ug-figure figcaption {
+  padding: 0.65rem 0.9rem;
+  font-size: 0.82rem;
+  line-height: 1.48;
+  color: var(--ug-muted);
+  background: rgba(14, 13, 12, 0.94);
+  border-top: 1px solid rgba(192, 138, 62, 0.18);
+}
+
+body.theme-urgeschichte .ug-figure {
+  margin: 1.4rem auto 1.55rem;
+  border-radius: 3px 12px 3px 12px;
+  overflow: hidden;
+  border: 1px solid var(--ug-border);
+  background: #0e0d0c;
+}
+
+body.theme-urgeschichte .ug-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+body.theme-urgeschichte .figure--portrait {
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body.theme-urgeschichte .figure--portrait img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Quadratische Fundstücke nicht überbreit zeigen */
+body.theme-urgeschichte .ug-figure:has(img[src*="faustkeil"]),
+body.theme-urgeschichte .ug-figure:has(img[src*="nebra-scheibe"]),
+body.theme-urgeschichte .ug-figure:has(img[src*="dmanisi"]) {
+  max-width: 560px;
+}
+
+/* ---------- Steckbriefe (Kapitel 6) ---------- */
+body.theme-urgeschichte .ug-steckbrief {
+  margin: 1.6rem 0 1.9rem;
+  padding: 1.3rem 1.4rem 1.4rem;
+  border-radius: 3px 12px 3px 12px;
+  background: var(--ug-surface-2);
+  border: 1px solid var(--ug-border);
+  border-top: 4px solid var(--ug-ochre);
+}
+
+body.theme-urgeschichte .ug-steckbrief--ort {
+  border-top-color: var(--ug-red);
+  background: rgba(27, 25, 23, 0.95);
+}
+
+body.theme-urgeschichte .ug-steckbrief h2 {
+  margin-top: 0 !important;
+  margin-bottom: 0.95rem;
+}
+
+body.theme-urgeschichte .ug-steckbrief-top {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: 1.2rem;
+  align-items: start;
+  margin-bottom: 1.05rem;
+}
+
+body.theme-urgeschichte .ug-steckbrief--ort .ug-steckbrief-top {
+  grid-template-columns: 290px minmax(0, 1fr);
+}
+
+body.theme-urgeschichte .ug-steckbrief-media {
+  margin: 0;
+  border-radius: 3px 9px 3px 9px;
+  overflow: hidden;
+  border: 1px solid rgba(192, 138, 62, 0.45);
+  background: #0e0d0c;
+}
+
+body.theme-urgeschichte .ug-steckbrief-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+body.theme-urgeschichte .ug-steckbrief-media figcaption {
+  padding: 0.45rem 0.6rem;
+  font-size: 0.74rem;
+  line-height: 1.4;
+  color: var(--ug-muted);
+  background: rgba(12, 11, 10, 0.95);
+}
+
+body.theme-urgeschichte .ug-eckdaten {
+  margin: 0;
+  background: rgba(14, 13, 12, 0.72);
+  border: 1px solid rgba(192, 138, 62, 0.42);
+  border-radius: 3px 9px 3px 9px;
+  padding: 0.85rem 1rem;
+}
+
+body.theme-urgeschichte .ug-eckdaten-row {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 0.45rem 0.8rem;
+  padding: 0.42rem 0;
+  border-bottom: 1px solid rgba(192, 138, 62, 0.16);
+  font-size: 0.9rem;
+  line-height: 1.48;
+}
+
+body.theme-urgeschichte .ug-eckdaten-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+body.theme-urgeschichte .ug-eckdaten-row:first-child {
+  padding-top: 0;
+}
+
+body.theme-urgeschichte .ug-eckdaten dt {
+  font-weight: 700;
+  color: #e6c48c;
+  margin: 0;
+}
+
+body.theme-urgeschichte .ug-eckdaten dd {
+  margin: 0;
+  color: var(--ug-text);
+  overflow-wrap: break-word;
+}
+
+/* ---------- Quellen & Pager ---------- */
+body.theme-urgeschichte .ug-sources {
+  margin: 0.8rem 0 0;
+  padding-left: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ug-muted);
+}
+
+body.theme-urgeschichte .ug-sources a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+body.theme-urgeschichte .ug-pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--ug-border);
+}
+
+body.theme-urgeschichte .ug-pager a {
+  display: inline-block;
+  padding: 0.55rem 0.95rem;
+  border-radius: 3px 8px 3px 8px;
+  border: 1px solid var(--ug-border-strong);
+  background: var(--ug-surface-2);
+  color: #e6c48c;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+body.theme-urgeschichte .ug-pager a:hover {
+  border-color: var(--ug-red-bright);
+  background: var(--ug-red-soft);
+  color: #ffffff;
+}
+
+body.theme-urgeschichte .footer {
+  border-top: 1px solid var(--ug-border);
+  background: rgba(12, 11, 10, 0.9);
+  color: var(--ug-muted);
+}
+
+/* ---------- Responsiv ---------- */
+@media (max-width: 980px) {
+  body.theme-urgeschichte .ug-cover {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.theme-urgeschichte .ug-cover-media {
+    border-left: none;
+    border-top: 3px solid var(--ug-ochre);
+    order: -1;
+    aspect-ratio: auto;
+    min-height: 0;
+  }
+  body.theme-urgeschichte .ug-cover-media img {
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+  }
+  body.theme-urgeschichte .ug-cover-media figcaption {
+    position: static;
+    padding: 0.55rem 0.8rem 0.65rem;
+    background: rgba(14, 13, 12, 0.94);
+  }
+  body.theme-urgeschichte .ug-facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  body.theme-urgeschichte .ug-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.theme-urgeschichte .ug-aside {
+    position: static;
+    top: auto;
+  }
+}
+
+@media (max-width: 680px) {
+  body.theme-urgeschichte main {
+    padding: 1rem 0.85rem 2.5rem;
+  }
+  body.theme-urgeschichte .ug-section,
+  body.theme-urgeschichte .ug-article {
+    padding: 1.15rem 1rem;
+  }
+  body.theme-urgeschichte .ug-cover-text {
+    padding: 1.3rem 1rem 1.4rem 1.8rem;
+  }
+  body.theme-urgeschichte .ug-stratum-card,
+  body.theme-urgeschichte .ug-stratum:nth-child(even) .ug-stratum-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.theme-urgeschichte .ug-stratum:nth-child(even) .ug-stratum-media {
+    order: 0;
+  }
+  body.theme-urgeschichte .ug-stratum-media {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+  }
+  body.theme-urgeschichte .ug-steckbrief {
+    padding: 1rem 0.95rem;
+  }
+  body.theme-urgeschichte .ug-steckbrief-top,
+  body.theme-urgeschichte .ug-steckbrief--ort .ug-steckbrief-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.theme-urgeschichte .ug-steckbrief-media {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+  body.theme-urgeschichte .ug-steckbrief--ort .ug-steckbrief-media {
+    max-width: 100%;
+  }
+  body.theme-urgeschichte .ug-eckdaten-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.15rem;
+  }
+  body.theme-urgeschichte .ug-facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  body.theme-urgeschichte .ug-fact {
+    padding: 0.8rem 0.75rem;
+  }
+  body.theme-urgeschichte .ug-fact-label {
+    font-size: 0.72rem;
+    text-transform: none;
+    letter-spacing: 0.01em;
+    overflow-wrap: break-word;
+  }
+  body.theme-urgeschichte .ug-fact-value {
+    font-size: 0.86rem;
+  }
+}

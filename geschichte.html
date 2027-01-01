@@ -4,9 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Geschichte · Allwissende Webseite</title>
-  <meta name="description" content="Geschichts-Hub der Allwissenden Webseite: 29 Themenwelten von der Antike bis zur Gegenwart, geordnet nach vier Epochen-Bereichen, mit interaktiver Weltgeschichts-Zeitleiste und Epochen-Filter." />
+  <meta name="description" content="Geschichts-Hub der Allwissenden Webseite: 30 Themenwelten von der Antike bis zur Gegenwart, geordnet nach vier Epochen-Bereichen, mit interaktiver Weltgeschichts-Zeitleiste und Epochen-Filter." />
   <link rel="stylesheet" href="css/styles.css?v=hist3" />
   <style>
+    /* Panoramamotiv der Urgeschichte-Karte: gesamter Steinkreis im oberen, sichtbaren Kartenbereich */
+    body.theme-geschichte-hub .hist-card-urgeschichte { padding-top: 120px; }
+    body.theme-geschichte-hub .hist-card-urgeschichte::before {
+      bottom: auto;
+      height: 175px;
+      background: var(--hist-card-img) center 60% / 100% auto no-repeat;
+      -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 75%, transparent 100%);
+      mask-image: linear-gradient(180deg, #000 0%, #000 75%, transparent 100%);
+    }
+    body.theme-geschichte-hub .hist-card-urgeschichte::after {
+      background: linear-gradient(180deg, rgba(8, 6, 4, 0.05) 0%, rgba(8, 6, 4, 0.10) 25%, rgba(8, 6, 4, 0.35) 34%, rgba(8, 6, 4, 0.88) 43%, rgba(8, 6, 4, 0.96) 100%);
+    }
     /* Panoramamotiv der Russland-Karte: gesamter Roter Platz statt engem Himmelsausschnitt */
     body.theme-geschichte-hub .hist-card-russland-zarenreich { padding-top: 150px; }
     body.theme-geschichte-hub .hist-card-russland-zarenreich::before {
@@ -59,22 +71,22 @@
     </nav>
 
     <header class="hist-header">
-      <span class="hist-tag">Weltgeschichte · 29 Themenwelten · 4 Epochen-Bereiche</span>
+      <span class="hist-tag">Weltgeschichte · 30 Themenwelten · 4 Epochen-Bereiche</span>
       <h1>Geschichte: Von der Antike bis zur Gegenwart</h1>
       <p>Die <strong>Geschichte</strong> erzählt, wie Menschen über Jahrtausende Gesellschaften, Reiche und Ideen geformt haben: von den frühen Hochkulturen am Nil und in der Ägäis über das Römische Reich, das europäische Mittelalter, Renaissance und Entdeckungsfahrten bis zu Revolutionen, Weltkriegen und dem Kalten Krieg.</p>
-      <p>Dieser Bereich führt durch <strong>29 Themenwelten</strong> mit zusammen <strong>171 Kapiteln</strong>. Die interaktive Zeitleiste zeigt, wann die Themen spielen; die Epochen-Filter ordnen sie in vier Bereiche, darunter drei Längsschnitte durch die Geschichte Indiens, Japans und der Piraterie.</p>
+      <p>Dieser Bereich führt durch <strong>30 Themenwelten</strong> mit zusammen <strong>177 Kapiteln</strong>. Die interaktive Zeitleiste zeigt, wann die Themen spielen; die Epochen-Filter ordnen sie in vier Bereiche, darunter drei Längsschnitte durch die Geschichte Indiens, Japans und der Piraterie.</p>
     </header>
 
     <section class="hist-fact-bar" aria-label="Geschichte in Zahlen">
       <div class="hist-fact">
         <span class="hist-fact-label">Themenwelten</span>
-        <span class="hist-fact-value">29</span>
+        <span class="hist-fact-value">30</span>
         <span class="hist-fact-note">jeweils mit eigenem Deckblatt</span>
       </div>
       <div class="hist-fact">
         <span class="hist-fact-label">Zeitspanne</span>
         <span class="hist-fact-value">Frühzeit bis heute</span>
-        <span class="hist-fact-note">Ägypten ab ca. 4000 v. Chr., Welt seit 1990 bis heute</span>
+        <span class="hist-fact-note">Urgeschichte ab ca. 2,6 Mio. v. Chr., Welt seit 1990 bis heute</span>
       </div>
       <div class="hist-fact">
         <span class="hist-fact-label">Epochen-Bereiche</span>
@@ -83,8 +95,8 @@
       </div>
       <div class="hist-fact">
         <span class="hist-fact-label">Kapitel</span>
-        <span class="hist-fact-value">171</span>
-        <span class="hist-fact-note">zusammen 200 Seiten inklusive Deckblätter</span>
+        <span class="hist-fact-value">177</span>
+        <span class="hist-fact-note">zusammen 207 Seiten inklusive Deckblätter</span>
       </div>
     </section>
 
@@ -116,6 +128,10 @@
               <span style="--p: 0.92">2000</span>
             </div>
             <ol class="hist-tl-rows">
+              <li class="hist-tl-row" data-epoch="antike">
+                <span class="hist-tl-label" aria-hidden="true">Urgeschichte &amp; Steinzeit</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar hist-tl-bar--early" href="urgeschichte.html" data-topic="urgeschichte" style="--s: 0.0000; --e: 0.0700" aria-label="Urgeschichte &amp; Steinzeit"></a></div>
+              </li>
               <li class="hist-tl-row" data-epoch="antike">
                 <span class="hist-tl-label" aria-hidden="true">Altes Ägypten</span>
                 <div class="hist-tl-track"><a class="hist-tl-bar" href="altes-aegypten.html" data-topic="aegypten" style="--s: 0.0000; --e: 0.2944" aria-label="Altes Ägypten"></a></div>
@@ -250,25 +266,33 @@
 
     <section class="hist-topics" id="themen" aria-labelledby="themen-titel">
       <div class="hist-section-heading">
-        <h2 id="themen-titel">Die 29 Themenwelten</h2>
+        <h2 id="themen-titel">Die 30 Themenwelten</h2>
         <p>Nach Epochen geordnet, mit Schnellfilter.</p>
       </div>
 
       <div class="hist-filters" role="group" aria-label="Themen nach Epoche filtern" data-hist-filters>
-        <button type="button" class="hist-filter" data-filter="alle" aria-pressed="true">Alle <span class="hist-filter-count">(29)</span></button>
-        <button type="button" class="hist-filter" data-filter="antike" aria-pressed="false">Antike &amp; Hochkulturen <span class="hist-filter-count">(7)</span></button>
+        <button type="button" class="hist-filter" data-filter="alle" aria-pressed="true">Alle <span class="hist-filter-count">(30)</span></button>
+        <button type="button" class="hist-filter" data-filter="antike" aria-pressed="false">Antike &amp; Hochkulturen <span class="hist-filter-count">(8)</span></button>
         <button type="button" class="hist-filter" data-filter="mittelalter" aria-pressed="false">Mittelalter &amp; Frühe Neuzeit <span class="hist-filter-count">(10)</span></button>
         <button type="button" class="hist-filter" data-filter="moderne" aria-pressed="false">Moderne &amp; Zeitgeschichte <span class="hist-filter-count">(9)</span></button>
         <button type="button" class="hist-filter" data-filter="laengsschnitt" aria-pressed="false">Längsschnitte &amp; Weltkulturen <span class="hist-filter-count">(3)</span></button>
       </div>
-      <p class="hist-filter-status" data-hist-status aria-live="polite">Alle 29 Themen werden angezeigt.</p>
+      <p class="hist-filter-status" data-hist-status aria-live="polite">Alle 30 Themen werden angezeigt.</p>
 
       <section class="hist-epoch" data-epoch="antike" aria-labelledby="epoche-antike">
         <div class="hist-epoch-heading">
           <h3 id="epoche-antike">Antike &amp; frühe Hochkulturen</h3>
-          <span class="hist-epoch-range">ca. 4000 v. Chr. – 1453 n. Chr.</span>
+          <span class="hist-epoch-range">ca. 2,6 Mio. v. Chr. – 1453 n. Chr.</span>
         </div>
         <div class="hist-card-grid">
+          <a class="hist-card hist-card-urgeschichte" href="urgeschichte.html" style="--hist-card-accent: #d9a35a; --hist-card-img: url('../images/urgeschichte/stonehenge-panorama.jpg'); --hist-card-pos: center 55%;">
+            <span class="hist-card-badge">ca. 2,6 Mio.–3000 v. Chr.</span>
+            <div class="hist-card-body">
+              <h4>Urgeschichte &amp; Steinzeit</h4>
+              <p>Von der Menschwerdung und den ersten Steinwerkzeugen über Neandertaler, Homo sapiens und die Höhlenkunst bis zur Neolithischen Revolution, zur Kupferzeit und zu den frühen Hochkulturen.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
           <a class="hist-card hist-card-aegypten" href="altes-aegypten.html">
             <span class="hist-card-badge">ca. 4000–30 v. Chr.</span>
             <div class="hist-card-body">
@@ -536,7 +560,7 @@
   <footer class="footer">
     <p>Allwissende Webseite · Bereich Geschichte</p>
   </footer>
-  <script src="js/history-timeline.js?v=hist8" defer></script>
-  <script src="js/site-search.js?v=search9" defer></script>
+  <script src="js/history-timeline.js?v=hist9" defer></script>
+  <script src="js/site-search.js?v=search10" defer></script>
 </body>
 </html>

@@ -26,6 +26,8 @@
   ];
 
   var TOPICS = {
+    "urgeschichte": { epoch: "antike", period: "ca. 2,6 Mio.–3000 v. Chr. (reicht weit vor den Beginn der Skala bei 4000 v. Chr. zurück)", start: -4000, end: -3000,
+      desc: "Von der Menschwerdung und den ersten Steinwerkzeugen über Neandertaler, Homo sapiens und die Höhlenkunst bis zur Neolithischen Revolution, zur Kupferzeit und zu den frühen Hochkulturen." },
     aegypten: { epoch: "antike", period: "ca. 4000–30 v. Chr.", start: -4000, end: -30,
       desc: "Drei Jahrtausende am Nil: von Prädynastik und Pyramiden über das Neue Reich bis zu Spätzeit und Ptolemäern." },
     griechenland: { epoch: "antike", period: "ca. 2000–30 v. Chr.", start: -2000, end: -30,
