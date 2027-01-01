@@ -1,0 +1,683 @@
+/* Die islamische Welt & die Kalifate – Nachtblau / Smaragdgrün / Arabesken-Gold / Sandstein
+   Eigene Theme-Datei (css/theme-islamische-welt.css), damit css/styles.css unberührt bleibt. */
+
+body.theme-islamische-welt {
+  --bg: #0f1626;
+  --surface: #16203a;
+  --surface-2: #1b2942;
+  --text: #ece4d3;
+  --muted: #bdb39f;
+  --accent: #c9a24d;
+  --accent-soft: rgba(201, 162, 77, 0.16);
+  --iw-nacht: #0f1626;
+  --iw-nacht-2: #16203a;
+  --iw-smaragd: #1f7a5c;
+  --iw-smaragd-hell: #4fb894;
+  --iw-gold: #c9a24d;
+  --iw-gold-hell: #e6cc86;
+  --iw-sand: #b89b72;
+  --border: rgba(184, 155, 114, 0.32);
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+body.theme-islamische-welt .topbar {
+  background: rgba(15, 22, 38, 0.94);
+  border-bottom: 1px solid rgba(201, 162, 77, 0.35);
+}
+body.theme-islamische-welt .brand-mark {
+  background: linear-gradient(135deg, #c9a24d, #e6cc86);
+  color: #0f1626;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+body.theme-islamische-welt .nav a:hover,
+body.theme-islamische-welt .nav a.active {
+  background: var(--accent-soft);
+  color: var(--iw-gold-hell);
+}
+body.theme-islamische-welt .breadcrumb a { color: var(--iw-gold-hell); }
+body.theme-islamische-welt a { overflow-wrap: anywhere; }
+body.theme-islamische-welt strong { color: #f6efdf; }
+body.theme-islamische-welt .iw-prose em { color: #d9c79c; }
+
+/* Zeitraum- / Kapitel-Badge */
+body.theme-islamische-welt .iw-badge {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  padding: 0.32rem 1rem;
+  border-radius: 999px 999px 999px 999px;
+  border: 1.5px solid var(--iw-gold);
+  background: linear-gradient(90deg, rgba(31, 122, 92, 0.45), rgba(201, 162, 77, 0.2));
+  color: #f1e2b6;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  line-height: 1.45;
+}
+
+/* Deckblatt-Kopf: Bild links, Titel rechts in einem Bogenrahmen */
+body.theme-islamische-welt .iw-masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 0;
+  margin-top: 0.6rem;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(201, 162, 77, 0.45);
+  background: linear-gradient(160deg, rgba(22, 32, 58, 0.96), rgba(15, 42, 38, 0.96));
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+body.theme-islamische-welt .iw-masthead-media {
+  min-width: 0;
+  background: #0a0f1b;
+  display: flex;
+  align-items: center;
+}
+body.theme-islamische-welt .iw-masthead-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+body.theme-islamische-welt .iw-masthead-body {
+  position: relative;
+  padding: 2.2rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.9rem;
+  min-width: 0;
+  border-left: 3px double rgba(201, 162, 77, 0.55);
+}
+body.theme-islamische-welt .iw-masthead-body h1 {
+  margin: 0;
+  font-size: clamp(1.55rem, 2.4vw, 2.25rem);
+  line-height: 1.2;
+  color: #f6efdf;
+}
+body.theme-islamische-welt .iw-caption {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+@media (max-width: 900px) {
+  body.theme-islamische-welt .iw-masthead { grid-template-columns: minmax(0, 1fr); }
+  body.theme-islamische-welt .iw-masthead-media img { height: auto; aspect-ratio: 16 / 10; }
+  body.theme-islamische-welt .iw-masthead-body { border-left: 0; border-top: 3px double rgba(201, 162, 77, 0.55); padding: 1.4rem 1.2rem 1.5rem; }
+}
+
+/* Kapitelkopf mit Bogenkontur */
+body.theme-islamische-welt .iw-chapter-head {
+  margin-top: 0.4rem;
+  padding: 1.6rem 1.8rem 1.5rem;
+  border-radius: 90px 90px 16px 16px;
+  border: 1px solid rgba(201, 162, 77, 0.4);
+  border-top: 3px solid var(--iw-gold);
+  background:
+    radial-gradient(ellipse 420px 200px at 50% 0%, rgba(31, 122, 92, 0.35), transparent 70%),
+    linear-gradient(180deg, rgba(22, 32, 58, 0.95), rgba(15, 22, 38, 0.95));
+  text-align: center;
+}
+body.theme-islamische-welt .iw-chapter-head h1 {
+  margin: 0.8rem 0 0;
+  font-size: clamp(1.45rem, 2.4vw, 2.1rem);
+  color: #f6efdf;
+  line-height: 1.22;
+}
+body.theme-islamische-welt .iw-chapter-head p {
+  margin: 0.9rem auto 0;
+  max-width: 80ch;
+  text-align: left;
+  color: #ddd3bf;
+}
+@media (max-width: 600px) {
+  body.theme-islamische-welt .iw-chapter-head { border-radius: 40px 40px 14px 14px; padding: 1.3rem 1rem 1.2rem; }
+}
+
+body.theme-islamische-welt .article-hero {
+  border-color: rgba(184, 155, 114, 0.5);
+  background: #0a0f1b;
+  margin-top: 1.3rem;
+}
+body.theme-islamische-welt .article-hero img {
+  max-height: 480px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+body.theme-islamische-welt .article-hero .caption {
+  background: rgba(22, 32, 58, 0.96);
+  border-top: 1px solid rgba(201, 162, 77, 0.28);
+  color: var(--muted);
+}
+
+/* Abschnittsüberschriften: keine Rauten, kein Deko-Symbol */
+body.theme-islamische-welt .iw-section-title {
+  font-size: 1.32rem;
+  color: var(--iw-gold-hell);
+  margin: 2rem 0 0.95rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(201, 162, 77, 0.35);
+}
+body.theme-islamische-welt .iw-section-title::before,
+body.theme-islamische-welt .iw-prose h2::before,
+body.theme-islamische-welt h2::before { content: none; }
+
+/* Faktenband: Desktop max. 4 Spalten, mobil max. 2; Farben streng abwechselnd */
+body.theme-islamische-welt .iw-fact-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+body.theme-islamische-welt .iw-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.95rem 1rem 1rem;
+  border-radius: 6px 6px 14px 14px;
+  border: 1px solid rgba(184, 155, 114, 0.38);
+  border-top: 4px solid var(--iw-gold);
+  min-width: 0;
+}
+body.theme-islamische-welt .iw-fact:nth-child(odd) {
+  background: linear-gradient(180deg, rgba(27, 41, 70, 0.96), rgba(15, 22, 38, 0.97));
+  border-top-color: var(--iw-gold);
+}
+body.theme-islamische-welt .iw-fact:nth-child(even) {
+  background: linear-gradient(180deg, rgba(22, 66, 56, 0.96), rgba(13, 36, 32, 0.97));
+  border-top-color: var(--iw-smaragd-hell);
+}
+body.theme-islamische-welt .iw-fact-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--iw-gold-hell);
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+body.theme-islamische-welt .iw-fact:nth-child(even) .iw-fact-label { color: #8fd8bd; }
+body.theme-islamische-welt .iw-fact-value {
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #f6efdf;
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+body.theme-islamische-welt .iw-fact-note {
+  font-size: 0.83rem;
+  color: var(--muted);
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+@media (max-width: 900px) {
+  body.theme-islamische-welt .iw-fact-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 340px) {
+  body.theme-islamische-welt .iw-fact-bar { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Überblickstext */
+body.theme-islamische-welt .iw-intro {
+  margin-top: 1.8rem;
+  padding: 1.5rem 1.7rem;
+  border-radius: 14px;
+  background: rgba(22, 32, 58, 0.92);
+  border: 1px solid rgba(184, 155, 114, 0.35);
+  border-left: 4px solid var(--iw-smaragd);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+body.theme-islamische-welt .iw-intro p + p { margin-top: 0.9rem; }
+body.theme-islamische-welt .iw-intro p { color: #e0d7c4; }
+
+/* Dynastien-Band */
+body.theme-islamische-welt .iw-dynasties {
+  list-style: none;
+  margin: 1.4rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+body.theme-islamische-welt .iw-dyn {
+  min-width: 0;
+  padding: 0.7rem 0.6rem 0.75rem;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid rgba(184, 155, 114, 0.35);
+  background: rgba(22, 32, 58, 0.9);
+  position: relative;
+}
+body.theme-islamische-welt .iw-dyn::after {
+  content: "";
+  display: block;
+  height: 4px;
+  margin-top: 0.5rem;
+  border-radius: 2px;
+  background: var(--iw-sand);
+}
+body.theme-islamische-welt .iw-dyn--raschidun::after { background: #b89b72; }
+body.theme-islamische-welt .iw-dyn--umayyaden::after { background: #c9a24d; }
+body.theme-islamische-welt .iw-dyn--abbasiden::after { background: #4fb894; }
+body.theme-islamische-welt .iw-dyn--regional::after { background: #7f9cc9; }
+body.theme-islamische-welt .iw-dyn--rasul::after { background: #e6cc86; }
+body.theme-islamische-welt .iw-dyn-years {
+  display: block;
+  font-weight: 800;
+  color: var(--iw-gold-hell);
+  font-size: 0.95rem;
+}
+body.theme-islamische-welt .iw-dyn-name {
+  display: block;
+  font-size: 0.82rem;
+  color: #ddd3bf;
+  margin-top: 0.15rem;
+  overflow-wrap: break-word;
+}
+@media (max-width: 900px) {
+  body.theme-islamische-welt .iw-dynasties { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  body.theme-islamische-welt .iw-dynasties { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Tabellen */
+body.theme-islamische-welt .iw-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 1.15rem 0 1.35rem;
+  border-radius: 10px;
+  border: 1px solid rgba(184, 155, 114, 0.42);
+  background: rgba(11, 17, 30, 0.92);
+  -webkit-overflow-scrolling: touch;
+}
+body.theme-islamische-welt .iw-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #e6decc;
+}
+body.theme-islamische-welt .iw-table th,
+body.theme-islamische-welt .iw-table td {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(31, 122, 92, 0.55);
+}
+body.theme-islamische-welt .iw-table th {
+  background: rgba(31, 122, 92, 0.32);
+  color: var(--iw-gold-hell);
+  font-weight: 700;
+  white-space: nowrap;
+}
+body.theme-islamische-welt .iw-table tbody tr:nth-child(even) td { background: rgba(201, 162, 77, 0.05); }
+body.theme-islamische-welt .iw-zeittafel td:first-child {
+  white-space: nowrap;
+  color: var(--iw-gold-hell);
+  font-weight: 700;
+}
+
+/* Kapitelkarten */
+body.theme-islamische-welt .iw-chapter-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+body.theme-islamische-welt .iw-chapter-item { min-width: 0; }
+body.theme-islamische-welt .iw-chapter-card {
+  display: grid;
+  grid-template-columns: minmax(0, 200px) minmax(0, 1fr);
+  height: 100%;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid rgba(184, 155, 114, 0.42);
+  background: linear-gradient(135deg, rgba(22, 32, 58, 0.96), rgba(15, 34, 34, 0.96));
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+body.theme-islamische-welt .iw-chapter-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--iw-gold);
+}
+body.theme-islamische-welt .iw-chapter-media {
+  display: block;
+  min-width: 0;
+  background: #0a0f1b;
+  border-right: 3px double rgba(201, 162, 77, 0.5);
+}
+body.theme-islamische-welt .iw-chapter-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  object-fit: cover;
+}
+body.theme-islamische-welt .iw-chapter-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1rem 1.1rem 1.05rem;
+  min-width: 0;
+}
+body.theme-islamische-welt .iw-chapter-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+body.theme-islamische-welt .iw-chapter-idx {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(201, 162, 77, 0.18);
+  border: 1px solid rgba(201, 162, 77, 0.6);
+  color: var(--iw-gold-hell);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+body.theme-islamische-welt .iw-chapter-kicker {
+  font-size: 0.78rem;
+  color: #8fd8bd;
+  font-weight: 600;
+}
+body.theme-islamische-welt .iw-chapter-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #f6efdf;
+  line-height: 1.3;
+}
+body.theme-islamische-welt .iw-chapter-desc {
+  font-size: 0.88rem;
+  color: #cfc5b1;
+  line-height: 1.5;
+}
+body.theme-islamische-welt .iw-chapter-more {
+  margin-top: auto;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--iw-gold-hell);
+}
+@media (max-width: 1000px) {
+  body.theme-islamische-welt .iw-chapter-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  body.theme-islamische-welt .iw-chapter-card { grid-template-columns: minmax(0, 1fr); }
+  body.theme-islamische-welt .iw-chapter-media { border-right: 0; border-bottom: 3px double rgba(201, 162, 77, 0.5); }
+  body.theme-islamische-welt .iw-chapter-media img { height: auto; min-height: 0; aspect-ratio: 16 / 9; }
+}
+
+/* Querverweise */
+body.theme-islamische-welt .iw-related {
+  margin-top: 1.8rem;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  border: 1px dashed rgba(79, 184, 148, 0.6);
+  background: rgba(31, 122, 92, 0.14);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.7rem;
+  align-items: center;
+}
+body.theme-islamische-welt .iw-related strong { color: #8fd8bd; margin-right: 0.3rem; }
+body.theme-islamische-welt .iw-related a {
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(22, 32, 58, 0.92);
+  border: 1px solid rgba(201, 162, 77, 0.5);
+  color: var(--iw-gold-hell);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+body.theme-islamische-welt .iw-related a:hover { border-color: var(--iw-gold); color: #fff; }
+
+/* Sprungnavigation */
+body.theme-islamische-welt .jump-nav a {
+  background: rgba(31, 122, 92, 0.22);
+  color: #d9c79c;
+  border: 1px solid rgba(201, 162, 77, 0.32);
+}
+body.theme-islamische-welt .jump-nav a:hover { background: rgba(201, 162, 77, 0.22); color: #f6efdf; }
+
+/* Artikel-Layout mit Randspalte */
+body.theme-islamische-welt .iw-article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 1.3rem;
+}
+body.theme-islamische-welt .content-panel {
+  background: rgba(20, 29, 50, 0.93);
+  border-color: rgba(184, 155, 114, 0.35);
+  min-width: 0;
+}
+body.theme-islamische-welt .iw-prose { color: #e0d7c4; }
+body.theme-islamische-welt .iw-prose h2 {
+  color: var(--iw-gold-hell);
+  font-size: 1.32rem;
+  margin: 1.9rem 0 0.7rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(201, 162, 77, 0.32);
+  scroll-margin-top: 5rem;
+}
+body.theme-islamische-welt .iw-prose h2:first-child { margin-top: 0; }
+body.theme-islamische-welt .iw-prose h3 { color: #8fd8bd; margin: 1.3rem 0 0.5rem; }
+body.theme-islamische-welt .iw-prose p + p { margin-top: 0.85rem; }
+body.theme-islamische-welt .iw-prose ul,
+body.theme-islamische-welt .iw-prose ol { margin: 0.7rem 0 0.9rem 1.3rem; }
+body.theme-islamische-welt .iw-prose li + li { margin-top: 0.4rem; }
+body.theme-islamische-welt .iw-prose a { color: var(--iw-gold-hell); text-decoration: underline; text-decoration-color: rgba(201, 162, 77, 0.45); text-underline-offset: 2px; }
+body.theme-islamische-welt .iw-prose a:hover { color: #f6e7b8; }
+body.theme-islamische-welt .iw-sources { overflow-wrap: anywhere; }
+body.theme-islamische-welt .iw-sources li { overflow-wrap: anywhere; word-break: break-word; }
+body.theme-islamische-welt .iw-sources a { overflow-wrap: anywhere; word-break: break-word; }
+
+body.theme-islamische-welt .iw-aside {
+  position: sticky;
+  top: 5rem;
+  padding: 1.1rem 1.15rem 1.2rem;
+  border-radius: 14px;
+  border: 1px solid rgba(184, 155, 114, 0.42);
+  border-top: 4px solid var(--iw-smaragd);
+  background: rgba(22, 32, 58, 0.94);
+  min-width: 0;
+}
+body.theme-islamische-welt .iw-aside h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.05rem;
+  color: var(--iw-gold-hell);
+}
+body.theme-islamische-welt .iw-aside dl { display: grid; gap: 0.55rem; font-size: 0.88rem; margin: 0; }
+body.theme-islamische-welt .iw-aside dt { color: #8fd8bd; font-weight: 700; }
+body.theme-islamische-welt .iw-aside dd { color: var(--muted); margin: 0.1rem 0 0; }
+body.theme-islamische-welt .iw-aside .iw-aside-nav {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(184, 155, 114, 0.35);
+  font-size: 0.86rem;
+}
+body.theme-islamische-welt .iw-aside .iw-aside-nav a { color: #cfc5b1; text-decoration: none; }
+body.theme-islamische-welt .iw-aside .iw-aside-nav a:hover { color: var(--iw-gold-hell); }
+body.theme-islamische-welt .iw-aside .iw-aside-nav a[aria-current="page"] { color: var(--iw-gold-hell); font-weight: 700; }
+
+/* Abbildungen */
+body.theme-islamische-welt .figure {
+  margin: 1.2rem 0 1.4rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(184, 155, 114, 0.5);
+  background: #0a0f1b;
+}
+body.theme-islamische-welt .figure img { display: block; width: 100%; height: auto; }
+body.theme-islamische-welt .figure figcaption {
+  padding: 0.6rem 0.9rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  background: rgba(22, 32, 58, 0.96);
+  color: var(--muted);
+  border-top: 1px solid rgba(201, 162, 77, 0.25);
+}
+body.theme-islamische-welt .figure.figure--portrait { max-width: 440px; margin-left: auto; margin-right: auto; }
+body.theme-islamische-welt .figure.figure--portrait img { width: 100%; height: auto; object-fit: contain; }
+body.theme-islamische-welt .figure.figure--small { max-width: 460px; margin-left: auto; margin-right: auto; }
+
+/* Steckbriefe */
+body.theme-islamische-welt .iw-group-title {
+  margin-top: 1.6rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  border-bottom: 0;
+  background: linear-gradient(90deg, rgba(31, 122, 92, 0.45), rgba(31, 122, 92, 0.05));
+  color: #b9ecd8;
+}
+body.theme-islamische-welt .iw-steckbrief {
+  display: grid;
+  grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+  margin: 1.6rem 0 2rem;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(201, 162, 77, 0.45);
+  border-top: 4px solid var(--iw-gold);
+  background: linear-gradient(180deg, rgba(27, 41, 70, 0.97), rgba(13, 19, 34, 0.98));
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.42);
+  scroll-margin-top: 5rem;
+}
+body.theme-islamische-welt .iw-steckbrief--ort {
+  border-top-color: var(--iw-smaragd-hell);
+  border-color: rgba(79, 184, 148, 0.42);
+}
+body.theme-islamische-welt .iw-steckbrief-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: #0a0f1b;
+  border-right: 3px double rgba(201, 162, 77, 0.4);
+  min-width: 0;
+}
+body.theme-islamische-welt .iw-steckbrief-media figure { margin: 0; width: 100%; }
+body.theme-islamische-welt .iw-steckbrief-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+body.theme-islamische-welt .iw-steckbrief-media figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+body.theme-islamische-welt .iw-steckbrief-body { padding: 1.2rem 1.35rem 1.35rem; min-width: 0; }
+body.theme-islamische-welt .iw-steckbrief-kind {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--iw-gold-hell);
+  margin-bottom: 0.35rem;
+}
+body.theme-islamische-welt .iw-steckbrief--ort .iw-steckbrief-kind { color: #8fd8bd; }
+body.theme-islamische-welt .iw-prose .iw-steckbrief h2,
+body.theme-islamische-welt .iw-steckbrief h2 {
+  margin: 0 0 0.8rem;
+  padding: 0;
+  border: 0;
+  color: #f6efdf;
+  font-size: 1.35rem;
+}
+body.theme-islamische-welt .iw-steckbrief .iw-table-wrap { margin: 0 0 1rem; }
+body.theme-islamische-welt .iw-steckbrief .iw-table td:first-child { color: var(--iw-gold-hell); font-weight: 600; }
+body.theme-islamische-welt .iw-steckbrief--ort .iw-table td:first-child { color: #8fd8bd; }
+body.theme-islamische-welt .iw-steckbrief-body > p + p { margin-top: 0.8rem; }
+@media (max-width: 760px) {
+  body.theme-islamische-welt .iw-steckbrief { grid-template-columns: minmax(0, 1fr); }
+  body.theme-islamische-welt .iw-steckbrief-media { border-right: 0; border-bottom: 3px double rgba(201, 162, 77, 0.4); }
+  body.theme-islamische-welt .iw-steckbrief-media img { max-height: 420px; width: auto; max-width: 100%; margin: 0 auto; }
+}
+@media (max-width: 520px) {
+  body.theme-islamische-welt .iw-steckbrief .iw-table td:first-child,
+  body.theme-islamische-welt .iw-steckbrief .iw-table th:first-child {
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    width: 36%;
+  }
+  body.theme-islamische-welt .iw-steckbrief .iw-table td,
+  body.theme-islamische-welt .iw-steckbrief .iw-table th { overflow-wrap: break-word; }
+}
+
+/* Kapitel-Pager */
+body.theme-islamische-welt .chapter-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(201, 162, 77, 0.32);
+}
+body.theme-islamische-welt .chapter-pager a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 100%;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: rgba(22, 32, 58, 0.94);
+  border: 1px solid rgba(201, 162, 77, 0.45);
+  color: var(--iw-gold-hell);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+body.theme-islamische-welt .chapter-pager a:hover {
+  border-color: var(--iw-gold);
+  background: rgba(201, 162, 77, 0.14);
+}
+body.theme-islamische-welt .footer { border-top: 1px solid rgba(201, 162, 77, 0.25); padding-top: 1.2rem; }
+
+@media (max-width: 640px) {
+  body.theme-islamische-welt .iw-intro { padding: 1.15rem 1.1rem 1.25rem; }
+  body.theme-islamische-welt .content-panel { padding: 1.15rem 1rem; }
+  body.theme-islamische-welt .iw-table { font-size: 0.84rem; }
+}
+
+/* Mobil: Randspalte steht im normalen Seitenfluss und verdeckt den Artikel nicht */
+@media (max-width: 900px) {
+  body.theme-islamische-welt .iw-article-layout { grid-template-columns: minmax(0, 1fr); }
+  body.theme-islamische-welt .iw-aside { position: static; top: auto; order: 2; }
+}
+
+/* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Motiv,
+   Kalligrafie- und Arabeskendetail aus dem Mihrab-Bereich der Mezquita von Córdoba. */
+body.theme-islamische-welt {
+  background-image:
+    linear-gradient(180deg, rgba(15, 22, 38, 0.86) 0%, rgba(15, 26, 40, 0.89) 45%, rgba(9, 14, 26, 0.94) 100%),
+    url("../images/islamische-welt/hintergrund-mihrab-cordoba.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

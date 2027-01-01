@@ -70,6 +70,8 @@
       desc: "Wiedervereinigung und Ende der Sowjetunion, Globalisierung, digitale Revolution und KI, Klimakrise, Pandemie und multipolare Welt." },
     nahostkonflikt: { epoch: "moderne", period: "1917–heute", start: 1917, end: 2026,
       desc: "Von der Balfour-Erklärung und Mandatszeit über Staatsgründung, Nakba, Kriege und Oslo-Prozess bis zur Gegenwart und den sechs Kernfragen." },
+    "islamische-welt": { epoch: "mittelalter", period: "622–1258", start: 622, end: 1258,
+      desc: "Von der Hidschra über rechtgeleitete Kalifen, Umayyaden und Abbasiden bis zum Goldenen Zeitalter und zum Fall Bagdads 1258." },
     japan: { epoch: "laengsschnitt", period: "Frühzeit (ab ca. 14.000 v. Chr.) bis 21. Jahrhundert", start: -4000, end: 2026,
       desc: "Längsschnitt von Jōmon und Heian über Samurai und Edo-Zeit bis zu Meiji, Krieg, Nachkriegswunder und Gegenwart." },
     piraterie: { epoch: "laengsschnitt", period: "Antike (ab ca. 1200 v. Chr.) bis 21. Jahrhundert", start: -1200, end: 2026,

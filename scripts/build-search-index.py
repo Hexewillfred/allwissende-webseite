@@ -2,10 +2,10 @@
 """Erzeugt data/search-index.json für die globale Kopfzeilen-Suche.
 
 Nur Python-3-Standardbibliothek. Aufruf (von überall möglich):
-    python3 scripts/build-search-index.py [--verbose]
+    python3 scripts/build-search-index.py [--verbose] [neue-seite.html ...]
 
-Scannt alle *.html im Repo-Root. Neue Seiten (z. B. Q8–Q10) werden beim
-nächsten Lauf automatisch mit indexiert.
+Indexiert alle in Git getrackten *.html im Repo-Root sowie explizit übergebene
+neue Seiten. Ungetrackte Seiten paralleler Arbeiten bleiben dadurch außen vor.
 
 Indexformat (kompakt):
   {"version": 1, "pages": [
@@ -23,6 +23,7 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
 from html.parser import HTMLParser
 
@@ -360,8 +361,24 @@ def parse_page(path):
     return p
 
 
+def index_files():
+    tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode("utf-8").split(chr(0))
+    allowed = {f for f in tracked if f and "/" not in f and f.endswith(".html")}
+    for arg in sys.argv[1:]:
+        if arg == "--verbose":
+            continue
+        path = os.path.abspath(arg if os.path.isabs(arg) else os.path.join(os.getcwd(), arg))
+        if not os.path.isfile(path):
+            path = os.path.abspath(os.path.join(ROOT, arg))
+        if (os.path.dirname(path) != os.path.abspath(ROOT)
+                or not path.endswith(".html") or not os.path.isfile(path)):
+            raise SystemExit(f"Ungültige HTML-Seite: {arg}")
+        allowed.add(os.path.basename(path))
+    return sorted(f for f in allowed if os.path.isfile(os.path.join(ROOT, f)))
+
+
 def build(budget):
-    files = sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT, "*.html")))
+    files = index_files()
     pages = []
     for fname in files:
         p = parse_page(os.path.join(ROOT, fname))
