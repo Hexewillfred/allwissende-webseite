@@ -133,23 +133,10 @@ body.theme-mesopotamien .article-hero .caption {
 
 /* Abschnittsüberschriften */
 body.theme-mesopotamien .meso-section-title {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
   font-size: 1.3rem;
   color: #f1dca4;
   margin: 2rem 0 0.95rem;
 }
-body.theme-mesopotamien .meso-section-title::before {
-  content: "";
-  width: 0.7rem;
-  height: 0.7rem;
-  flex: none;
-  transform: rotate(45deg);
-  background: var(--meso-gold);
-  box-shadow: 0 0 0 3px rgba(217, 169, 58, 0.35);
-}
-
 /* Faktenband: Desktop max. 4 Spalten, mobil max. 2, sehr schmal 1 */
 body.theme-mesopotamien .meso-fact-bar {
   display: grid;
@@ -167,10 +154,9 @@ body.theme-mesopotamien .meso-fact {
   background: linear-gradient(180deg, rgba(24, 36, 74, 0.95), rgba(13, 20, 44, 0.96));
   min-width: 0;
 }
-body.theme-mesopotamien .meso-fact:nth-child(4n+3),
-body.theme-mesopotamien .meso-fact:nth-child(4n+4) {
-  border-top-color: var(--meso-gold);
-}
+body.theme-mesopotamien .meso-fact:nth-child(odd) { border-top-color: var(--meso-lapis); }
+body.theme-mesopotamien .meso-fact:nth-child(even) { border-top-color: var(--meso-gold); }
+
 body.theme-mesopotamien .meso-fact-label {
   font-size: 0.76rem;
   font-weight: 700;
@@ -576,11 +562,6 @@ body.theme-mesopotamien .footer { border-top: 1px solid rgba(217, 169, 58, 0.18)
 .meso-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
 
 /* Lapislazuli-Akzente */
-body.theme-mesopotamien .meso-fact:nth-child(4n+1),
-body.theme-mesopotamien .meso-fact:nth-child(4n+2) { border-top-color: var(--meso-lapis); }
-body.theme-mesopotamien .meso-fact:nth-child(4n+3),
-body.theme-mesopotamien .meso-fact:nth-child(4n+4) { border-top-color: var(--meso-gold); }
-body.theme-mesopotamien .meso-section-title::before { background: var(--meso-lapis); }
 body.theme-mesopotamien .breadcrumb a { color: #e6bf63; }
 body.theme-mesopotamien .meso-prose h3 { color: #e0b870; }
 body.theme-mesopotamien .meso-chapter-head { border-left-color: var(--meso-lapis); }

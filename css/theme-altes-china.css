@@ -133,23 +133,10 @@ body.theme-altes-china .article-hero .caption {
 
 /* Abschnittsüberschriften */
 body.theme-altes-china .ac-section-title {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
   font-size: 1.3rem;
   color: #f1dfa8;
   margin: 2rem 0 0.95rem;
 }
-body.theme-altes-china .ac-section-title::before {
-  content: "";
-  width: 0.7rem;
-  height: 0.7rem;
-  flex: none;
-  transform: rotate(45deg);
-  background: var(--ac-jade);
-  box-shadow: 0 0 0 3px rgba(212, 175, 90, 0.35);
-}
-
 /* Faktenband: Desktop max. 4 Spalten, mobil max. 2, sehr schmal 1 */
 body.theme-altes-china .ac-fact-bar {
   display: grid;
@@ -167,10 +154,9 @@ body.theme-altes-china .ac-fact {
   background: linear-gradient(180deg, rgba(34, 37, 43, 0.95), rgba(20, 22, 26, 0.96));
   min-width: 0;
 }
-body.theme-altes-china .ac-fact:nth-child(4n+3),
-body.theme-altes-china .ac-fact:nth-child(4n+4) {
-  border-top-color: var(--ac-gold);
-}
+body.theme-altes-china .ac-fact:nth-child(odd) { border-top-color: var(--ac-jade); }
+body.theme-altes-china .ac-fact:nth-child(even) { border-top-color: var(--ac-gold); }
+
 body.theme-altes-china .ac-fact-label {
   font-size: 0.76rem;
   font-weight: 700;

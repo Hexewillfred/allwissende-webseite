@@ -133,23 +133,10 @@ body.theme-mongolisches-weltreich .article-hero .caption {
 
 /* Abschnittsüberschriften */
 body.theme-mongolisches-weltreich .mong-section-title {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
   font-size: 1.3rem;
   color: #ecd39a;
   margin: 2rem 0 0.95rem;
 }
-body.theme-mongolisches-weltreich .mong-section-title::before {
-  content: "";
-  width: 0.7rem;
-  height: 0.7rem;
-  flex: none;
-  transform: rotate(45deg);
-  background: var(--mong-gold);
-  box-shadow: 0 0 0 3px rgba(196, 154, 74, 0.35);
-}
-
 /* Faktenband: Desktop max. 4 Spalten, mobil max. 2, sehr schmal 1 */
 body.theme-mongolisches-weltreich .mong-fact-bar {
   display: grid;
@@ -167,10 +154,9 @@ body.theme-mongolisches-weltreich .mong-fact {
   background: linear-gradient(180deg, rgba(35, 42, 54, 0.95), rgba(21, 26, 34, 0.96));
   min-width: 0;
 }
-body.theme-mongolisches-weltreich .mong-fact:nth-child(4n+3),
-body.theme-mongolisches-weltreich .mong-fact:nth-child(4n+4) {
-  border-top-color: var(--mong-gold);
-}
+body.theme-mongolisches-weltreich .mong-fact:nth-child(odd) { border-top-color: var(--mong-tengri); }
+body.theme-mongolisches-weltreich .mong-fact:nth-child(even) { border-top-color: #5b86b8; }
+
 body.theme-mongolisches-weltreich .mong-fact-label {
   font-size: 0.76rem;
   font-weight: 700;
@@ -583,11 +569,6 @@ body.theme-mongolisches-weltreich .footer { border-top: 1px solid rgba(196, 154,
 .mong-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
 
 /* Tengri-Blau-Akzente */
-body.theme-mongolisches-weltreich .mong-fact:nth-child(4n+1),
-body.theme-mongolisches-weltreich .mong-fact:nth-child(4n+2) { border-top-color: var(--mong-tengri); }
-body.theme-mongolisches-weltreich .mong-fact:nth-child(4n+3),
-body.theme-mongolisches-weltreich .mong-fact:nth-child(4n+4) { border-top-color: var(--mong-gold); }
-body.theme-mongolisches-weltreich .mong-section-title::before { background: var(--mong-tengri); }
 body.theme-mongolisches-weltreich .breadcrumb a { color: #dcb86a; }
 body.theme-mongolisches-weltreich .mong-prose h3 { color: #dcb86a; }
 body.theme-mongolisches-weltreich .mong-chapter-head { border-left-color: var(--mong-tengri); }
@@ -669,9 +650,6 @@ body.theme-mongolisches-weltreich.mong-kapitel-4 .mong-aside {
 body.theme-mongolisches-weltreich .mong-steckbrief { border-top-color: var(--mong-crimson); }
 body.theme-mongolisches-weltreich .mong-steckbrief--ort { border-top-color: #c49a4a; }
 body.theme-mongolisches-weltreich .mong-zeittafel td:first-child { color: #dcb86a; }
-body.theme-mongolisches-weltreich .mong-fact:nth-child(4n+3),
-body.theme-mongolisches-weltreich .mong-fact:nth-child(4n+4) { border-top-color: #5b86b8; }
-
 /* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkeltes Motiv wie bei den älteren Themen
    (Gradient-Overlay über url(...), center / cover, fixed). */
 body.theme-mongolisches-weltreich {

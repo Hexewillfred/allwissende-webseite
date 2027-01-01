@@ -133,23 +133,10 @@ body.theme-maya-azteken-inka .article-hero .caption {
 
 /* Abschnittsüberschriften */
 body.theme-maya-azteken-inka .mai-section-title {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
   font-size: 1.3rem;
   color: #f6e6b8;
   margin: 2rem 0 0.95rem;
 }
-body.theme-maya-azteken-inka .mai-section-title::before {
-  content: "";
-  width: 0.7rem;
-  height: 0.7rem;
-  flex: none;
-  transform: rotate(45deg);
-  background: var(--mai-jade);
-  box-shadow: 0 0 0 3px rgba(227, 185, 85, 0.35);
-}
-
 /* Faktenband: Desktop max. 4 Spalten, mobil max. 2, sehr schmal 1 */
 body.theme-maya-azteken-inka .mai-fact-bar {
   display: grid;
@@ -167,10 +154,9 @@ body.theme-maya-azteken-inka .mai-fact {
   background: linear-gradient(180deg, rgba(19, 40, 31, 0.95), rgba(10, 22, 16, 0.96));
   min-width: 0;
 }
-body.theme-maya-azteken-inka .mai-fact:nth-child(4n+3),
-body.theme-maya-azteken-inka .mai-fact:nth-child(4n+4) {
-  border-top-color: var(--mai-gold);
-}
+body.theme-maya-azteken-inka .mai-fact:nth-child(odd) { border-top-color: var(--mai-jade); }
+body.theme-maya-azteken-inka .mai-fact:nth-child(even) { border-top-color: var(--mai-gold); }
+
 body.theme-maya-azteken-inka .mai-fact-label {
   font-size: 0.76rem;
   font-weight: 700;

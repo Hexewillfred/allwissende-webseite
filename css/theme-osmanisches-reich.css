@@ -133,23 +133,10 @@ body.theme-osmanisches-reich .article-hero .caption {
 
 /* Abschnittsüberschriften */
 body.theme-osmanisches-reich .osm-section-title {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
   font-size: 1.3rem;
   color: #f0dcae;
   margin: 2rem 0 0.95rem;
 }
-body.theme-osmanisches-reich .osm-section-title::before {
-  content: "";
-  width: 0.7rem;
-  height: 0.7rem;
-  flex: none;
-  transform: rotate(45deg);
-  background: var(--osm-gold);
-  box-shadow: 0 0 0 3px rgba(212, 175, 90, 0.35);
-}
-
 /* Faktenband: Desktop max. 4 Spalten, mobil max. 2, sehr schmal 1 */
 body.theme-osmanisches-reich .osm-fact-bar {
   display: grid;
@@ -167,10 +154,9 @@ body.theme-osmanisches-reich .osm-fact {
   background: linear-gradient(180deg, rgba(36, 40, 44, 0.95), rgba(19, 21, 23, 0.96));
   min-width: 0;
 }
-body.theme-osmanisches-reich .osm-fact:nth-child(4n+3),
-body.theme-osmanisches-reich .osm-fact:nth-child(4n+4) {
-  border-top-color: var(--osm-gold);
-}
+body.theme-osmanisches-reich .osm-fact:nth-child(odd) { border-top-color: var(--osm-tuerkis); }
+body.theme-osmanisches-reich .osm-fact:nth-child(even) { border-top-color: var(--osm-gold); }
+
 body.theme-osmanisches-reich .osm-fact-label {
   font-size: 0.76rem;
   font-weight: 700;
@@ -576,11 +562,6 @@ body.theme-osmanisches-reich .footer { border-top: 1px solid rgba(212, 175, 90, 
 .osm-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
 
 /* Iznik-Türkis-Akzente */
-body.theme-osmanisches-reich .osm-fact:nth-child(4n+1),
-body.theme-osmanisches-reich .osm-fact:nth-child(4n+2) { border-top-color: var(--osm-tuerkis); }
-body.theme-osmanisches-reich .osm-fact:nth-child(4n+3),
-body.theme-osmanisches-reich .osm-fact:nth-child(4n+4) { border-top-color: var(--osm-gold); }
-body.theme-osmanisches-reich .osm-section-title::before { background: var(--osm-tuerkis); }
 body.theme-osmanisches-reich .breadcrumb a { color: #e3c47c; }
 body.theme-osmanisches-reich .osm-prose h3 { color: #e0bd78; }
 body.theme-osmanisches-reich .osm-chapter-head { border-left-color: var(--osm-tuerkis); }

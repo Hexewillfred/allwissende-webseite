@@ -136,23 +136,10 @@ body.theme-welt-seit-1990 .article-hero .caption {
 
 /* Abschnittsüberschriften */
 body.theme-welt-seit-1990 .w90-section-title {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
   font-size: 1.3rem;
   color: #bff2f8;
   margin: 2rem 0 0.95rem;
 }
-body.theme-welt-seit-1990 .w90-section-title::before {
-  content: "";
-  width: 0.7rem;
-  height: 0.7rem;
-  flex: none;
-  transform: rotate(45deg);
-  background: var(--w90-cyan);
-  box-shadow: 0 0 0 3px rgba(63, 208, 224, 0.35);
-}
-
 /* Faktenband: Desktop max. 4 Spalten, mobil max. 2, sehr schmal 1 */
 body.theme-welt-seit-1990 .w90-fact-bar {
   display: grid;
@@ -170,10 +157,9 @@ body.theme-welt-seit-1990 .w90-fact {
   background: linear-gradient(180deg, rgba(36, 44, 53, 0.95), rgba(22, 27, 33, 0.96));
   min-width: 0;
 }
-body.theme-welt-seit-1990 .w90-fact:nth-child(4n+3),
-body.theme-welt-seit-1990 .w90-fact:nth-child(4n+4) {
-  border-top-color: var(--w90-cyan);
-}
+body.theme-welt-seit-1990 .w90-fact:nth-child(odd) { border-top-color: var(--w90-blau); }
+body.theme-welt-seit-1990 .w90-fact:nth-child(even) { border-top-color: var(--w90-cyan); }
+
 body.theme-welt-seit-1990 .w90-fact-label {
   font-size: 0.76rem;
   font-weight: 700;
@@ -579,11 +565,6 @@ body.theme-welt-seit-1990 .footer { border-top: 1px solid rgba(63, 208, 224, 0.1
 .w90-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
 
 /* Iznik-Türkis-Akzente */
-body.theme-welt-seit-1990 .w90-fact:nth-child(4n+1),
-body.theme-welt-seit-1990 .w90-fact:nth-child(4n+2) { border-top-color: var(--w90-blau); }
-body.theme-welt-seit-1990 .w90-fact:nth-child(4n+3),
-body.theme-welt-seit-1990 .w90-fact:nth-child(4n+4) { border-top-color: var(--w90-cyan); }
-body.theme-welt-seit-1990 .w90-section-title::before { background: var(--w90-blau); }
 body.theme-welt-seit-1990 .breadcrumb a { color: #7fe0ec; }
 body.theme-welt-seit-1990 .w90-prose h3 { color: #7fe0ec; }
 body.theme-welt-seit-1990 .w90-chapter-head { border-left-color: var(--w90-blau); }

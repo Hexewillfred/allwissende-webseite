@@ -135,23 +135,10 @@ body.theme-kolonialismus-dekolonisierung .article-hero .caption {
 
 /* Abschnittsüberschriften */
 body.theme-kolonialismus-dekolonisierung .kd-section-title {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
   font-size: 1.3rem;
   color: #f0c9ae;
   margin: 2rem 0 0.95rem;
 }
-body.theme-kolonialismus-dekolonisierung .kd-section-title::before {
-  content: "";
-  width: 0.7rem;
-  height: 0.7rem;
-  flex: none;
-  transform: rotate(45deg);
-  background: var(--kd-terra);
-  box-shadow: 0 0 0 3px rgba(196, 104, 62, 0.35);
-}
-
 /* Faktenband: Desktop max. 4 Spalten, mobil max. 2, sehr schmal 1 */
 body.theme-kolonialismus-dekolonisierung .kd-fact-bar {
   display: grid;
@@ -169,10 +156,9 @@ body.theme-kolonialismus-dekolonisierung .kd-fact {
   background: linear-gradient(180deg, rgba(38, 32, 26, 0.95), rgba(35, 42, 46, 0.96));
   min-width: 0;
 }
-body.theme-kolonialismus-dekolonisierung .kd-fact:nth-child(4n+3),
-body.theme-kolonialismus-dekolonisierung .kd-fact:nth-child(4n+4) {
-  border-top-color: var(--kd-terra);
-}
+body.theme-kolonialismus-dekolonisierung .kd-fact:nth-child(odd) { border-top-color: var(--kd-olive); }
+body.theme-kolonialismus-dekolonisierung .kd-fact:nth-child(even) { border-top-color: var(--kd-terra); }
+
 body.theme-kolonialismus-dekolonisierung .kd-fact-label {
   font-size: 0.76rem;
   font-weight: 700;
@@ -578,11 +564,6 @@ body.theme-kolonialismus-dekolonisierung .footer { border-top: 1px solid rgba(19
 .kd-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
 
 /* Lapislazuli-Akzente */
-body.theme-kolonialismus-dekolonisierung .kd-fact:nth-child(4n+1),
-body.theme-kolonialismus-dekolonisierung .kd-fact:nth-child(4n+2) { border-top-color: var(--kd-olive); }
-body.theme-kolonialismus-dekolonisierung .kd-fact:nth-child(4n+3),
-body.theme-kolonialismus-dekolonisierung .kd-fact:nth-child(4n+4) { border-top-color: var(--kd-terra); }
-body.theme-kolonialismus-dekolonisierung .kd-section-title::before { background: var(--kd-olive); }
 body.theme-kolonialismus-dekolonisierung .breadcrumb a { color: #e0906a; }
 body.theme-kolonialismus-dekolonisierung .kd-prose h3 { color: #d98a62; }
 body.theme-kolonialismus-dekolonisierung .kd-chapter-head { border-left-color: var(--kd-olive); }
