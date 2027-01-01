@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Geschichte · Allwissende Webseite</title>
-  <meta name="description" content="Geschichts-Hub der Allwissenden Webseite: 31 Themenwelten von der Antike bis zur Gegenwart, geordnet nach vier Epochen-Bereichen, mit interaktiver Weltgeschichts-Zeitleiste und Epochen-Filter." />
+  <meta name="description" content="Geschichts-Hub der Allwissenden Webseite: 32 Themenwelten von der Antike bis zur Gegenwart, geordnet nach vier Epochen-Bereichen, mit interaktiver Weltgeschichts-Zeitleiste und Epochen-Filter." />
   <link rel="stylesheet" href="css/styles.css?v=hist3" />
   <style>
     /* Panoramamotiv der Urgeschichte-Karte: gesamter Steinkreis im oberen, sichtbaren Kartenbereich */
@@ -17,6 +17,18 @@
       mask-image: linear-gradient(180deg, #000 0%, #000 75%, transparent 100%);
     }
     body.theme-geschichte-hub .hist-card-urgeschichte::after {
+      background: linear-gradient(180deg, rgba(8, 6, 4, 0.05) 0%, rgba(8, 6, 4, 0.10) 25%, rgba(8, 6, 4, 0.35) 34%, rgba(8, 6, 4, 0.88) 43%, rgba(8, 6, 4, 0.96) 100%);
+    }
+    /* Motiv der Kreuzzüge-Karte: Krak des Chevaliers im oberen, sichtbaren Kartenbereich */
+    body.theme-geschichte-hub .hist-card-kreuzzuege { padding-top: 120px; }
+    body.theme-geschichte-hub .hist-card-kreuzzuege::before {
+      bottom: auto;
+      height: 175px;
+      background: var(--hist-card-img) center 62% / 100% auto no-repeat;
+      -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 75%, transparent 100%);
+      mask-image: linear-gradient(180deg, #000 0%, #000 75%, transparent 100%);
+    }
+    body.theme-geschichte-hub .hist-card-kreuzzuege::after {
       background: linear-gradient(180deg, rgba(8, 6, 4, 0.05) 0%, rgba(8, 6, 4, 0.10) 25%, rgba(8, 6, 4, 0.35) 34%, rgba(8, 6, 4, 0.88) 43%, rgba(8, 6, 4, 0.96) 100%);
     }
     /* Panoramamotiv der Russland-Karte: gesamter Roter Platz statt engem Himmelsausschnitt */
@@ -71,16 +83,16 @@
     </nav>
 
     <header class="hist-header">
-      <span class="hist-tag">Weltgeschichte · 31 Themenwelten · 4 Epochen-Bereiche</span>
+      <span class="hist-tag">Weltgeschichte · 32 Themenwelten · 4 Epochen-Bereiche</span>
       <h1>Geschichte: Von der Antike bis zur Gegenwart</h1>
       <p>Die <strong>Geschichte</strong> erzählt, wie Menschen über Jahrtausende Gesellschaften, Reiche und Ideen geformt haben: von den frühen Hochkulturen am Nil und in der Ägäis über das Römische Reich, das europäische Mittelalter, Renaissance und Entdeckungsfahrten bis zu Revolutionen, Weltkriegen und dem Kalten Krieg.</p>
-      <p>Dieser Bereich führt durch <strong>31 Themenwelten</strong> mit zusammen <strong>183 Kapiteln</strong>. Die interaktive Zeitleiste zeigt, wann die Themen spielen; die Epochen-Filter ordnen sie in vier Bereiche, darunter vier Längsschnitte durch die Geschichte Indiens, der afrikanischen Reiche, Japans und der Piraterie.</p>
+      <p>Dieser Bereich führt durch <strong>32 Themenwelten</strong> mit zusammen <strong>189 Kapiteln</strong>. Die interaktive Zeitleiste zeigt, wann die Themen spielen; die Epochen-Filter ordnen sie in vier Bereiche, darunter vier Längsschnitte durch die Geschichte Indiens, der afrikanischen Reiche, Japans und der Piraterie.</p>
     </header>
 
     <section class="hist-fact-bar" aria-label="Geschichte in Zahlen">
       <div class="hist-fact">
         <span class="hist-fact-label">Themenwelten</span>
-        <span class="hist-fact-value">31</span>
+        <span class="hist-fact-value">32</span>
         <span class="hist-fact-note">jeweils mit eigenem Deckblatt</span>
       </div>
       <div class="hist-fact">
@@ -95,8 +107,8 @@
       </div>
       <div class="hist-fact">
         <span class="hist-fact-label">Kapitel</span>
-        <span class="hist-fact-value">183</span>
-        <span class="hist-fact-note">zusammen 214 Seiten inklusive Deckblätter</span>
+        <span class="hist-fact-value">189</span>
+        <span class="hist-fact-note">zusammen 221 Seiten inklusive Deckblätter</span>
       </div>
     </section>
 
@@ -175,6 +187,10 @@
               <li class="hist-tl-row" data-epoch="mittelalter">
                 <span class="hist-tl-label" aria-hidden="true">Die Wikingerzeit</span>
                 <div class="hist-tl-track"><a class="hist-tl-bar" href="wikingerzeit.html" data-topic="wikinger" style="--s: 0.3891; --e: 0.4255" aria-label="Die Wikingerzeit"></a></div>
+              </li>
+              <li class="hist-tl-row" data-epoch="mittelalter">
+                <span class="hist-tl-label" aria-hidden="true">Die Kreuzzüge</span>
+                <div class="hist-tl-track"><a class="hist-tl-bar" href="kreuzzuege.html" data-topic="kreuzzuege" style="--s: 0.4293; --e: 0.4555" aria-label="Die Kreuzzüge"></a></div>
               </li>
               <li class="hist-tl-row" data-epoch="mittelalter">
                 <span class="hist-tl-label" aria-hidden="true">Das Mongolische Weltreich</span>
@@ -270,18 +286,18 @@
 
     <section class="hist-topics" id="themen" aria-labelledby="themen-titel">
       <div class="hist-section-heading">
-        <h2 id="themen-titel">Die 31 Themenwelten</h2>
+        <h2 id="themen-titel">Die 32 Themenwelten</h2>
         <p>Nach Epochen geordnet, mit Schnellfilter.</p>
       </div>
 
       <div class="hist-filters" role="group" aria-label="Themen nach Epoche filtern" data-hist-filters>
-        <button type="button" class="hist-filter" data-filter="alle" aria-pressed="true">Alle <span class="hist-filter-count">(31)</span></button>
+        <button type="button" class="hist-filter" data-filter="alle" aria-pressed="true">Alle <span class="hist-filter-count">(32)</span></button>
         <button type="button" class="hist-filter" data-filter="antike" aria-pressed="false">Antike &amp; Hochkulturen <span class="hist-filter-count">(8)</span></button>
-        <button type="button" class="hist-filter" data-filter="mittelalter" aria-pressed="false">Mittelalter &amp; Frühe Neuzeit <span class="hist-filter-count">(10)</span></button>
+        <button type="button" class="hist-filter" data-filter="mittelalter" aria-pressed="false">Mittelalter &amp; Frühe Neuzeit <span class="hist-filter-count">(11)</span></button>
         <button type="button" class="hist-filter" data-filter="moderne" aria-pressed="false">Moderne &amp; Zeitgeschichte <span class="hist-filter-count">(9)</span></button>
         <button type="button" class="hist-filter" data-filter="laengsschnitt" aria-pressed="false">Längsschnitte &amp; Weltkulturen <span class="hist-filter-count">(4)</span></button>
       </div>
-      <p class="hist-filter-status" data-hist-status aria-live="polite">Alle 31 Themen werden angezeigt.</p>
+      <p class="hist-filter-status" data-hist-status aria-live="polite">Alle 32 Themen werden angezeigt.</p>
 
       <section class="hist-epoch" data-epoch="antike" aria-labelledby="epoche-antike">
         <div class="hist-epoch-heading">
@@ -391,6 +407,14 @@
             <div class="hist-card-body">
               <h4>Die Wikingerzeit</h4>
               <p>Langschiffe und Raubzüge, Fernhandel auf dem Ostweg, Nordatlantikfahrten, Runensteine und die Reiche des Nordens.</p>
+              <span class="hist-card-more">Zum Deckblatt →</span>
+            </div>
+          </a>
+          <a class="hist-card hist-card-kreuzzuege" href="kreuzzuege.html" style="--hist-card-accent: #8fdcd6; --hist-card-img: url('../images/kreuzzuege/krak-gesamtansicht.jpg'); --hist-card-pos: center 50%;">
+            <span class="hist-card-badge">1095–1291</span>
+            <div class="hist-card-body">
+              <h4>Die Kreuzzüge</h4>
+              <p>Glaubenskrieg, Pilgerfahrt und Begegnung zwischen Orient und Okzident: vom Aufruf in Clermont 1095 über die Kreuzfahrerstaaten und Saladin bis zum Fall Akkons 1291.</p>
               <span class="hist-card-more">Zum Deckblatt →</span>
             </div>
           </a>
@@ -572,7 +596,7 @@
   <footer class="footer">
     <p>Allwissende Webseite · Bereich Geschichte</p>
   </footer>
-  <script src="js/history-timeline.js?v=hist10" defer></script>
-  <script src="js/site-search.js?v=search11" defer></script>
+  <script src="js/history-timeline.js?v=hist11" defer></script>
+  <script src="js/site-search.js?v=search12" defer></script>
 </body>
 </html>

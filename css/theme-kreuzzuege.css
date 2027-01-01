@@ -1,0 +1,928 @@
+/* Die Kreuzzüge – Wüsten-Sand / Kettenhemd-Stahl / Kreuzfahrer-Rot / Levante-Türkis
+   Eigene Theme-Datei (css/theme-kreuzzuege.css), damit css/styles.css unberührt bleibt. */
+
+body.theme-kreuzzuege {
+  --bg: #14100c;
+  --surface: #221c17;
+  --surface-2: #2b241d;
+  --text: #ece3d3;
+  --muted: #bdb2a2;
+  --accent: #d8b98a;
+  --accent-soft: rgba(216, 185, 138, 0.16);
+  --kz-nacht: #14100c;
+  --kz-stahl: #8fa3b0;
+  --kz-tuerkis: #3fb3ad;
+  --kz-tuerkis-hell: #8fdcd6;
+  --kz-gold: #d8b98a;
+  --kz-gold-hell: #f0d9b0;
+  --kz-purpur: #3d4a55;
+  --kz-purpur-hell: #a9bcc8;
+  --kz-porphyr: #a8322a;
+  --kz-porphyr-hell: #e58a7a;
+  --border: rgba(216, 185, 138, 0.3);
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+body.theme-kreuzzuege .topbar {
+  background: rgba(20, 16, 12, 0.94);
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(90deg, var(--kz-purpur), var(--kz-gold), var(--kz-porphyr)) 1;
+}
+body.theme-kreuzzuege .brand-mark {
+  background: linear-gradient(135deg, #a8322a, #d8b98a);
+  color: #1a120c;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+body.theme-kreuzzuege .nav a:hover,
+body.theme-kreuzzuege .nav a.active {
+  background: var(--accent-soft);
+  color: var(--kz-gold-hell);
+}
+body.theme-kreuzzuege .breadcrumb a { color: var(--kz-gold-hell); }
+body.theme-kreuzzuege a { overflow-wrap: anywhere; }
+body.theme-kreuzzuege strong { color: #f6efe2; }
+body.theme-kreuzzuege .kz-prose em { color: #e0c9a2; }
+
+/* Badges: Kapitel 1 … Kapitel 6, umbrechend bei Bedarf, Label einzeilig */
+body.theme-kreuzzuege .kz-badge {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  white-space: nowrap;
+  padding: 0.3rem 0.95rem;
+  border-radius: 4px;
+  border: 1px solid var(--kz-gold);
+  background: linear-gradient(180deg, rgba(61, 74, 85, 0.85), rgba(30, 36, 42, 0.9));
+  color: var(--kz-gold-hell);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.45;
+  box-shadow: inset 0 0 0 2px rgba(20, 16, 12, 0.55), inset 0 0 0 3px rgba(216, 185, 138, 0.45);
+}
+
+/* Deckblatt: breites Kuppelbild mit Titel im Verlauf am unteren Rand */
+body.theme-kreuzzuege .kz-hero-cover {
+  position: relative;
+  margin-top: 0.6rem;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(216, 185, 138, 0.55);
+  outline: 4px solid rgba(61, 74, 85, 0.55);
+  outline-offset: 3px;
+  background: #0c0a08;
+  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.55);
+}
+body.theme-kreuzzuege .kz-hero-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 21 / 10;
+  object-fit: cover;
+  object-position: center 30%;
+}
+body.theme-kreuzzuege .kz-hero-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 4.5rem 2.2rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.8rem;
+  background: linear-gradient(180deg, rgba(20, 16, 12, 0) 0%, rgba(20, 16, 12, 0.78) 45%, rgba(20, 16, 12, 0.95) 100%);
+}
+body.theme-kreuzzuege .kz-hero-overlay h1 {
+  margin: 0;
+  max-width: 26ch;
+  font-size: clamp(1.6rem, 3.2vw, 2.7rem);
+  line-height: 1.15;
+  color: #fbf3e4;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+body.theme-kreuzzuege .kz-caption {
+  margin: 0.9rem 0 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+@media (max-width: 700px) {
+  body.theme-kreuzzuege .kz-hero-cover img { aspect-ratio: 4 / 3; object-position: center 35%; }
+  body.theme-kreuzzuege .kz-hero-overlay { position: static; padding: 1.1rem 1.1rem 1.2rem; background: linear-gradient(180deg, rgba(40, 30, 22, 0.98), rgba(20, 16, 12, 0.98)); }
+  body.theme-kreuzzuege .kz-hero-overlay h1 { max-width: none; }
+}
+
+/* Kapitelkopf: Tafel mit goldener Doppellinie und Purpurfeld links */
+body.theme-kreuzzuege .kz-chapter-head {
+  position: relative;
+  margin-top: 0.4rem;
+  padding: 1.5rem 1.8rem 1.5rem 2.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(216, 185, 138, 0.45);
+  border-left: 8px solid var(--kz-purpur);
+  background:
+    linear-gradient(90deg, rgba(61, 74, 85, 0.42), rgba(34, 40, 46, 0.94) 55%, rgba(20, 16, 12, 0.96)),
+    #14100c;
+  box-shadow: inset 0 0 0 3px rgba(20, 16, 12, 0.6), inset 0 0 0 4px rgba(216, 185, 138, 0.25);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 0.9rem;
+}
+body.theme-kreuzzuege .kz-chapter-topic {
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--kz-porphyr-hell);
+  font-weight: 700;
+}
+body.theme-kreuzzuege .kz-chapter-head h1 {
+  flex-basis: 100%;
+  margin: 0.2rem 0 0;
+  font-size: clamp(1.45rem, 2.5vw, 2.15rem);
+  color: #fbf3e4;
+  line-height: 1.22;
+}
+@media (max-width: 600px) {
+  body.theme-kreuzzuege .kz-chapter-head { padding: 1.1rem 1rem 1.1rem 1.2rem; border-left-width: 6px; }
+}
+
+/* Kapitel-Hero: Bild vollständig zeigen, nichts beschneiden */
+body.theme-kreuzzuege .article-hero.kz-hero {
+  border: 1px solid rgba(216, 185, 138, 0.45);
+  background: #0c0a08;
+  margin-top: 1.3rem;
+  border-radius: 6px;
+  overflow: hidden;
+}
+body.theme-kreuzzuege .article-hero.kz-hero img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 560px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+body.theme-kreuzzuege .article-hero.kz-hero .caption {
+  background: rgba(34, 28, 23, 0.97);
+  border-top: 1px solid rgba(216, 185, 138, 0.3);
+  color: var(--muted);
+}
+
+/* Abschnittsüberschriften: keine Rauten, kein Deko-Symbol */
+body.theme-kreuzzuege .kz-section-title {
+  font-size: 1.34rem;
+  color: var(--kz-gold-hell);
+  margin: 2.1rem 0 0.95rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(216, 185, 138, 0.35);
+}
+body.theme-kreuzzuege .kz-section-title::before,
+body.theme-kreuzzuege .kz-prose h2::before,
+body.theme-kreuzzuege h2::before,
+body.theme-kreuzzuege h3::before { content: none; }
+
+/* Faktenband: Desktop max. 4 Spalten, mobil max. 2; Farben streng abwechselnd */
+body.theme-kreuzzuege .kz-fact-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+body.theme-kreuzzuege .kz-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.95rem 1rem 1rem;
+  border-radius: 4px;
+  border: 1px solid rgba(216, 185, 138, 0.32);
+  min-width: 0;
+}
+body.theme-kreuzzuege .kz-fact:nth-child(odd) {
+  background: linear-gradient(180deg, rgba(43, 36, 29, 0.96), rgba(22, 18, 14, 0.97));
+  border-top: 4px solid var(--kz-gold);
+}
+body.theme-kreuzzuege .kz-fact:nth-child(even) {
+  background: linear-gradient(180deg, rgba(92, 34, 28, 0.96), rgba(46, 18, 15, 0.97));
+  border-top: 4px solid var(--kz-porphyr-hell);
+}
+body.theme-kreuzzuege .kz-fact-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--kz-gold-hell);
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+body.theme-kreuzzuege .kz-fact:nth-child(even) .kz-fact-label { color: var(--kz-purpur-hell); }
+body.theme-kreuzzuege .kz-fact-value {
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #fbf3e4;
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+body.theme-kreuzzuege .kz-fact-note {
+  font-size: 0.83rem;
+  color: var(--muted);
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+@media (max-width: 900px) {
+  body.theme-kreuzzuege .kz-fact-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 340px) {
+  body.theme-kreuzzuege .kz-fact-bar { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Überblickstext */
+body.theme-kreuzzuege .kz-intro {
+  margin-top: 1.8rem;
+  padding: 1.5rem 1.8rem;
+  border-radius: 6px;
+  background: rgba(34, 28, 23, 0.93);
+  border: 1px solid rgba(216, 185, 138, 0.3);
+  border-top: 3px solid var(--kz-gold);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+body.theme-kreuzzuege .kz-intro p + p { margin-top: 0.9rem; }
+body.theme-kreuzzuege .kz-intro p { color: #e4dccc; }
+
+/* Dynastien-Leiste */
+body.theme-kreuzzuege .kz-dynasties {
+  list-style: none;
+  margin: 0 0 1.1rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+body.theme-kreuzzuege .kz-dyn {
+  min-width: 0;
+  padding: 0.6rem 0.55rem 0.65rem;
+  border-radius: 4px;
+  text-align: center;
+  border: 1px solid rgba(216, 185, 138, 0.3);
+  border-bottom: 3px solid var(--kz-gold);
+  background: linear-gradient(180deg, rgba(43, 36, 29, 0.92), rgba(34, 28, 23, 0.94));
+}
+body.theme-kreuzzuege .kz-dyn:nth-child(3n+2) { border-bottom-color: var(--kz-purpur-hell); }
+body.theme-kreuzzuege .kz-dyn:nth-child(3n) { border-bottom-color: var(--kz-porphyr); }
+body.theme-kreuzzuege .kz-dyn-years {
+  display: block;
+  font-weight: 800;
+  color: var(--kz-gold-hell);
+  font-size: 0.9rem;
+}
+body.theme-kreuzzuege .kz-dyn-name {
+  display: block;
+  font-size: 0.8rem;
+  color: #d9d0c0;
+  margin-top: 0.15rem;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+@media (max-width: 1000px) {
+  body.theme-kreuzzuege .kz-dynasties { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  body.theme-kreuzzuege .kz-dynasties { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Tabellen */
+body.theme-kreuzzuege .kz-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 1.15rem 0 1.35rem;
+  border-radius: 6px;
+  border: 1px solid rgba(216, 185, 138, 0.38);
+  background: rgba(14, 11, 9, 0.93);
+  -webkit-overflow-scrolling: touch;
+}
+body.theme-kreuzzuege .kz-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #e6e0d2;
+}
+body.theme-kreuzzuege .kz-table th,
+body.theme-kreuzzuege .kz-table td {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(61, 74, 85, 0.6);
+}
+body.theme-kreuzzuege .kz-table th {
+  background: linear-gradient(180deg, rgba(61, 74, 85, 0.75), rgba(40, 48, 56, 0.8));
+  color: var(--kz-gold-hell);
+  font-weight: 700;
+  border-bottom: 2px solid rgba(216, 185, 138, 0.55);
+}
+body.theme-kreuzzuege .kz-table tbody tr:nth-child(even) td { background: rgba(216, 185, 138, 0.05); }
+body.theme-kreuzzuege .kz-zeittafel td:first-child {
+  white-space: nowrap;
+  color: var(--kz-gold-hell);
+  font-weight: 700;
+}
+
+/* Kapitelkarten: Bild oben, Text darunter, drei Spalten am Desktop */
+body.theme-kreuzzuege .kz-chapter-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+body.theme-kreuzzuege .kz-chapter-item { min-width: 0; }
+body.theme-kreuzzuege .kz-chapter-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid rgba(216, 185, 138, 0.4);
+  background: linear-gradient(180deg, rgba(43, 36, 29, 0.96), rgba(22, 18, 14, 0.97));
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+body.theme-kreuzzuege .kz-chapter-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--kz-gold-hell);
+}
+body.theme-kreuzzuege .kz-chapter-media {
+  display: block;
+  min-width: 0;
+  background: #0c0a08;
+  border-bottom: 3px solid var(--kz-gold);
+}
+body.theme-kreuzzuege .kz-chapter-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 35%;
+}
+body.theme-kreuzzuege .kz-chapter-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.95rem 1.05rem 1.05rem;
+  min-width: 0;
+  flex: 1;
+}
+body.theme-kreuzzuege .kz-chapter-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+body.theme-kreuzzuege .kz-chapter-idx {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  white-space: nowrap;
+  padding: 0.12rem 0.6rem;
+  border-radius: 3px;
+  background: rgba(61, 74, 85, 0.7);
+  border: 1px solid rgba(216, 185, 138, 0.65);
+  color: var(--kz-gold-hell);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+body.theme-kreuzzuege .kz-chapter-kicker {
+  font-size: 0.78rem;
+  color: var(--kz-porphyr-hell);
+  font-weight: 600;
+}
+body.theme-kreuzzuege .kz-chapter-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #fbf3e4;
+  line-height: 1.3;
+}
+body.theme-kreuzzuege .kz-chapter-desc {
+  font-size: 0.88rem;
+  color: #c9c0b2;
+  line-height: 1.5;
+}
+body.theme-kreuzzuege .kz-chapter-more {
+  margin-top: auto;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--kz-gold-hell);
+}
+@media (max-width: 1000px) {
+  body.theme-kreuzzuege .kz-chapter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  body.theme-kreuzzuege .kz-chapter-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Querverweise */
+body.theme-kreuzzuege .kz-related {
+  margin-top: 1.8rem;
+  padding: 1rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(168, 50, 42, 0.6);
+  background: rgba(61, 74, 85, 0.2);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.7rem;
+  align-items: center;
+}
+body.theme-kreuzzuege .kz-related strong { color: var(--kz-porphyr-hell); margin-right: 0.3rem; }
+body.theme-kreuzzuege .kz-related a {
+  padding: 0.3rem 0.75rem;
+  border-radius: 4px;
+  background: rgba(34, 28, 23, 0.92);
+  border: 1px solid rgba(216, 185, 138, 0.5);
+  color: var(--kz-gold-hell);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+body.theme-kreuzzuege .kz-related a:hover { border-color: var(--kz-gold-hell); color: #fff; }
+
+/* Sprungnavigation */
+body.theme-kreuzzuege .jump-nav { flex-wrap: wrap; }
+body.theme-kreuzzuege .jump-nav a {
+  background: rgba(61, 74, 85, 0.32);
+  color: #e6d2ae;
+  border: 1px solid rgba(216, 185, 138, 0.32);
+  border-radius: 4px;
+}
+body.theme-kreuzzuege .jump-nav a:hover { background: rgba(216, 185, 138, 0.22); color: #fbf3e4; }
+
+/* Artikel-Layout mit Randspalte */
+body.theme-kreuzzuege .kz-article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 1.3rem;
+}
+body.theme-kreuzzuege .content-panel {
+  background: rgba(30, 24, 19, 0.94);
+  border-color: rgba(216, 185, 138, 0.3);
+  min-width: 0;
+}
+body.theme-kreuzzuege .kz-prose { color: #e4dccc; }
+body.theme-kreuzzuege .kz-prose h2 {
+  color: var(--kz-gold-hell);
+  font-size: 1.32rem;
+  margin: 1.9rem 0 0.7rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(216, 185, 138, 0.32);
+  scroll-margin-top: 5rem;
+}
+body.theme-kreuzzuege .kz-prose h2:first-child { margin-top: 0; }
+body.theme-kreuzzuege .kz-prose h3 { color: var(--kz-porphyr-hell); margin: 1.3rem 0 0.5rem; }
+body.theme-kreuzzuege .kz-prose p + p { margin-top: 0.85rem; }
+body.theme-kreuzzuege .kz-prose ul,
+body.theme-kreuzzuege .kz-prose ol { margin: 0.7rem 0 0.9rem 1.3rem; }
+body.theme-kreuzzuege .kz-prose li + li { margin-top: 0.4rem; }
+body.theme-kreuzzuege .kz-prose a { color: var(--kz-gold-hell); text-decoration: underline; text-decoration-color: rgba(216, 185, 138, 0.45); text-underline-offset: 2px; }
+body.theme-kreuzzuege .kz-prose a:hover { color: #fbe6bd; }
+body.theme-kreuzzuege .kz-sources { overflow-wrap: anywhere; }
+body.theme-kreuzzuege .kz-sources li { overflow-wrap: anywhere; word-break: break-word; }
+body.theme-kreuzzuege .kz-sources a { overflow-wrap: anywhere; word-break: break-word; }
+
+body.theme-kreuzzuege .kz-aside {
+  position: sticky;
+  top: 5rem;
+  padding: 1.1rem 1.15rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(216, 185, 138, 0.38);
+  border-top: 4px solid var(--kz-purpur);
+  background: linear-gradient(180deg, rgba(48, 30, 24, 0.95), rgba(34, 28, 23, 0.95));
+  min-width: 0;
+}
+body.theme-kreuzzuege .kz-aside h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.05rem;
+  color: var(--kz-gold-hell);
+}
+body.theme-kreuzzuege .kz-aside dl { display: grid; gap: 0.55rem; font-size: 0.88rem; margin: 0; }
+body.theme-kreuzzuege .kz-aside dt { color: var(--kz-porphyr-hell); font-weight: 700; }
+body.theme-kreuzzuege .kz-aside dd { color: var(--muted); margin: 0.1rem 0 0; }
+body.theme-kreuzzuege .kz-aside .kz-aside-nav {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(216, 185, 138, 0.3);
+  font-size: 0.86rem;
+}
+body.theme-kreuzzuege .kz-aside .kz-aside-nav a { color: #c9c0b2; text-decoration: none; }
+body.theme-kreuzzuege .kz-aside .kz-aside-nav a:hover { color: var(--kz-gold-hell); }
+body.theme-kreuzzuege .kz-aside .kz-aside-nav a[aria-current="page"] { color: var(--kz-gold-hell); font-weight: 700; }
+
+/* Abbildungen */
+body.theme-kreuzzuege .figure {
+  margin: 1.2rem 0 1.4rem;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(216, 185, 138, 0.45);
+  background: #0c0a08;
+}
+body.theme-kreuzzuege .figure img { display: block; width: 100%; height: auto; }
+body.theme-kreuzzuege .figure figcaption {
+  padding: 0.6rem 0.9rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  background: rgba(34, 28, 23, 0.97);
+  color: var(--muted);
+  border-top: 1px solid rgba(216, 185, 138, 0.25);
+}
+body.theme-kreuzzuege .figure.figure--portrait { max-width: 420px; margin-left: auto; margin-right: auto; }
+body.theme-kreuzzuege .figure.figure--portrait img { width: 100%; height: auto; object-fit: contain; }
+body.theme-kreuzzuege .figure.figure--square { max-width: 600px; margin-left: auto; margin-right: auto; }
+body.theme-kreuzzuege .figure.figure--small { max-width: 420px; margin-left: auto; margin-right: auto; }
+
+/* Steckbriefe: Bild über dem Text wie eine Ikone im Rahmen */
+body.theme-kreuzzuege .kz-group-title {
+  margin-top: 1.6rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 4px;
+  border-bottom: 0;
+  background: linear-gradient(90deg, rgba(61, 74, 85, 0.8), rgba(61, 74, 85, 0.08));
+  color: #f0d9b0;
+}
+body.theme-kreuzzuege .kz-steckbrief {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  margin: 1.6rem 0 2rem;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(216, 185, 138, 0.5);
+  border-left: 6px solid var(--kz-purpur);
+  background: linear-gradient(180deg, rgba(40, 32, 26, 0.97), rgba(16, 13, 10, 0.98));
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.42);
+  scroll-margin-top: 5rem;
+}
+body.theme-kreuzzuege .kz-steckbrief--ort {
+  border-left-color: var(--kz-porphyr);
+}
+body.theme-kreuzzuege .kz-steckbrief-media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: #0c0a08;
+  border-right: 1px solid rgba(216, 185, 138, 0.35);
+  min-width: 0;
+}
+body.theme-kreuzzuege .kz-steckbrief-media figure { margin: 0 0 0.9rem; width: 100%; }
+body.theme-kreuzzuege .kz-steckbrief-media figure:last-child { margin-bottom: 0; }
+body.theme-kreuzzuege .kz-steckbrief-media figure.figure--small { max-width: 300px; }
+body.theme-kreuzzuege .kz-steckbrief-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 3px;
+  border: 2px solid rgba(216, 185, 138, 0.55);
+}
+body.theme-kreuzzuege .kz-steckbrief-media figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+body.theme-kreuzzuege .kz-steckbrief-body { padding: 1.2rem 1.35rem 1.35rem; min-width: 0; }
+body.theme-kreuzzuege .kz-steckbrief-kind {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--kz-gold-hell);
+  margin-bottom: 0.35rem;
+}
+body.theme-kreuzzuege .kz-steckbrief--ort .kz-steckbrief-kind { color: var(--kz-porphyr-hell); }
+body.theme-kreuzzuege .kz-prose .kz-steckbrief h2,
+body.theme-kreuzzuege .kz-steckbrief h2 {
+  margin: 0 0 0.8rem;
+  padding: 0;
+  border: 0;
+  color: #fbf3e4;
+  font-size: 1.35rem;
+}
+body.theme-kreuzzuege .kz-steckbrief .kz-table-wrap { margin: 0 0 1rem; }
+body.theme-kreuzzuege .kz-steckbrief .kz-table td:first-child { color: var(--kz-gold-hell); font-weight: 600; }
+body.theme-kreuzzuege .kz-steckbrief--ort .kz-table td:first-child { color: var(--kz-porphyr-hell); }
+body.theme-kreuzzuege .kz-steckbrief-body > p + p { margin-top: 0.8rem; }
+@media (max-width: 760px) {
+  body.theme-kreuzzuege .kz-steckbrief { grid-template-columns: minmax(0, 1fr); }
+  body.theme-kreuzzuege .kz-steckbrief-media { border-right: 0; border-bottom: 1px solid rgba(216, 185, 138, 0.35); flex-direction: column; align-items: center; }
+  body.theme-kreuzzuege .kz-steckbrief-media figure { max-width: 420px; }
+}
+@media (max-width: 520px) {
+  body.theme-kreuzzuege .kz-steckbrief .kz-table td:first-child,
+  body.theme-kreuzzuege .kz-steckbrief .kz-table th:first-child {
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: manual;
+    width: 36%;
+  }
+  body.theme-kreuzzuege .kz-steckbrief .kz-table td,
+  body.theme-kreuzzuege .kz-steckbrief .kz-table th { overflow-wrap: break-word; }
+}
+
+/* Kapitel-Pager */
+body.theme-kreuzzuege .chapter-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(216, 185, 138, 0.32);
+}
+body.theme-kreuzzuege .chapter-pager a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 100%;
+  padding: 0.65rem 1rem;
+  border-radius: 4px;
+  background: rgba(34, 28, 23, 0.94);
+  border: 1px solid rgba(216, 185, 138, 0.45);
+  color: var(--kz-gold-hell);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+body.theme-kreuzzuege .chapter-pager a:hover {
+  border-color: var(--kz-gold-hell);
+  background: rgba(216, 185, 138, 0.14);
+}
+body.theme-kreuzzuege .footer { border-top: 1px solid rgba(216, 185, 138, 0.25); padding-top: 1.2rem; }
+
+@media (max-width: 640px) {
+  body.theme-kreuzzuege .kz-intro { padding: 1.15rem 1.1rem 1.25rem; }
+  body.theme-kreuzzuege .content-panel { padding: 1.15rem 1rem; }
+  body.theme-kreuzzuege .kz-table { font-size: 0.84rem; }
+}
+
+/* Mobil: Randspalte steht im normalen Seitenfluss und verdeckt den Artikel nicht */
+@media (max-width: 900px) {
+  body.theme-kreuzzuege .kz-article-layout { grid-template-columns: minmax(0, 1fr); }
+  body.theme-kreuzzuege .kz-aside { position: static; top: auto; order: 2; }
+}
+
+/* Bildhintergrund (Deckblatt und alle Kapitelseiten): abgedunkelte Mauern des
+   Krak des Chevaliers in Syrien, Blick entlang der Wehrgänge zwischen innerer
+   und äußerer Burgmauer. */
+body.theme-kreuzzuege {
+  background-image:
+    linear-gradient(180deg, rgba(20, 16, 12, 0.86) 0%, rgba(26, 20, 15, 0.9) 45%, rgba(12, 10, 8, 0.95) 100%),
+    url("../images/kreuzzuege/hintergrund-krak-mauern.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* ===== Eigenes Layout der Kreuzzüge ===== */
+
+body.theme-kreuzzuege .topbar {
+  border-image: linear-gradient(90deg, var(--kz-porphyr), var(--accent), var(--kz-tuerkis)) 1;
+}
+
+/* Badges als Kreuzfahrer-Rot mit Sandschrift, eckig */
+body.theme-kreuzzuege .kz-badge {
+  border-radius: 2px;
+  border: 1px solid #e58a7a;
+  background: linear-gradient(180deg, rgba(168, 50, 42, 0.95), rgba(110, 28, 24, 0.95));
+  color: #fbe6bd;
+  box-shadow: none;
+  letter-spacing: 0.1em;
+}
+
+/* Deckblatt: geteiltes Hero, Bild links, Titeltafel rechts */
+body.theme-kreuzzuege .kz-hero-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  border-radius: 2px;
+  border: 1px solid rgba(216, 185, 138, 0.55);
+  outline: 0;
+  border-top: 5px solid var(--kz-porphyr);
+}
+body.theme-kreuzzuege .kz-hero-cover img {
+  height: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center 45%;
+}
+body.theme-kreuzzuege .kz-hero-overlay {
+  position: static;
+  justify-content: center;
+  padding: 2rem 2rem 2.2rem;
+  gap: 1rem;
+  background: linear-gradient(160deg, rgba(48, 30, 24, 0.97), rgba(20, 16, 12, 0.98));
+  border-left: 1px solid rgba(63, 179, 173, 0.45);
+}
+body.theme-kreuzzuege .kz-hero-overlay h1 { max-width: none; }
+body.theme-kreuzzuege .kz-hero-kicker {
+  color: var(--kz-tuerkis-hell);
+  font-size: 0.86rem;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+@media (max-width: 860px) {
+  body.theme-kreuzzuege .kz-hero-cover { grid-template-columns: minmax(0, 1fr); }
+  body.theme-kreuzzuege .kz-hero-cover img { height: auto; aspect-ratio: 3 / 2; }
+  body.theme-kreuzzuege .kz-hero-overlay {
+    position: static;
+    padding: 1.2rem 1.1rem 1.3rem;
+    border-left: 0;
+    border-top: 1px solid rgba(63, 179, 173, 0.45);
+    background: linear-gradient(180deg, rgba(48, 30, 24, 0.98), rgba(20, 16, 12, 0.98));
+  }
+}
+
+body.theme-kreuzzuege .kz-section-title {
+  color: #f0d9b0;
+  border-bottom: 2px solid rgba(63, 179, 173, 0.55);
+}
+
+/* Faktenband: ungerade Stahl, gerade Kreuzfahrer-Rot */
+body.theme-kreuzzuege .kz-fact { border-radius: 2px; }
+body.theme-kreuzzuege .kz-fact:nth-child(odd) {
+  background: linear-gradient(180deg, rgba(52, 62, 70, 0.96), rgba(28, 34, 39, 0.97));
+  border-top: 4px solid var(--kz-stahl);
+  border-color: rgba(143, 163, 176, 0.4);
+}
+body.theme-kreuzzuege .kz-fact:nth-child(even) {
+  background: linear-gradient(180deg, rgba(92, 34, 28, 0.96), rgba(46, 18, 15, 0.97));
+  border-top: 4px solid var(--kz-porphyr-hell);
+  border-color: rgba(168, 50, 42, 0.45);
+}
+body.theme-kreuzzuege .kz-fact-label { color: #c5d3dc; }
+body.theme-kreuzzuege .kz-fact:nth-child(even) .kz-fact-label { color: var(--kz-porphyr-hell); }
+
+/* Zeittafel als Route mit Jahresmarken, zwei Spalten */
+body.theme-kreuzzuege .kz-route {
+  list-style: none;
+  margin: 0 0 1.2rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem 1.4rem;
+}
+body.theme-kreuzzuege .kz-route-item {
+  display: grid;
+  grid-template-columns: 7.2rem minmax(0, 1fr);
+  gap: 0.8rem;
+  align-items: baseline;
+  min-width: 0;
+  padding: 0.55rem 0.8rem;
+  border-left: 3px solid var(--kz-tuerkis);
+  background: rgba(34, 28, 23, 0.9);
+  border-radius: 0 3px 3px 0;
+}
+body.theme-kreuzzuege .kz-route-item:nth-child(4n+2),
+body.theme-kreuzzuege .kz-route-item:nth-child(4n+3) { border-left-color: var(--kz-porphyr-hell); }
+body.theme-kreuzzuege .kz-route-year {
+  font-weight: 800;
+  color: #f0d9b0;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+body.theme-kreuzzuege .kz-route-text {
+  color: #e4dccc;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+@media (max-width: 900px) {
+  body.theme-kreuzzuege .kz-route { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 420px) {
+  body.theme-kreuzzuege .kz-route-item { grid-template-columns: minmax(0, 1fr); gap: 0.15rem; }
+  body.theme-kreuzzuege .kz-route-year { white-space: normal; }
+}
+
+/* Kapitelkarten: zwei Spalten, Bild links neben dem Text */
+body.theme-kreuzzuege .kz-chapter-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+body.theme-kreuzzuege .kz-chapter-card {
+  display: grid;
+  grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+  border-radius: 2px;
+  border-left: 5px solid var(--kz-porphyr);
+  background: linear-gradient(90deg, rgba(43, 36, 29, 0.97), rgba(26, 21, 17, 0.97));
+}
+body.theme-kreuzzuege .kz-chapter-item:nth-child(even) .kz-chapter-card { border-left-color: var(--kz-tuerkis); }
+body.theme-kreuzzuege .kz-chapter-media {
+  align-items: center;
+  justify-content: center;
+  border-bottom: 0;
+  border-right: 1px solid rgba(216, 185, 138, 0.3);
+  display: flex;
+  align-items: stretch;
+}
+body.theme-kreuzzuege .kz-chapter-media img {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+body.theme-kreuzzuege .kz-chapter-idx {
+  border-radius: 2px;
+  background: rgba(168, 50, 42, 0.85);
+  border-color: rgba(229, 138, 122, 0.7);
+  color: #fbe6bd;
+}
+body.theme-kreuzzuege .kz-chapter-kicker { color: var(--kz-tuerkis-hell); }
+@media (max-width: 1000px) {
+  body.theme-kreuzzuege .kz-chapter-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  body.theme-kreuzzuege .kz-chapter-card { grid-template-columns: minmax(0, 1fr); }
+  body.theme-kreuzzuege .kz-chapter-media { border-right: 0; border-bottom: 1px solid rgba(216, 185, 138, 0.3); }
+  body.theme-kreuzzuege .kz-chapter-media img { height: auto; aspect-ratio: auto; min-height: 0; }
+}
+
+/* Kapitelkopf: Sandtafel mit rotem Balken oben */
+body.theme-kreuzzuege .kz-chapter-head {
+  border-radius: 2px;
+  border-left: 1px solid rgba(216, 185, 138, 0.45);
+  border-top: 5px solid var(--kz-porphyr);
+  background: linear-gradient(90deg, rgba(52, 40, 30, 0.96), rgba(30, 24, 19, 0.96));
+  box-shadow: none;
+}
+body.theme-kreuzzuege .kz-chapter-topic { color: var(--kz-tuerkis-hell); }
+
+/* Tabellen: Stahlkopf */
+body.theme-kreuzzuege .kz-table th {
+  background: linear-gradient(180deg, rgba(61, 74, 85, 0.95), rgba(42, 52, 60, 0.95));
+  color: #f0d9b0;
+  border-bottom: 2px solid rgba(63, 179, 173, 0.6);
+}
+body.theme-kreuzzuege .kz-zeittafel td:first-child { color: #f0d9b0; }
+
+/* Steckbriefe: Bild oben als Band, Text darunter */
+body.theme-kreuzzuege .kz-steckbrief {
+  grid-template-columns: minmax(0, 1fr);
+  border-radius: 2px;
+  border-left: 1px solid rgba(216, 185, 138, 0.5);
+  border-top: 4px solid var(--kz-porphyr);
+  background: linear-gradient(180deg, rgba(40, 32, 26, 0.97), rgba(18, 14, 11, 0.98));
+}
+body.theme-kreuzzuege .kz-steckbrief--ort { border-top-color: var(--kz-tuerkis); }
+body.theme-kreuzzuege .kz-steckbrief-media {
+  border-right: 0;
+  border-bottom: 1px solid rgba(216, 185, 138, 0.3);
+  padding: 1rem 1rem 0.9rem;
+  background: #0c0a08;
+}
+body.theme-kreuzzuege .kz-steckbrief-media figure { max-width: 760px; }
+body.theme-kreuzzuege .kz-steckbrief-media figure.figure--portrait,
+body.theme-kreuzzuege .kz-steckbrief-media figure.figure--small { max-width: 340px; }
+body.theme-kreuzzuege .kz-steckbrief-media img { border-color: rgba(216, 185, 138, 0.5); }
+body.theme-kreuzzuege .kz-steckbrief-kind { color: var(--kz-porphyr-hell); }
+body.theme-kreuzzuege .kz-steckbrief--ort .kz-steckbrief-kind { color: var(--kz-tuerkis-hell); }
+body.theme-kreuzzuege .kz-steckbrief .kz-table td:first-child { color: #f0d9b0; }
+@media (max-width: 760px) {
+  body.theme-kreuzzuege .kz-steckbrief-media { border-bottom: 1px solid rgba(216, 185, 138, 0.3); }
+}
+
+body.theme-kreuzzuege .kz-aside {
+  border-top: 4px solid var(--kz-tuerkis);
+  background: linear-gradient(180deg, rgba(44, 52, 58, 0.95), rgba(26, 22, 18, 0.95));
+}
+body.theme-kreuzzuege .kz-aside dt { color: var(--kz-tuerkis-hell); }
+body.theme-kreuzzuege .kz-prose h3 { color: var(--kz-porphyr-hell); }
+body.theme-kreuzzuege .kz-prose h2 { color: #f0d9b0; border-bottom-color: rgba(63, 179, 173, 0.4); }
+
+body.theme-kreuzzuege .kz-related {
+  border-color: rgba(63, 179, 173, 0.55);
+  background: rgba(40, 52, 56, 0.35);
+}
+body.theme-kreuzzuege .kz-related strong { color: var(--kz-tuerkis-hell); }
+
+/* Mobil: lange Badges (z. B. Deckblatt „Geschichte · 1095–1291 · Mittelalter & Frühe Neuzeit“) umbrechen statt abschneiden */
+@media (max-width: 520px) {
+  body.theme-kreuzzuege .kz-badge {
+    white-space: normal;
+    max-width: 100%;
+  }
+}

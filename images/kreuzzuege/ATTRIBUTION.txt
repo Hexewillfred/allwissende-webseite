@@ -1,0 +1,200 @@
+Bildnachweise – Die Kreuzzüge (1095–1291)
+==========================================
+
+Bestandsbilder aus Nachbarthemen (referenziert, nicht kopiert):
+
+- images/mittelalter/saladin-statue.jpg
+  Quelle: File:Statue_of_Saladin_Damascus.jpg
+  Urheber: Graham van der Wielen
+  Lizenz: CC BY 2.0
+  Verwendung: kreuzzuege-muslimische-antwort.html
+
+- images/mittelalter/konstantinopel-1204.jpg
+  Quelle: Eugène Delacroix, „Der Einzug der Kreuzfahrer in Konstantinopel am 12. April 1204“, 1840
+  Urheber: Eugène Delacroix
+  Lizenz: Public Domain
+  Verwendung: kreuzzuege-spaete-kreuzzuege.html
+
+- images/osmanisches-reich/landmauer-konstantinopel.jpg
+  Quelle: File:Walls of Constantinople.JPG
+  Urheber: Bigdaddy1204
+  Lizenz: CC BY-SA 3.0
+  Verwendung: kreuzzuege-spaete-kreuzzuege.html
+
+Eigene Bilder aus Wikimedia Commons (images/kreuzzuege/):
+
+- hintergrund-krak-mauern.jpg (1920×1440)
+  Quelle: File:Krak des Chevaliers Castle, Syria, Walls.jpg (https://commons.wikimedia.org/wiki/File%3AKrak_des_Chevaliers_Castle%2C_Syria%2C_Walls.jpg)
+  Urheber: Vyacheslav Argenberg
+  Lizenz: CC BY 4.0
+  Verwendung: Hintergrund aller 7 Seiten (css/theme-kreuzzuege.css)
+
+- krak-abendstimmung.jpg (1920×1280)
+  Quelle: File:Krak des Chevaliers, Syria.jpg (https://commons.wikimedia.org/wiki/File%3AKrak_des_Chevaliers%2C_Syria.jpg)
+  Urheber: Ed Brambley
+  Lizenz: CC BY-SA 2.0
+  Verwendung: kreuzzuege.html
+
+- krak-gesamtansicht.jpg (1920×1087)
+  Quelle: File:Krak des Chevaliers 01.jpg (https://commons.wikimedia.org/wiki/File%3AKrak_des_Chevaliers_01.jpg)
+  Urheber: Bernard Gagnon
+  Lizenz: CC BY-SA 4.0
+  Verwendung: kreuzzuege-persoenlichkeiten-staetten.html, kreuzzuege.html
+
+- krak-tuerme-suedseite.jpg (1920×1079)
+  Quelle: File:Krak des Chevaliers Castle, Syria.jpg (https://commons.wikimedia.org/wiki/File%3AKrak_des_Chevaliers_Castle%2C_Syria.jpg)
+  Urheber: Vyacheslav Argenberg
+  Lizenz: CC BY 4.0
+  Verwendung: kreuzzuege-persoenlichkeiten-staetten.html
+
+- krak-sonnenuntergang.jpg (1920×1079)
+  Quelle: File:Krak des Chevaliers Crusader Castle at sunset, Syria.jpg (https://commons.wikimedia.org/wiki/File%3AKrak_des_Chevaliers_Crusader_Castle_at_sunset%2C_Syria.jpg)
+  Urheber: Vyacheslav Argenberg
+  Lizenz: CC BY 4.0
+  Verwendung: kreuzzuege-erster-kreuzzug-kreuzfahrerstaaten.html
+
+- krak-ritterhalle.jpg (1920×1059)
+  Quelle: File:Hall of the Knights - Krak des Chevaliers.jpg (https://commons.wikimedia.org/wiki/File%3AHall_of_the_Knights_-_Krak_des_Chevaliers.jpg)
+  Urheber: High Contrast
+  Lizenz: CC BY 3.0 de
+  Verwendung: kreuzzuege-folgen-erinnerung.html, kreuzzuege.html
+
+- urban-ii-roman-godfroi.jpg (1920×1228)
+  Quelle: File:Urban ii - Roman de Godfroi de Bouillon.jpg (https://commons.wikimedia.org/wiki/File%3AUrban_ii_-_Roman_de_Godfroi_de_Bouillon.jpg)
+  Urheber: unbekannt
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-vorgeschichte-aufruf.html, kreuzzuege.html
+
+- konzil-clermont-miniatur.jpg (1920×2882)
+  Quelle: File:Passages d'outremer Fr5594, fol. 19r, Concile de Clermont.jpg (https://commons.wikimedia.org/wiki/File%3APassages_d%27outremer_Fr5594%2C_fol._19r%2C_Concile_de_Clermont.jpg)
+  Urheber: Jean Colombe
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-persoenlichkeiten-staetten.html, kreuzzuege-vorgeschichte-aufruf.html
+
+- peter-einsiedler-dore.jpg (791×1006)
+  Quelle: File:Gustave Doré - Peter the Hermit Preaching the Crusade.jpg (https://commons.wikimedia.org/wiki/File%3AGustave_Dor%C3%A9_-_Peter_the_Hermit_Preaching_the_Crusade.jpg)
+  Urheber: Gustave Doré
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-vorgeschichte-aufruf.html
+
+- gottfried-manta.jpg (450×735)
+  Quelle: File:Godfrey of Bouillon, holding a pollaxe. (Manta Castle, Cuneo, Italy).jpg (https://commons.wikimedia.org/wiki/File%3AGodfrey_of_Bouillon%2C_holding_a_pollaxe._%28Manta_Castle%2C_Cuneo%2C_Italy%29.jpg)
+  Urheber: Maestro del Castello della Manta
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-erster-kreuzzug-kreuzfahrerstaaten.html, kreuzzuege-persoenlichkeiten-staetten.html
+
+- templer-siegel.jpg (556×281)
+  Quelle: File:Seal of Templars.jpg (https://commons.wikimedia.org/wiki/File%3ASeal_of_Templars.jpg)
+  Urheber: Thomas Andrew Archer,  Charles Lethbridge Kingsford
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-erster-kreuzzug-kreuzfahrerstaaten.html
+
+- sahyun-burg.jpg (1920×836)
+  Quelle: File:Saladin's Castle 4002-4003mod.jpg (https://commons.wikimedia.org/wiki/File%3ASaladin%27s_Castle_4002-4003mod.jpg)
+  Urheber: JYB Devot
+  Lizenz: CC BY-SA 4.0
+  Verwendung: kreuzzuege-erster-kreuzzug-kreuzfahrerstaaten.html
+
+- margat-burg.jpg (1920×963)
+  Quelle: File:Marqab-crusader-castle-donjon.jpg (https://commons.wikimedia.org/wiki/File%3AMarqab-crusader-castle-donjon.jpg)
+  Urheber: Shayno
+  Lizenz: CC BY-SA 3.0
+  Verwendung: kreuzzuege-muslimische-antwort.html
+
+- belvoir-luftbild.jpg (1021×734)
+  Quelle: File:Belvoir fortress.JPG (https://commons.wikimedia.org/wiki/File%3ABelvoir_fortress.JPG)
+  Urheber: אסף.צ at Hebrew Wikipedia
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-erster-kreuzzug-kreuzfahrerstaaten.html
+
+- hoerner-von-hattin.jpg (1920×1440)
+  Quelle: File:Horns of Hattin.JPG (https://commons.wikimedia.org/wiki/File%3AHorns_of_Hattin.JPG)
+  Urheber: Zeromancer44
+  Lizenz: CC BY-SA 3.0
+  Verwendung: kreuzzuege-muslimische-antwort.html, kreuzzuege-persoenlichkeiten-staetten.html, kreuzzuege.html
+
+- saladin-giovio.jpg (609×787)
+  Quelle: File:Saladin portrait (imaginary), by Giovio Paolo, 1483-1552, published 1575.jpg (https://commons.wikimedia.org/wiki/File%3ASaladin_portrait_%28imaginary%29%2C_by_Giovio_Paolo%2C_1483-1552%2C_published_1575.jpg)
+  Urheber: Giovio, Paolo, 1483-1552
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-persoenlichkeiten-staetten.html
+
+- bernhard-clairvaux.jpg (1338×1279)
+  Quelle: File:Bernard of Clairvaux 13th century.jpg (https://commons.wikimedia.org/wiki/File%3ABernard_of_Clairvaux_13th_century.jpg)
+  Urheber: 13th century artist
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-muslimische-antwort.html
+
+- richard-grabmal-fontevraud.jpg (1724×970)
+  Quelle: File:Church of Fontevraud Abbey Richard I effigy.jpg (https://commons.wikimedia.org/wiki/File%3AChurch_of_Fontevraud_Abbey_Richard_I_effigy.jpg)
+  Urheber: Adam Bishop
+  Lizenz: CC BY-SA 3.0
+  Verwendung: kreuzzuege-persoenlichkeiten-staetten.html
+
+- richard-loewenherz-blondel.jpg (1186×1800)
+  Quelle: File:Richard coeur de lion.jpg (https://commons.wikimedia.org/wiki/File%3ARichard_coeur_de_lion.jpg)
+  Urheber: Merry-Joseph Blondel
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-muslimische-antwort.html
+
+- falkenbuch-friedrich-ii.jpg (1150×603)
+  Quelle: File:Falconry Book of Frederick II 1240s.jpg (https://commons.wikimedia.org/wiki/File%3AFalconry_Book_of_Frederick_II_1240s.jpg)
+  Urheber: Unknown Miniaturist, Italian (active 1240s)
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-spaete-kreuzzuege.html
+
+- friedrich-ii-miniatur.jpg (593×818)
+  Quelle: File:Frederick II and eagle.jpg (https://commons.wikimedia.org/wiki/File%3AFrederick_II_and_eagle.jpg)
+  Urheber: Unknown authorUnknown author
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-persoenlichkeiten-staetten.html
+
+- grabeskirche-jerusalem.jpg (1920×1500)
+  Quelle: File:Jerusalem Holy Sepulchre BW 1.JPG (https://commons.wikimedia.org/wiki/File%3AJerusalem_Holy_Sepulchre_BW_1.JPG)
+  Urheber: Berthold Werner
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-persoenlichkeiten-staetten.html
+
+- jerusalem-altstadt-panorama.jpg (1920×1440)
+  Quelle: File:Jerusalem old city panorama.jpg (https://commons.wikimedia.org/wiki/File%3AJerusalem_old_city_panorama.jpg)
+  Urheber: איתי טיומקין
+  Lizenz: CC BY-SA 4.0
+  Verwendung: kreuzzuege-folgen-erinnerung.html
+
+- jerusalem-stadtmauer.jpg (1920×1280)
+  Quelle: File:Old City Walls and Tower of David in Jerusalem (2019) 03.jpg (https://commons.wikimedia.org/wiki/File%3AOld_City_Walls_and_Tower_of_David_in_Jerusalem_%282019%29_03.jpg)
+  Urheber: Pudelek
+  Lizenz: CC BY-SA 4.0
+  Verwendung: kreuzzuege-folgen-erinnerung.html
+
+- akkon-zitadelle.jpg (1920×774)
+  Quelle: File:Akko BW 1.JPG (https://commons.wikimedia.org/wiki/File%3AAkko_BW_1.JPG)
+  Urheber: Berthold Werner
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-persoenlichkeiten-staetten.html, kreuzzuege-spaete-kreuzzuege.html
+
+- akkon-luftbild.jpg (1920×1280)
+  Quelle: File:Acre air 1.jpg (https://commons.wikimedia.org/wiki/File%3AAcre_air_1.jpg)
+  Urheber: Eldar Eldadi (אלדר אלדדי)
+  Lizenz: CC BY-SA 4.0
+  Verwendung: kreuzzuege-spaete-kreuzzuege.html, kreuzzuege.html
+
+- carcassonne.jpg (1920×1440)
+  Quelle: File:Carcassonne - panoramio.jpg (https://commons.wikimedia.org/wiki/File%3ACarcassonne_-_panoramio.jpg)
+  Urheber: Alfonzo Buscemi
+  Lizenz: CC BY 3.0
+  Verwendung: kreuzzuege-spaete-kreuzzuege.html
+
+- konstantinopel-1204-miniatur.jpg (1298×1424)
+  Quelle: File:Konstantinopol1204.jpg (https://commons.wikimedia.org/wiki/File%3AKonstantinopol1204.jpg)
+  Urheber: AnonymousUnknown author
+  Lizenz: Public domain
+  Verwendung: kreuzzuege-folgen-erinnerung.html, kreuzzuege.html
+
+- karte-kreuzfahrerstaaten-1135.jpg (955×1315)
+  Quelle: File:Map Crusader states 1135-en.svg (https://commons.wikimedia.org/wiki/File%3AMap_Crusader_states_1135-en.svg)
+  Urheber: MapMaster
+  Lizenz: CC BY-SA 3.0
+  Verwendung: kreuzzuege-erster-kreuzzug-kreuzfahrerstaaten.html
+
+Die SVG-Karte File:Map Crusader states 1135-en.svg wurde mit Headless Chrome als JPEG gerendert; der Inhalt ist unverändert.

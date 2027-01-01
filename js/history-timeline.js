@@ -62,6 +62,8 @@
       desc: "Von Shang und Zhou über Qin und Han bis Tang, Song und Ming: Philosophie, Kaiserreich, Erfindungen und Seidenstraße." },
     wikinger: { epoch: "mittelalter", period: "ca. 793–1066", start: 793, end: 1066,
       desc: "Langschiffe und Raubzüge, Fernhandel auf dem Ostweg, Fahrten über den Nordatlantik und die Reiche des Nordens." },
+    "kreuzzuege": { epoch: "mittelalter", period: "1095–1291", start: 1095, end: 1291,
+      desc: "Glaubenskrieg, Pilgerfahrt und Begegnung zwischen Orient und Okzident: vom Aufruf in Clermont 1095 über die Kreuzfahrerstaaten und Saladin bis zum Fall Akkons 1291." },
     mongolen: { epoch: "mittelalter", period: "1206–1368", start: 1206, end: 1368,
       desc: "Dschingis Khan eint die Steppe, Eroberung Eurasiens, Teilkhanate, Kublai Khan und die Pax Mongolica." },
     habsburger: { epoch: "mittelalter", period: "1273–1918", start: 1273, end: 1918,
