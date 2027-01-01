@@ -74,6 +74,8 @@
       desc: "Von der Hidschra über rechtgeleitete Kalifen, Umayyaden und Abbasiden bis zum Goldenen Zeitalter und zum Fall Bagdads 1258." },
     byzanz: { epoch: "mittelalter", period: "330–1453", start: 330, end: 1453,
       desc: "Das Oströmische Reich von der Einweihung Konstantinopels 330 über Justinian und Theodora bis zum Fall Konstantinopels 1453." },
+    indien: { epoch: "laengsschnitt", period: "ca. 2600 v. Chr.–1947", start: -2600, end: 1947,
+      desc: "Von den Städten der Induskultur über Veden, Buddha, Maurya und Gupta bis zu Sultanat, Mogulreich, britischer Herrschaft und der Unabhängigkeit 1947." },
     japan: { epoch: "laengsschnitt", period: "Frühzeit (ab ca. 14.000 v. Chr.) bis 21. Jahrhundert", start: -4000, end: 2026,
       desc: "Längsschnitt von Jōmon und Heian über Samurai und Edo-Zeit bis zu Meiji, Krieg, Nachkriegswunder und Gegenwart." },
     piraterie: { epoch: "laengsschnitt", period: "Antike (ab ca. 1200 v. Chr.) bis 21. Jahrhundert", start: -1200, end: 2026,
